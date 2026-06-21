@@ -1,0 +1,18 @@
+GenericEntity : "{68ED84218EA1BDC3}Prefabs/Compositions/Slotted/SlotFlatSmall/Antenna_S_USSR_01.et" {
+ ID "5282DCB5DFC8538F"
+ components {
+  SAL_DroneJammerComponent "{66F620F626E2D598}" {
+   Enabled 0
+  }
+ }
+ {
+  GenericEntity {
+   ID "66F620F67826F3C2"
+   components {
+    MeshObject "{511E9C6ADE70F7BD}" {
+     Enabled 0
+    }
+   }
+  }
+ }
+}

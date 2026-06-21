@@ -1,0 +1,8 @@
+﻿GenericEntity : "{5A605E0B80EC0B21}Prefabs/Drones/DJIBase/DJICamera.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "Assets/Drones/Vampire_cam.xob"
+  }
+ }
+}

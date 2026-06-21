@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\front.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\back.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Multicam\\top.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\front.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\front_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\side_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\back.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\side_left.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Olive\\top.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "vest",
+    "item": "Korsar_item",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\vests\\Korsar_item\\CoyoteBrown\\top.png"
+  }
+]

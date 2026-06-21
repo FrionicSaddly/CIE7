@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{2264A2E914130253}Assets/Drones/FPV/Data/FPV_BCR.edds"
+ NMOMap "{1ABC197BCD6450CD}Assets/Drones/FPV/Data/FPV_NMO.edds"
+}

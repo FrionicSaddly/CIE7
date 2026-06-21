@@ -1,0 +1,91 @@
+AnimSetInstanceSource "{69215352F9EFF889}" {
+ Template "{F9A7B1E610570054}Assets/Items/CHUIKA/workspaces/Radio_Chuika.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Gadget.CroLow.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcRas.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcRas.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.CroRas.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.CroLow.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.CroRas.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcLow.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcLow.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneLow.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneRas.Idle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneRas.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneLow.Offset" {
+   Resource "{3E3FB90D8DCC1E33}Assets/Items/CHUIKA/workspaces/mb_chuika_offset.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcRas.Aimspace" {
+   Resource "{3CC9B29BD6C08E0C}Assets/Items/Equipment/Flashlights/Flashlight_MX991/anims/anm/p_erc_LArm_Aimspace_mx991.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcLow.Aimspace" {
+   Resource "{E20E274BEE7BB898}Assets/Items/Equipment/Flashlights/Flashlight_MX991/anims/anm/p_erc_LArm_Aimspace_una_mx991.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Pne.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroLow.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.PneLow.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Cro.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcLow.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.Erc.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.ErcAdj.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Inspection.CroAdj.Pose" {
+   Resource "{2C03DEEE3AD74655}Assets/Items/CHUIKA/workspaces/mb_chuika_insp_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneRas.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.CroLow.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.CroRas.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcLow.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.ErcRas.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+  AnimSetInstanceSource_Line "Gadget.PneLow.Idle_Vehicle" {
+   Resource "{A39D4FD971738E57}Assets/Items/CHUIKA/workspaces/mb_chuika_ik.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{69215352E893A0BD}" {
+ }
+}

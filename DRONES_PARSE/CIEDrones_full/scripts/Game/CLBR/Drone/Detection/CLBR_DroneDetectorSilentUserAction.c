@@ -1,0 +1,45 @@
+class CLBR_DroneDetectorSilentUserAction : SCR_InventoryAction
+{
+	protected CLBR_DroneDetectorComponent m_Detector;
+
+	override void Init(IEntity pOwnerEntity, GenericComponent pManagerComponent)
+	{
+		m_Detector = null;
+
+		if (!pOwnerEntity)
+			return;
+
+		m_Detector = CLBR_DroneDetectorComponent.Cast(pOwnerEntity.FindComponent(CLBR_DroneDetectorComponent));
+	}
+
+	override bool CanBeShownScript(IEntity user)
+	{
+		if (!user || !m_Detector || !m_Detector.IsPowered())
+			return false;
+
+		CharacterControllerComponent charComp = CharacterControllerComponent.Cast(user.FindComponent(CharacterControllerComponent));
+		return (charComp && charComp.GetInspect());
+	}
+
+	protected override void PerformAction(IEntity pOwnerEntity, IEntity pUserEntity)
+	{
+		if (!m_Detector)
+			return;
+
+		m_Detector.ToggleSilentMode();
+	}
+
+	override bool HasLocalEffectOnlyScript()
+	{
+		return true;
+	}
+
+	override bool GetActionNameScript(out string outName)
+	{
+		if (!m_Detector)
+			return false;
+
+		outName = "#CLBR_Audio: " + m_Detector.GetSilentModeLabel();
+		return true;
+	}
+}

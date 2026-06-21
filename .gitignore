@@ -1,0 +1,13 @@
+# IDE / local
+.cursor/
+test-results/
+*.log
+
+# Duplicate export bundle (same as WorkbenchProject_DroneControl)
+CIE7_FPV_Drone_Package/
+CIE7_FPV_Drone_Package.zip
+
+# Temp mesh tests at repo root
+_bag_*
+_test_*
+_korsar_*

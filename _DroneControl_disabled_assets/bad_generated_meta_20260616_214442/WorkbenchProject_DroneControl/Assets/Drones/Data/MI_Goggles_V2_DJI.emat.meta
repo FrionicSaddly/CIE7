@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+16EBCC755B60FFE6
+}/
+Assets/Drones/Data/MI_Goggles_V2_DJI.emat
+"
+ Configurations {
+  
+EMATResourceClass
+ PC {
+  }
+  
+EMATResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EMATResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EMATResourceClass
+ PS4 : PC {
+  }
+  
+EMATResourceClass
+ PS5 : PC {
+  }
+  
+EMATResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

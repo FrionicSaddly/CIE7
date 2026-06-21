@@ -1,0 +1,5 @@
+MatPBRBasic {
+ RoughnessScale 0.467
+ BCRMap "{A9718D4FE87629D0}Assets/Drones/FPVs/NewFPV/Data/battery_6s_01_alb.edds"
+ NMOMap "{631C35680414A9CA}Assets/Drones/FPVs/NewFPV/Data/battery_6s_01_norm.edds"
+}

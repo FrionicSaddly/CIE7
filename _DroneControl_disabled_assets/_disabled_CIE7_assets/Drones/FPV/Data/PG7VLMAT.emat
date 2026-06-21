@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 0.479 0.479 0.479 1
+ BCRMap "{DFE6E882B8A04830}Assets/Drones/FPV/Data/PG7VL_BCR.edds"
+ NMOMap "{E73E531061D71AB2}Assets/Drones/FPV/Data/PG7VL_NMO.edds"
+}

@@ -1,0 +1,7 @@
+MatPBRBasic {
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ RoughnessScale 0.556
+ BCRMap "{AC9BFC41460A32B1}Assets/Drones/FPVGoggles/Data/HD FPV Leather_Diffuse.edds"
+ NMOMap "{E4971B5FA43A251C}Assets/Drones/FPVGoggles/Data/HD FPV Leather_Normal.edds"
+}

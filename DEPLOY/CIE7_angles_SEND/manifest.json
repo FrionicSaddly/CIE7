@@ -1,0 +1,483 @@
+{
+  "created": "2026-06-09T22:53:19",
+  "angles": [
+    "front",
+    "front_right",
+    "side_right",
+    "back",
+    "side_left",
+    "top"
+  ],
+  "items": [
+    {
+      "id": "tor_l",
+      "label": "TOR L",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tor_m",
+      "label": "TOR M",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tor_s",
+      "label": "TOR S",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tor2l",
+      "label": "TOR2 L",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6b7-1m",
+      "label": "6B7-1M",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Bagari",
+      "label": "Bagari",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "KBS_vest",
+      "label": "KBS Strelok",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Korsar_item",
+      "label": "Korsar M3",
+      "camos": {
+        "Multicam": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Olive": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "RangerGreen": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "Flecktarn": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        },
+        "CoyoteBrown": {
+          "angles": [
+            "front",
+            "front_right",
+            "side_right",
+            "back",
+            "side_left",
+            "top"
+          ]
+        }
+      }
+    }
+  ],
+  "sheets": [
+    "00_helmets_angles_Multicam.png",
+    "00_vests_angles_Multicam.png",
+    "sheets/helmet_6b7-1m_Multicam_angles.png",
+    "sheets/helmet_tor2l_Multicam_angles.png",
+    "sheets/helmet_tor_l_Multicam_angles.png",
+    "sheets/helmet_tor_m_Multicam_angles.png",
+    "sheets/helmet_tor_s_Multicam_angles.png",
+    "sheets/helmets_all_CoyoteBrown.png",
+    "sheets/helmets_all_Flecktarn.png",
+    "sheets/helmets_all_Multicam.png",
+    "sheets/helmets_all_Olive.png",
+    "sheets/helmets_all_RangerGreen.png",
+    "sheets/vest_Bagari_Multicam_angles.png",
+    "sheets/vest_KBS_vest_Multicam_angles.png",
+    "sheets/vest_Korsar_item_Multicam_angles.png",
+    "sheets/vests_all_CoyoteBrown.png",
+    "sheets/vests_all_Flecktarn.png",
+    "sheets/vests_all_Multicam.png",
+    "sheets/vests_all_Olive.png",
+    "sheets/vests_all_RangerGreen.png"
+  ]
+}

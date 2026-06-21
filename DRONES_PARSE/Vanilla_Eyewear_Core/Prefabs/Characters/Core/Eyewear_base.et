@@ -1,0 +1,67 @@
+GenericEntity {
+ ID "559C7E9ADCAE6DAC"
+ components {
+  InventoryItemComponent "{559C7E9ADCAE6DD3}" {
+   Attributes ItemAttributeCollection "{559C7E9ADCAE6DCD}" {
+    ItemDisplayName UIInfo "{559C7E9ADCAE6DCF}" {
+     Name "#AR-Eyewear_Name"
+     Description "#AR-Eyewear_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{559C7E9ADCAE6DCA}" {
+     Weight 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{559C7E9ADCAE6DC6}" {
+      FOV 60
+     }
+    }
+   }
+  }
+  MeshObject "{559C7E9ADCAE6DC2}" {
+   Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   InheritVisibility 1
+  }
+  RigidBody "{559C7E9ADCAE6DFD}" {
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_SoundDataComponent "{5B18D20905568A3E}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D209080A5D15}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{CC0E5A1324E761C1}Sounds/Items/_SharedData/Drop/Items_Drop_Generic.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{559C7E9ADCAE6DFF}" {
+  }
+  ActionsManagerComponent "{559C7E9ADCAE6DDE}" {
+   ActionContexts {
+    UserActionContext "{559C7E9ADCAE6DDA}" {
+     ContextName "default"
+     Position PointInfo "{559C7E9ADCAE6DD5}" {
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{52E6EC76EE11E5C2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+    SCR_EquipClothAction "{52E6EC76ED30030B}" : "{83B98F1A96591AC6}Prefabs/Characters/Core/Actions/EquipClothAction.conf" {
+    }
+   }
+  }
+  RplComponent "{559C7E9ADCAE6DF4}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+ }
+}

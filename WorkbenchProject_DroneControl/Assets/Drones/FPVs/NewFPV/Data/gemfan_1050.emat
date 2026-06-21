@@ -1,0 +1,5 @@
+MatPBRBasic {
+ RoughnessScale 0.289
+ BCRMap "{EF9CB997B9B7EFF4}Assets/Drones/FPVs/NewFPV/Data/gemfan_1050_alb.edds"
+ NMOMap "{98FF4ABE72282D1C}Assets/Drones/FPVs/NewFPV/Data/gemfan_1050_norm.edds"
+}

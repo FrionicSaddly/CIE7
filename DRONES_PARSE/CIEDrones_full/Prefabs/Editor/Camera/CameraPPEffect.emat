@@ -1,0 +1,5 @@
+ColorsEffect {
+ Enabled 0
+ OverlayFactor 0.01
+ OverlayColor 0.973 0.973 0.973 0
+}

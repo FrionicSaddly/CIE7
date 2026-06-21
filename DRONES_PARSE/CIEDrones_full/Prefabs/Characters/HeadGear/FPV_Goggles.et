@@ -1,0 +1,32 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{659F1EAD965D8094}" {
+    ItemDisplayName UIInfo "{659F1EAD965D8084}" {
+     Description "#Drone_Goggles_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{659F1EAD965D808A}" {
+     Weight 0.6
+     SizeSetupStrategy Manual
+     ItemDimensions 5 5 5
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{659F1EAD965D80F0}" {
+      CameraOrbitAngles -15 25 0
+      CameraDistanceToItem 1
+     }
+    }
+   }
+  }
+  SAL_DroneCleanUpComponent "{684A911B474F8ED5}" {
+  }
+  CLBR_FPVNoSignalOverlayComponent "{8BFC7A0A1C2D4E6A}" {
+  }
+  CLBR_NoGarbageCleanupComponent "{684A911B4B89881F}" {
+  }
+  SCR_ItemOutfitFactionComponent "{659F1EAD965D80F8}" {
+   Enabled 0
+  }
+ }
+}

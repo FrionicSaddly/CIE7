@@ -1,0 +1,48 @@
+GenericEntity {
+ ID "7DC0F7000000060"
+ components {
+  MeshObject "{7DC0F70000000601}" {
+   Object "{D5A8CD39E0A9A48C}Assets/Drones/RU/RUBODI.xob"
+  }
+  RigidBody "{7DC0F70000000602}" {
+   Mass 15
+   LinearDamping 0.12
+  }
+  SlotManagerComponent "{7DC0F70000000603}" {
+   Slots {
+    EntitySlotInfo Rotor1 { Offset -0.4789 0.609 0.8207 Prefab "{223F26288A139BC6}Prefabs/Drones/DJIBase/BIGRotor.et" }
+    EntitySlotInfo Rotor2 { Offset 0.4789 0.609 0.8207 Prefab "{223F26288A139BC6}Prefabs/Drones/DJIBase/BIGRotor.et" }
+    EntitySlotInfo Rotor3 { Offset 0.4789 0.609 -0.8207 Prefab "{223F26288A139BC6}Prefabs/Drones/DJIBase/BIGRotor.et" }
+    EntitySlotInfo Rotor4 { Offset -0.4789 0.609 -0.8207 Prefab "{223F26288A139BC6}Prefabs/Drones/DJIBase/BIGRotor.et" }
+    EntitySlotInfo CameraBody { Offset 0 0.459 0.2498 Prefab "{A7155A581F6F2F6E}Prefabs/Drones/DJIBase/RUBIGCamera.et" }
+   }
+  }
+  ActionsManagerComponent "{7DC0F70000000604}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000605}" {
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000606}" { Offset 0 0.25 0 }
+     Radius 1.5
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000607}" { ParentContextList { "default" } }
+    CIE7_DC_FPVDisconnectAction "{7DC0F70000000608}" { ParentContextList { "default" } }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F70000000609}" {
+   m_sFlightProfileName "DJI S2000 TM-62 heavy lift"
+   m_fFrameMassKg 4.8
+   m_fPayloadMassKg 10
+   m_fAgility 0.42
+   m_fMaxHorizontalSpeed 11
+   m_fMaxClimbSpeed 2.8
+   m_fHorizontalAcceleration 2.3
+   m_fVerticalAcceleration 1.6
+   m_fYawRateDegPerSec 28
+   m_fMinResponsiveness 0.12
+  }
+  RplComponent "{7DC0F7000000060A}" {}
+ }
+ coords 0 0 0
+}

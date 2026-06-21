@@ -1,0 +1,107 @@
+GenericEntity : "{9B625CAE6DEE1DAB}Prefabs/Items/Equipment/Tripods/M2/Part_M2_Gun.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{D5A8CD39E0A9A48C}Assets/Drones/RU/RUBODI.xob"
+  }
+  SCR_DeployableInventoryItemInventoryComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5222EB4D07D865FA}" {
+     Name "#Drone_frame"
+     Description ""
+     m_aItemHints {
+      SCR_DeployableHintUIInfo "{6550AB11AF606194}" {
+       Name "#AR-Item_Hint_DeployableMainPart"
+       Description "#Drone_name_TMRU"
+       IconSetName "Icon_Task_Seize_Relay_UI"
+       m_iVariantId 1
+      }
+      SCR_InventoryItemHintUIInfo "{65568825C7585338}" {
+      }
+      SCR_CombiningInventoryItemHintUIInfo "{673ABEAF4AA16B63}" {
+       Name "#Hands_tools"
+       Icon "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+       IconSetName "Icon_Task_Seize_Relay_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 5
+     RestingAdditiveRotationLS 0 0 0
+     RestingAdditiveOffsetLS 0 0 0
+    }
+   }
+   m_bForceItemDropOnCharacterPosition 1
+  }
+  SCR_DeployablePlaceableItemComponent "{673ABEAF4AA16B9F}" {
+   m_eIgnoredPhysicsLayers 424148992
+   m_eMeasurementMethod FROM_CENTER_OF_MASS
+   m_fMaxPlacementDistance 2.5
+   m_ePlacementType XYZ
+   m_bForwardAwayFromPlayer 1
+   m_bAttachPlacedItemToTheSurfaceEntity 0
+   m_bCanBeForcedPlaced 1
+  }
+  SCR_MultiPartDeployableItemComponent "{673ABEAF4AA16B81}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{673ABEAF4AA16B89}" {
+     m_iVariantId 1
+     m_sReplacementPrefab "{2A55232AD2C3BDD0}Prefabs/Drones/Drones/RUBIGTM62Drop.et"
+     m_sPreviewObject "{A849C204CC696D5A}Prefabs/Items/Equipment/DJIS2000_PREV.et"
+     m_aRequiredElements {
+      SCR_RequiredDeployablePart "{673ABEAF4AA16B88}" {
+       m_sPrefab "{91E01404A709F774}Prefabs/Items/Equipment/LOPASTIRU.et"
+       m_sPartName "#Drone_lopasti"
+      }
+      SCR_RequiredDeployablePart "{673ABEAF4AA1E36A}" {
+       m_sPrefab "{8AB30E980BE3AB87}Prefabs/Items/Equipment/BATTRU.et"
+       m_sPartName "#Vampire_battery"
+      }
+     }
+     m_vReplacementPrefabBoundingBoxMins -0.55 0.05 -1.55
+     m_vReplacementPrefabBoundingBoxMaxs 0.55 0.8 0.8
+     m_fMaxAllowedTilt 25
+    }
+   }
+   m_bSearchInUserInventory 1
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   WornMaterialsOverride {
+    "{39223195052750BE}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Data/BAGDRONE.emat"
+   }
+   ItemModel "{D5A8CD39E0A9A48C}Assets/Drones/RU/RUBODI.xob"
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   additionalActions {
+    SCR_PickUpItemAction "{51EC842E3A187379}" {
+     "Sort Priority" 1
+    }
+    SCR_DeployMultiPartInventoryItemAction "{673ABEAF4AA1E317}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{673ABEAF4AA1E309}" {
+      Name "#Assemble_drone_TM"
+      m_sIconName "tools"
+     }
+     Duration 10
+     "Sort Priority" -1
+     m_iVariantId 1
+     m_bCheckTilt 1
+     m_bCheckForAvailableSpace 1
+     m_bShowVisualisation 1
+    }
+    SCR_EquipClothAction "{6864893052A7296F}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6864893050A3685D}" {
+      Name "#AR-Inventory_Equip"
+      m_sIconName "pick-up"
+     }
+    }
+   }
+  }
+ }
+ coords -3.271 1.814 0.781
+}

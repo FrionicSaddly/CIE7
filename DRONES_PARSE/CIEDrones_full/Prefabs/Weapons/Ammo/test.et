@@ -1,0 +1,79 @@
+Projectile : "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et" {
+ ID "5098E3DEA78F878B"
+ components {
+  CollisionTriggerComponent "{60AC9441243E3504}" {
+   Enabled 0
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66448E9CBD7626AB}" {
+     Enabled 0
+    }
+    AIExplosionEffect "{620E9EA150622FA0}" {
+     Enabled 0
+    }
+    HitSoundEffect "{686CF038C6F39A53}" {
+     Filename "{ADFA2EE0A8127F18}Sounds/Weapons/Grenades/_SharedData/Weapons_Grenade_Impacts_Generic.acp"
+     MinDistance 0.1
+    }
+   }
+   HAS_VALID_DIRECTION 0
+  }
+  MeshObject "{5098E3DEA78F87BE}" {
+   Object "{F4C76CC6740BD4A6}Assets/Weapons/Grenades/RGD5/Grenade_Rgd5.xob"
+   PixelSizeScale 10
+   CastShadow 0
+   BoundingBox AABBBoundingVolume "{686950E0D1FCF9B3}" {
+    Mins -0.041 -0.041 -0.223
+    Maxs 0.041 0.041 0.091
+   }
+  }
+  RigidBody "{60AC9440016FD3D4}" {
+   Active Active
+   CCDRadius 0.1
+  }
+  SAL_DropperGrenadeComponent "{686950E03E45846A}" {
+   m_fFuzeTime 0
+   m_bIsMine 1
+   m_rMine "{4DECEDF9B2E7ACE6}Prefabs/Drones/DJIBase/RGD5GrenadeDropper.et"
+  }
+  SCR_MortarShellGadgetComponent "{60AC94402A1A228B}" {
+   Enabled 0
+  }
+  SCR_SoundDataComponent "{60C8EAEE46159213}" {
+   Enabled 0
+  }
+  SCR_VisibleInventoryItemComponent "{52627A115A9FDADB}" {
+   Enabled 0
+  }
+  ShellMoveComponent "{5098E3DEA78F87A3}" {
+   InitSpeed 0
+   InitSpeedVariation 0
+   BallisticTableConfig "{DE05D35E129A681F}Configs/Weapons/AIBallisticTables/AIBT_Rocket_Base.conf"
+  }
+  SlotManagerComponent "{629C6AA0D8D852AB}" {
+   Enabled 0
+   Slots {
+    EntitySlotInfo chargeRing0 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing1 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing2 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing3 {
+     Enabled 0
+    }
+   }
+  }
+  ActionsManagerComponent "{51A2B9D50D603C79}" {
+   Enabled 0
+  }
+  RplComponent "{51A2B9D6823E09EC}" {
+   "Parent Node From Parent Entity" 1
+  }
+ }
+ ProjectileVisibleTimeScale 60
+ ProjectileModel "{F4C76CC6740BD4A6}Assets/Weapons/Grenades/RGD5/Grenade_Rgd5.xob"
+ CartridgeModel "{F4C76CC6740BD4A6}Assets/Weapons/Grenades/RGD5/Grenade_Rgd5.xob"
+}

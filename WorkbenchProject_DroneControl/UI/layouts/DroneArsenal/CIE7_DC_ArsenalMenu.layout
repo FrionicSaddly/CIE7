@@ -1,0 +1,145 @@
+FrameWidgetClass {
+ Name "CIE7_DC_ArsenalMenu"
+ Slot LayoutSlot "{7DC0CC0000010001}" {
+ }
+ "Ignore Cursor" 0
+ {
+  ImageWidgetClass "{7DC0CC0000010002}" {
+   Name "Backdrop"
+   Slot FrameWidgetSlot "{7DC0CC0000010003}" {
+   }
+   Color 0 0 0 0.55
+  }
+  SizeLayoutWidgetClass "{7DC0CC0000010004}" {
+   Name "DialogSize"
+   Slot FrameWidgetSlot "{7DC0CC0000010005}" {
+    Anchor 0.5 0.5 0.5 0.5
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 720
+    OffsetRight -720
+    SizeY 560
+    OffsetBottom -560
+    Alignment 0.5 0.5
+   }
+   AllowWidthOverride 1
+   WidthOverride 720
+   AllowHeightOverride 1
+   HeightOverride 560
+   {
+    OverlayWidgetClass "{7DC0CC0000010006}" {
+     Name "DialogBase"
+     Slot AlignableSlot "{7DC0CC0000010007}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{7DC0CC0000010008}" {
+       Name "Background"
+       Slot OverlayWidgetSlot "{7DC0CC0000010009}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.08 0.08 0.08 0.96
+      }
+      VerticalLayoutWidgetClass "{7DC0CC000001000A}" {
+       Name "ContentLayout"
+       Slot OverlayWidgetSlot "{7DC0CC000001000B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        HorizontalLayoutWidgetClass "{7DC0CC000001000C}" {
+         Name "Header"
+         Slot LayoutSlot "{7DC0CC000001000D}" {
+          HorizontalAlign 3
+          Padding 16 12 16 8
+         }
+         {
+          TextWidgetClass "{7DC0CC000001000E}" {
+           Name "TitleText"
+           Slot LayoutSlot "{7DC0CC000001000F}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Text "CIE7 Drone Arsenal"
+           "Font Size" 26
+           "Min Font Size" 26
+           FontProperties FontProperties "{7DC0CC0000010010}" {
+            Font "{CD2634D279AB011A}UI/Fonts/Roboto/Roboto_Bold.fnt"
+           }
+          }
+          ButtonWidgetClass "{7DC0CC0000010011}" {
+           Name "CloseButton"
+           Slot LayoutSlot "{7DC0CC0000010012}" {
+            VerticalAlign 1
+           }
+           {
+            TextWidgetClass "{7DC0CC0000010013}" {
+             Name "CloseText"
+             Slot ButtonWidgetSlot "{7DC0CC0000010014}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Text "X"
+             "Font Size" 18
+             "Min Font Size" 18
+             FontProperties FontProperties "{7DC0CC0000010015}" {
+              Font "{CD2634D279AB011A}UI/Fonts/Roboto/Roboto_Bold.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        ImageWidgetClass "{7DC0CC0000010016}" {
+         Name "Separator"
+         Slot LayoutSlot "{7DC0CC0000010017}" {
+          HorizontalAlign 3
+         }
+         Color 0.85 0.4 0.05 1
+         Size 0 3
+        }
+        ScrollLayoutWidgetClass "{7DC0CC0000010018}" {
+         Name "GridScroll"
+         Slot LayoutSlot "{7DC0CC0000010019}" {
+          Padding 12 12 12 12
+          SizeMode Fill
+         }
+         {
+          WrapLayoutWidgetClass "{7DC0CC000001001A}" {
+           Name "DroneGrid"
+          }
+         }
+        }
+        ImageWidgetClass "{7DC0CC000001001B}" {
+         Name "StatusSeparator"
+         Slot LayoutSlot "{7DC0CC000001001C}" {
+          HorizontalAlign 3
+         }
+         Color 0.2 0.2 0.2 1
+         Size 0 2
+        }
+        TextWidgetClass "{7DC0CC000001001D}" {
+         Name "StatusText"
+         Slot LayoutSlot "{7DC0CC000001001E}" {
+          HorizontalAlign 3
+          Padding 16 8 16 12
+         }
+         Text " "
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{7DC0CC000001001F}" {
+          Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

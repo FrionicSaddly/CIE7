@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7AD2FAD088F160BD}/Prefabs/Drones/CIE7_FPV/CIE7_DC_DJIS2000_TM62_Heavy_RU.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

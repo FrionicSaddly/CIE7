@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+0BE24A2E5CF4D7A8
+}/
+Assets/Drones/FPV/FPV_DOP.xob
+"
+ Configurations {
+  
+TXOCommonClass
+ PC {
+  }
+  
+TXOCommonClass
+ XBOX_ONE : PC {
+  }
+  
+TXOCommonClass
+ XBOX_SERIES : PC {
+  }
+  
+TXOCommonClass
+ PS4 : PC {
+  }
+  
+TXOCommonClass
+ PS5 : PC {
+  }
+  
+TXOCommonClass
+ HEADLESS : PC {
+  }
+ }
+}

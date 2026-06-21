@@ -1,0 +1,91 @@
+﻿GenericEntity {
+ ID "7DC0F70000000300"
+ components {
+  MeshObject "{7DC0F70000000301}" {
+   Object "Assets/Drones/MAVIC/DJIPRO.xob"
+  }
+  RigidBody "{7DC0F70000000302}" {
+   Mass 1.3
+   LinearDamping 0.12
+  }
+  SlotManagerComponent "{7DC0F70000000303}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.183 0.0771 0.1418
+     Angles -8.3434 -55.567 -4.1604
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.183 0.0771 0.1418
+     Angles -8.3434 55.567 5.681
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.1426 0.056 -0.1368
+     Angles -7.0445 -148.69231 3.6334
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.1426 0.056 -0.1368
+     Angles -5.7468 148.6095 -2.4905
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo CameraBody {
+     Offset 0 0.0613 0.1517
+     Prefab "Prefabs/Drones/DJIBase/DJIPROCamera.et"
+    }
+    EntitySlotInfo CameraRotator {
+     Offset 0 0.0619 0.1178
+     Prefab "Prefabs/Drones/DJIBase/DJIPROCameraRotator.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{7DC0F70000000304}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000305}" {
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000306}" {
+      Offset 0 0.12 0
+     }
+     Radius 1.2
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000307}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F70000000308}" {
+      Name "#CIE7_DC_FPV_ConnectDrone"
+      m_sIconName "dualsense-controller"
+     }
+    }
+    CIE7_DC_FPVDisconnectAction "{7DC0F70000000309}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F7000000030A}" {
+      Name "#CIE7_DC_FPV_Disconnect"
+      m_sIconName "cancel"
+     }
+    }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F7000000030B}" {
+   m_sFlightProfileName "Mavic light dropper"
+   m_fFrameMassKg 0.95
+   m_fPayloadMassKg 0.45
+   m_fAgility 1.05
+   m_fMaxHorizontalSpeed 16
+   m_fMaxClimbSpeed 6
+   m_fDrag 7
+   m_fHorizontalAcceleration 9
+   m_fVerticalAcceleration 5
+   m_fYawRateDegPerSec 85
+   m_fMinResponsiveness 0.28
+  }
+  RplComponent "{7DC0F7000000030C}" {
+  }
+ }
+ coords 0 0 0
+}

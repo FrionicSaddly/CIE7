@@ -1,0 +1,33 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "089DED92C0C67FD8"
+ components {
+  MeshObject "{
+   Object "{B4A87875CC273095}Assets/Characters/HeadGear/CIE7/6b7-1m/6b7-1m.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{1DF267214AADEBC1}Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Coyote.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName SCR_ItemHintUIInfo "{
+     Name "6B7-1M (CoyoteBrown)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 1.2
+     SizeSetupStrategy Manual
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutHeadCoverArea "{5DB09132BBC2018D}" {
+   }
+   ItemMaterialsOverride {
+    "{1DF267214AADEBC1}Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Coyote.emat"
+   }
+  }
+ }
+}

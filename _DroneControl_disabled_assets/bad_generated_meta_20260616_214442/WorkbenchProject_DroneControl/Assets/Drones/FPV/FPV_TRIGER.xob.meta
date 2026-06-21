@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+22C3976A961543D1
+}/
+Assets/Drones/FPV/FPV_TRIGER.xob
+"
+ Configurations {
+  
+XOBResourceClass
+ PC {
+  }
+  
+XOBResourceClass
+ XBOX_ONE : PC {
+  }
+  
+XOBResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+XOBResourceClass
+ PS4 : PC {
+  }
+  
+XOBResourceClass
+ PS5 : PC {
+  }
+  
+XOBResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

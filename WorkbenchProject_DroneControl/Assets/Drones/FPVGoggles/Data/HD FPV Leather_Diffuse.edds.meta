@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{AC9BFC41460A32B1}Assets/Drones/FPVGoggles/Data/HD FPV Leather_Diffuse.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

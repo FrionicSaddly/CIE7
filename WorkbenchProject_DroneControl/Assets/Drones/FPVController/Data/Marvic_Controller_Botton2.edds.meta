@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{552AA7A64ACC9C5B}Assets/Drones/FPVController/Data/Marvic_Controller_Botton2.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_BCR.edds"
+ NMOMap "Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_NMO.edds"
+}

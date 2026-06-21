@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1A987C287522679A}/Assets/Drones/FPV/FPV_BODI.xob"
+ Configurations {
+  TXOCommonClass PC {
+  }
+  TXOCommonClass XBOX_ONE : PC {
+  }
+  TXOCommonClass XBOX_SERIES : PC {
+  }
+  TXOCommonClass PS4 : PC {
+  }
+  TXOCommonClass PS5 : PC {
+  }
+  TXOCommonClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,62 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{659F1EAD965D8094}" {
+    ItemDisplayName UIInfo "{659F1EAD965D8084}" {
+     Name "#Drone_Goggles"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{659F1EAD965D808A}" {
+     Weight 1
+     SizeSetupStrategy Volume
+     ItemVolume 300
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{659F1EAD965D80F0}" {
+      CameraOrbitAngles 0 0 0
+      CameraDistanceToItem 0.7
+      FOV 10
+     }
+    }
+   }
+  }
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{A73C7751D0035A24}Assets/Drones/FPVGoggles/NewFPVGogglesItem.xob"
+  }
+  SCR_ItemOutfitFactionComponent "{659F1EAD965D80F8}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{659F1EAD965D80E1}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{659F1EAD965D80E4}" {
+      m_AffiliatedFactionKey "US"
+      m_iOutfitFactionValue 15
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   AreaType LoadoutGooglesArea "{7DC0F90000000301}" {
+   }
+   WornModel "{42714431C70086CB}Assets/Drones/FPVGoggles/NewFPVGoggles.xob"
+   ItemModel "{A73C7751D0035A24}Assets/Drones/FPVGoggles/NewFPVGogglesItem.xob"
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   ActionContexts {
+    UserActionContext "{5112706CD4157AF3}" {
+     Position PointInfo "{5112706CD4157AF0}" {
+      Offset 0 0.1 0
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{52E6EC76EE11E5C2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+    SCR_EquipClothAction "{52E6EC76ED30030B}" : "{83B98F1A96591AC6}Prefabs/Characters/Core/Actions/EquipClothAction.conf" {
+    }
+   }
+  }
+  RplComponent "{5244E440DAA03DB6}" {
+   "Parent Node From Parent Entity" 0
+  }
+ }
+ coords 0.594 1.202 -1.52
+}

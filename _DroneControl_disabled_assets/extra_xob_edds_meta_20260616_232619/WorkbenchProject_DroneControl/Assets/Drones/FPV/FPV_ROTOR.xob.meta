@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+0B35B0B1EF933361
+}/
+Assets/Drones/FPV/FPV_ROTOR.xob
+"
+ Configurations {
+  
+TXOCommonClass
+ PC {
+  }
+  
+TXOCommonClass
+ XBOX_ONE : PC {
+  }
+  
+TXOCommonClass
+ XBOX_SERIES : PC {
+  }
+  
+TXOCommonClass
+ PS4 : PC {
+  }
+  
+TXOCommonClass
+ PS5 : PC {
+  }
+  
+TXOCommonClass
+ HEADLESS : PC {
+  }
+ }
+}

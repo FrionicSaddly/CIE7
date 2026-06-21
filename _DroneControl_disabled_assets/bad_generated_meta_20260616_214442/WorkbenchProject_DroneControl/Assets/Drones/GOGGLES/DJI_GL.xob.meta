@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+0EB89E3C3F6D69AD
+}/
+Assets/Drones/GOGGLES/DJI_GL.xob
+"
+ Configurations {
+  
+XOBResourceClass
+ PC {
+  }
+  
+XOBResourceClass
+ XBOX_ONE : PC {
+  }
+  
+XOBResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+XOBResourceClass
+ PS4 : PC {
+  }
+  
+XOBResourceClass
+ PS5 : PC {
+  }
+  
+XOBResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

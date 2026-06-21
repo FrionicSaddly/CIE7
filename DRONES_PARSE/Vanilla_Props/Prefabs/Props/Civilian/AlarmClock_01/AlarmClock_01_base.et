@@ -1,0 +1,36 @@
+GenericEntity : "{4CC2C69DE1AEF103}Prefabs/Props/Core/Destructible_Props_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  SignalsManagerComponent "{550AC7FB147196A5}" {
+  }
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{5424C2637479A43D}Assets/Props/Civilian/AlarmClock_01/AlarmClock_01.xob"
+  }
+  RigidBody "{5872F0EB7DFB5A9D}" {
+   Mass 10
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  ProcAnimComponent "{550D3055C9A7FA5A}" {
+   Parameters {
+    ProcAnimParams "{550D3055C4B9596F}" {
+     ResourceName "{8874E8B89A7D57F1}anims/proc/Clock_hands.pap"
+     BoneNames {
+      "HourHand" "MinuteHand"
+     }
+     SimulateOnDedicatedServer 0
+    }
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   m_fBaseHealth 400
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{5624A88DC2D9928D}" {
+   Enabled 1
+  }
+ }
+ coords 1333.602 32.001 2181.522
+ angleY 68
+}

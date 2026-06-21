@@ -1,0 +1,35 @@
+GenericEntity : "{45557281F1F61B43}Prefabs/Drones/DJIBase/82GrenadeDropper.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{299588829D57B4DD}Assets/Weapons/Ammo/Shells/81mm_Mortar_M252/Shell_81mm_HE_M821.xob"
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 4.5
+   LinearDamping 0
+   AngularDamping 0
+   ResponseIndex "Normal"
+   ModelGeometry 0
+   Geometries {
+    PhysicsSphereGeometry a {
+     Layers 0x82 0
+     Mass 3
+     Radius 0.15
+    }
+   }
+   CCDRadius 0.05
+  }
+  SAL_FailSafeDetonatorComponent "{68455B6DB03472CF}" {
+   m_fFailSafeTime 21
+  }
+  SCR_ExplosiveTriggerComponent "{662493C456C45CB6}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{662493C44177B8DB}" {
+     EffectPrefab "{6B8EE808E69A69E0}Prefabs/Weapons/Warheads/Warhead_Shell_HE_M821.et"
+    }
+   }
+   HAS_VALID_DIRECTION 1
+  }
+ }
+ coords 0.165 0.412 0.428
+}

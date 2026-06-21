@@ -1,0 +1,6 @@
+GenericEntity : "{2C8170CE0F65A1D3}Prefabs/Items/CIE7_FPV/CIE7_DC_FPV_Controller_CIE.et" {
+ coords 128.44 1 127.731
+}
+GenericEntity : "{4F96910D1B918F4C}Prefabs/Items/CIE7_FPV/CIE7_DC_FPV_Goggles_CIE.et" {
+ coords 128.385 1 129.021
+}

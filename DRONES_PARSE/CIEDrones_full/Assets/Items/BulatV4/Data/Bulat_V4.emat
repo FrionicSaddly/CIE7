@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{FF6A61A47B28C887}Assets/Items/BulatV4/Data/Bulat_V4_BCR.edds"
+ NMOMap "{C7B2DA36A25F9A19}Assets/Items/BulatV4/Data/Bulat_V4_NMO.edds"
+}

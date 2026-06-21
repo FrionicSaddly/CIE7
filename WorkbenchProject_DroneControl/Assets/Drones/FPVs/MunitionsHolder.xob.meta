@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F4777308D7A7A69A}Assets/Drones/FPVs/MunitionsHolder.xob"
+ Configurations {
+  TXOCommonClass PC {
+  }
+  TXOCommonClass XBOX_ONE : PC {
+  }
+  TXOCommonClass XBOX_SERIES : PC {
+  }
+  TXOCommonClass PS4 : PC {
+  }
+  TXOCommonClass PS5 : PC {
+  }
+  TXOCommonClass HEADLESS : PC {
+  }
+ }
+}

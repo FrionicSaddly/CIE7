@@ -1,0 +1,63 @@
+{
+  "key": "tor2l",
+  "kind": "helmet",
+  "target_faces": 6500,
+  "mesh": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\mesh\\tor2l_gameready.obj",
+  "fbx": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\mesh\\tor2l_gameready.fbx",
+  "mesh_stats": {},
+  "textures": {
+    "Multicam": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Multicam\\tor2l_base.png",
+      "source": "CIE7_procedural_bake_zoned",
+      "zone_mask": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\PREMIUM_RETOPO\\tor2l\\tor2l_zone_mask.png",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Multicam\\tor2l_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Multicam\\tor2l_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Multicam\\tor2l_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Multicam\\tor2l_metallic.png"
+    },
+    "Olive": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Olive\\tor2l_base.png",
+      "source": "CIE7_procedural_bake_zoned",
+      "zone_mask": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\PREMIUM_RETOPO\\tor2l\\tor2l_zone_mask.png",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Olive\\tor2l_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Olive\\tor2l_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Olive\\tor2l_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Olive\\tor2l_metallic.png"
+    },
+    "RangerGreen": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\RangerGreen\\tor2l_base.png",
+      "source": "CIE7_procedural_bake_zoned",
+      "zone_mask": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\PREMIUM_RETOPO\\tor2l\\tor2l_zone_mask.png",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\RangerGreen\\tor2l_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\RangerGreen\\tor2l_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\RangerGreen\\tor2l_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\RangerGreen\\tor2l_metallic.png"
+    },
+    "Flecktarn": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Flecktarn\\tor2l_base.png",
+      "source": "CIE7_procedural_bake_zoned",
+      "zone_mask": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\PREMIUM_RETOPO\\tor2l\\tor2l_zone_mask.png",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Flecktarn\\tor2l_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Flecktarn\\tor2l_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Flecktarn\\tor2l_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\Flecktarn\\tor2l_metallic.png"
+    },
+    "CoyoteBrown": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\CoyoteBrown\\tor2l_base.png",
+      "source": "CIE7_procedural_bake_zoned",
+      "zone_mask": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\PREMIUM_RETOPO\\tor2l\\tor2l_zone_mask.png",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\CoyoteBrown\\tor2l_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\CoyoteBrown\\tor2l_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\CoyoteBrown\\tor2l_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\tor2l\\textures\\CoyoteBrown\\tor2l_metallic.png"
+    }
+  },
+  "camos": [
+    "Multicam",
+    "Olive",
+    "RangerGreen",
+    "Flecktarn",
+    "CoyoteBrown"
+  ],
+  "texture_mode": "CIE7_procedural"
+}

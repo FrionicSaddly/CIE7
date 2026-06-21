@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+4D94A3E99368FF0B
+}/
+Assets/Drones/FPV/Data/PG7VL_NMO.edds
+"
+ Configurations {
+  
+SourceTextureClass
+ PC {
+  }
+  
+SourceTextureClass
+ XBOX_ONE : PC {
+  }
+  
+SourceTextureClass
+ XBOX_SERIES : PC {
+  }
+  
+SourceTextureClass
+ PS4 : PC {
+  }
+  
+SourceTextureClass
+ PS5 : PC {
+  }
+  
+SourceTextureClass
+ HEADLESS : PC {
+  }
+ }
+}

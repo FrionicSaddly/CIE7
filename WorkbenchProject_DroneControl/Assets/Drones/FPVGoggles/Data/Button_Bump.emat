@@ -1,0 +1,8 @@
+MatPBRBasic {
+ Color 0 0 0 1
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ RoughnessScale 0.667
+ MetalnessScale 0.578
+ NMOMap "{82DDBC2F0A292E18}Assets/Drones/FPVGoggles/Data/Button_Normal.edds"
+}

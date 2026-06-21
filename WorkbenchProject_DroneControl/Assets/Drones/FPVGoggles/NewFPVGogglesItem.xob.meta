@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A73C7751D0035A24}Assets/Drones/FPVGoggles/NewFPVGogglesItem.xob"
+ Configurations {
+  TXOCommonClass PC {
+  }
+  TXOCommonClass XBOX_ONE : PC {
+  }
+  TXOCommonClass XBOX_SERIES : PC {
+  }
+  TXOCommonClass PS4 : PC {
+  }
+  TXOCommonClass PS5 : PC {
+  }
+  TXOCommonClass HEADLESS : PC {
+  }
+ }
+}

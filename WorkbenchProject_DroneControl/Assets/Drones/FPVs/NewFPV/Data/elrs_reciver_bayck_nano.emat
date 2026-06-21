@@ -1,0 +1,5 @@
+MatPBRBasic {
+ RoughnessScale 0.822
+ BCRMap "{0B52792D992C8A5D}Assets/Drones/FPVs/NewFPV/Data/elrs_reciver_bayck_nano_alb.edds"
+ NMOMap "{FF8980F1519236FF}Assets/Drones/FPVs/NewFPV/Data/elrs_reciver_bayck_nano_norm.edds"
+}

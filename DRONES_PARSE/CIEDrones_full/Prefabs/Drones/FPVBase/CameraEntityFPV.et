@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "659881E0B8B97EA1"
+ components {
+  CLBR_FPVHardCameraComponent "{6848EE5BE085B34D}" {
+   m_fPitchMax 30
+  }
+  SAL_GimbalCameraComponent "{659881E0B8B97EA8}" {
+   m_GimbalMode Combined
+   m_bAutoByDroneStab 0
+   m_bRunWhenDroneStabilized 0
+  }
+ }
+}

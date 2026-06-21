@@ -1,0 +1,17 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "7DC0F90000000200"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{622DEEBA798BB4CB}Assets/Characters/HeadGear/Helmet_PASGT/Helmet_PASGT_01_goggles_item.xob"
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornModel "{42714431C70086CB}Assets/Drones/FPVGoggles/NewFPVGoggles.xob"
+   ItemModel "{A73C7751D0035A24}Assets/Drones/FPVGoggles/NewFPVGogglesItem.xob"
+  }
+  CIE7_DC_FPVGogglesComponent "{7DC0F90000000208}" {
+   m_bPowered 1
+   m_bNoSignalOverlay 0
+  }
+ }
+ coords 0 0 0
+}

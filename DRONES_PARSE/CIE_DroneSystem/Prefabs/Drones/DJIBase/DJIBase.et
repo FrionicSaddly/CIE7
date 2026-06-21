@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "659863D5118F3377"
+ components {
+  SAL_DroneBatteryComponent "{65AAA9DA6F0BB1F5}" {
+   m_fMaxBattery 1200
+  }
+  SAL_DroneRangeFinderComponent "{65AD4D53172F854B}" {
+   m_fMaxRange 4000
+  }
+  SAL_DroneSignalComponent "{65AAA9DA6B1749D7}" {
+   m_fDroneRange 5000
+  }
+ }
+}

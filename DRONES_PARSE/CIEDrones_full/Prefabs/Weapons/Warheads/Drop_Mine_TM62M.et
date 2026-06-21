@@ -1,0 +1,27 @@
+GenericEntity : "{BD25277C883BF4DC}Prefabs/Weapons/Warheads/Warhead_Mine_TM62M.et" {
+ ID "59EC9891849E0D83"
+ components {
+  BaseTriggerComponent "{55129E81CBAA1390}" {
+   PROJECTILE_EFFECTS {
+    ExplosionDamageContainer "{5A12D2D8ABE24913}" {
+     ExplosionEffects {
+      BaseExplosionDamage "{5D8D1EB3EF9D02C6}" {
+       DamageValue 4000
+       DamageDistance 0.6
+      }
+      BaseExplosionDamage "{5D8D1EB3EBB36077}" {
+       DamageDistance 1
+      }
+      ExplosionImpulseEffect "{5E6D1CEE09A33086}" {
+       DamageDistance 1
+      }
+      ExplosionFragmentationEffect "{567CBC1D7AB652C7}" {
+       DamageDistance 1
+      }
+     }
+    }
+   }
+   HAS_VALID_DIRECTION 1
+  }
+ }
+}

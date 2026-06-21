@@ -1,0 +1,15 @@
+ImageWidgetClass "{6726C0610B7FD0A8}" {
+ Name "Grenade2"
+ Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+  PositionX 219.674
+  OffsetLeft 219.7
+  PositionY -15.783
+  OffsetTop -15.8
+  SizeX 167.8
+  OffsetRight -387.5
+  SizeY 113.8
+  OffsetBottom -98
+ }
+ Texture "{366BCC61F7E25D8C}UI/DJIHud/Data/grenadeHUD.edds"
+ Size 1024 1024
+}

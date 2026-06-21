@@ -1,0 +1,188 @@
+AudioClass {
+ signals {
+  SignalClass "8205" {
+   id 8205
+   name "Signal 8"
+   tl -456 -14.671
+   res "{5A053CBDE9F13FEC}Sounds/DroneRPMSignal.sig"
+   inputsport {
+    1
+   }
+   outputsport {
+    2
+   }
+   inputvalues {
+    35000
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    35000
+   }
+   path "{5A053CBDE9F13FEC}Sounds/DroneRPMSignal.sig"
+  }
+ }
+ sounds {
+  SoundClass "7177" {
+   id 7177
+   name "DRONE_ROTOR"
+   version 5
+   tl 332 20
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "3090:65" {
+       id 3090
+       port 65
+      }
+     }
+    }
+   }
+   outState 9227
+   outStatePort 79879
+  }
+ }
+ mixers {
+  MixerClass "9227" {
+   id 9227
+   name "OutputState 9"
+   version 4
+   tl 552 26
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:79879" {
+     id 79879
+     links {
+      ConnectionClass "7177:65" {
+       id 7177
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8192 0
+   }
+   path "{B764D803219C775E}Sounds/FinalMix.afm"
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ shaders {
+  ShaderClass "3090" {
+   id 3090
+   name "Shader 3"
+   version 5
+   tl 41.437 -7
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "6172:65" {
+       id 6172
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "5139:65" {
+       id 5139
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "4117:65" {
+       id 4117
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "2052:65" {
+       id 2052
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass "5139" {
+   id 5139
+   name "Amplitude 5"
+   version 5
+   tl 48.626 -219.754
+   curve "1/r"
+   outerRange 400
+   slopeFactor 3
+  }
+ }
+ frequency {
+  FrequencyClass "4117" {
+   id 4117
+   name "Frequency 4"
+   version 5
+   tl 54.626 -140.754
+   enableDistanceAtt 1
+  }
+ }
+ banks_local {
+  BankLocalClass "2052" {
+   id 2052
+   name "DroneBank"
+   version 7
+   tl -234.368 -5.576
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "8205:2" {
+       id 8205
+       port 2
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+   pu {
+    2 0
+   }
+   "Loop count" 255
+   "Infinite loop" 1
+   Samples {
+    AudioBankSampleClass "dronebig.wav" {
+     Filename "{9AE647B0B5F69341}Sounds/dronebig.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "6172" {
+   id 6172
+   name "Spatiality 6"
+   version 5
+   tl 49.341 -297.748
+   spatialFactor 1
+  }
+ }
+ version 1
+}

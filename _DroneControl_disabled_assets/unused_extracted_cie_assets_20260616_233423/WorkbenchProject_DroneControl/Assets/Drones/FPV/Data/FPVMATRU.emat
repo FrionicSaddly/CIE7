@@ -1,0 +1,9 @@
+MatPBRBasic {
+ Color 0.451 0.097 0.097 1
+ DiffuseIBL 1 0 0 1
+ SpecularIBL 1 0 0 1
+ Diffuse 1 0 0 1
+ Specular 1 0 0 1
+ BCRMap "Assets/Drones/FPV/Data/FPV_BCR.edds"
+ NMOMap "Assets/Drones/FPV/Data/FPV_NMO.edds"
+}

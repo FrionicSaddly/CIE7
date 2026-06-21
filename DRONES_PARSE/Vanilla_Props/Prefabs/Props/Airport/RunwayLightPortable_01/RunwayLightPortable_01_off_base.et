@@ -1,0 +1,43 @@
+GenericEntity : "{4CC2C69DE1AEF103}Prefabs/Props/Core/Destructible_Props_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{B7A07D952578486F}Assets/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01.xob"
+   Materials {
+    MaterialAssignClass "{5DF2E7B60AD4D23A}" {
+     SourceMaterial "RunwayLightPortable_01_light"
+     AssignedMaterial "{1A04FB4178F534EA}Assets/Props/Airport/RunwayLightPortable_01/Data/RunwayLightPortable_01_light_off.emat"
+    }
+   }
+  }
+  RigidBody "{5872F0EB7DFB5A9D}" {
+   Mass 5
+   LinearDamping 0.1
+   AngularDamping 0.1
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default : "{AF71026AA37B4DF3}Configs/Destruction/MultiphaseDestruction/HitZone/HitZone_Metal_Light.conf" {
+    }
+   }
+   m_fBaseHealth 800
+   m_fForceToDamageScale 200
+   m_fDamageThresholdMaximum 30000
+   m_DestroySpawnObjects {
+    SCR_DebrisSpawnable "{5DF2E7B16FE7CBE0}" : "{C2BD61C5E05B8971}Configs/Destruction/MultiphaseDestruction/FX_Debris/FX_Debris_Metal_Light.conf" {
+    }
+    SCR_ParticleSpawnable "{5DF2E7B16E913EB7}" {
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL
+  }
+  RplComponent "{5624A88DC2D9928D}" {
+   Enabled 1
+  }
+ }
+ coords 4.275 3.055 2.977
+}

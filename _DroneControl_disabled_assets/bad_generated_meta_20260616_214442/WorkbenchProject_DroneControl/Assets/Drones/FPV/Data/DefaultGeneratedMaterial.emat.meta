@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+242DCBEAEADC6922
+}/
+Assets/Drones/FPV/Data/DefaultGeneratedMaterial.emat
+"
+ Configurations {
+  
+EMATResourceClass
+ PC {
+  }
+  
+EMATResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EMATResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EMATResourceClass
+ PS4 : PC {
+  }
+  
+EMATResourceClass
+ PS5 : PC {
+  }
+  
+EMATResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

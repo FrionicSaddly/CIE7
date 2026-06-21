@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{74DB51F81AADFD62}Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_Flecktarn_BCR.edds"
+ NMOMap "{D72E5A99D616C1AC}Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_Flecktarn_NMO.edds"
+}

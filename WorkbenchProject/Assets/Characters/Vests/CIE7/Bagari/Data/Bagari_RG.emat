@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{0000000000000000}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_RG_BCR.edds"
+ NMOMap "{0000000000000000}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_RG_NMO.edds"
+}

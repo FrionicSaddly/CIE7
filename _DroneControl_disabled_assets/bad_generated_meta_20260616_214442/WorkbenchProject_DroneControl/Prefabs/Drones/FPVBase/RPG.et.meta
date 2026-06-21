@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+C9E1A258FB3728ED
+}/
+Prefabs/Drones/FPVBase/RPG.et
+"
+ Configurations {
+  
+EntityTemplateResourceClass
+ PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS4 : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS5 : PC {
+  }
+  
+EntityTemplateResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

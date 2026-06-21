@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{7A64EB7AF0EE2B33}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote_BCR.edds"
+ NMOMap "{3476ED1E52107864}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote_NMO.edds"
+}

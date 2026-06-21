@@ -1,0 +1,171 @@
+GenericEntity : "{7CED2E8704F6A347}Prefabs/Drones/FPVBase/Contacts.et" {
+ ID "658B340BE800639F"
+ components {
+  Persistence "{673B48E689FFEB83}" {
+  }
+  MeshObject "{658B340BD9325940}" {
+   Object "{21F6DA5A2B45E796}Assets/Drones/MAVIC/CASE.xob"
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   ModelGeometry 1
+  }
+  SAL_DroneCleanUpComponent "{6844A342A7541A96}" {
+   m_fMinutesTillCleanup 7
+  }
+  CLBR_NoGarbageCleanupComponent "{6844A342A3CAFB4A}" {
+  }
+  SCR_DamageManagerComponent "{65B933884B65AF78}" {
+   Enabled 0
+  }
+  SCR_GadgetComponent "{673C78E56DFC0D62}" {
+   m_eAnimVariable ADRIANOV
+  }
+  SCR_SoundDataComponent "{673B48E4414062B8}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D209080A5D15}" {
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{673B48E69CFF3A59}" {
+   Attributes SCR_ItemAttributeCollection "{673B48E6955C3C25}" {
+    ItemDisplayName SCR_InventoryUIInfo "{673B48E6E81CBD00}" {
+     Name "#DJI_case"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{673C915784C1782D}" {
+       Name "#DJIPRO_NORMAL"
+       Icon "{D43428C02A644C1B}UI/Imagesets/Tutorial-Courses/Tutorial-Courses.imageset"
+       IconSetName "RECON"
+      }
+      SCR_InventoryItemHintUIInfo "{673CA5E2BEA61C8D}" {
+       Name "#Drone_Goggles"
+       Icon "{D43428C02A644C1B}UI/Imagesets/Tutorial-Courses/Tutorial-Courses.imageset"
+       IconSetName "RECON"
+      }
+      SCR_InventoryItemHintUIInfo "{673CA5E288904CCA}" {
+       Name "#Drone_Controller"
+       Icon "{D43428C02A644C1B}UI/Imagesets/Tutorial-Courses/Tutorial-Courses.imageset"
+       IconSetName "RECON"
+      }
+      SCR_InventoryItemHintUIInfo "{673CA5E31BAA0AEF}" {
+       Name "#DJI_Battery_3"
+       Icon "{D43428C02A644C1B}UI/Imagesets/Tutorial-Courses/Tutorial-Courses.imageset"
+       IconSetName "RECON"
+      }
+      SCR_InventoryItemHintUIInfo "{673CA5E10473C241}" {
+       Name "#Hand_Wear"
+       Icon "{1F194112A4406D93}UI/Textures/InventoryIcons/InventoryIcons.imageset"
+       IconSetName "HandWear"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{673B48E63D5A95E7}" {
+     Weight 0.8
+     SizeSetupStrategy Manual
+     ItemDimensions 20 20 20
+     ItemVolume 8000
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{673B48E6106CD5EA}" {
+     AnimationAttachments {
+      AnimationAttachmentInfo "{5E02C300F160D879}" {
+       AnimGraph "{44A1E0130301E5F5}Assets/Items/Equipment/workspaces/MedicalKit_supplies.agr"
+       AnimInstance "{A9CBB5C81F08B71B}Assets/Items/Equipment/workspaces/MedicalKit_supplies.asi"
+       BindingName "Gadget"
+      }
+     }
+     HandAdditiveTranslation 0 -0.13 0.045
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{673B48E67CCC6FE7}" {
+      CameraOrbitAngles -10 10 0
+      CameraDistanceToItem 0.55
+      LodModel 0
+     }
+     CharacterModifierAttributes "{673C78E1652FE0E8}" {
+      StanceLimits 0.025 1
+      SpeedLimit 1.7
+      ADSSpeedLimit 1.7
+      SpeedLimitItemPrimaryAction 0
+      SpeedLimitHighready 1.7
+      CanBeEquippedInVehicle 0
+      AllowJumping 0
+     }
+    }
+    m_Size SLOT_2x2
+    m_eQuickSlotSize SLOT_1x1
+    m_SlotType SLOT_GADGETS_STORAGE
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 5001
+   MaxItemSize 20 20 20
+   SaveInLoadout 0
+   InitialStorageSlots {
+    LoadoutSlotInfo DRONE {
+     Prefab "{2D697E071D549479}Prefabs/Drones/Drones/DJIPRODropper.et"
+    }
+    LoadoutSlotInfo BATT {
+     Prefab "{21D0258AC9F69D4D}Prefabs/Items/Equipment/BATTDJIPRO.et"
+    }
+    LoadoutSlotInfo BATT2 {
+     Prefab "{21D0258AC9F69D4D}Prefabs/Items/Equipment/BATTDJIPRO.et"
+    }
+    LoadoutSlotInfo BATT3 {
+     Prefab "{21D0258AC9F69D4D}Prefabs/Items/Equipment/BATTDJIPRO.et"
+    }
+    LoadoutSlotInfo CONTROL {
+     Prefab "{E2434ED1318D8476}Prefabs/Characters/Items/DroneController.et"
+    }
+    LoadoutSlotInfo GOGGLES {
+     Prefab "{04D40D695AC69784}Prefabs/Characters/HeadGear/FPV_Goggles+.et"
+    }
+    LoadoutSlotInfo plus {
+     Prefab "{79EEB819B9BF27A4}Prefabs/Items/Equipment/FPVPODGLASS.et"
+    }
+   }
+   m_fMaxWeight 5
+  }
+  ActionsManagerComponent "{673B48E4B281CB09}" {
+   ActionContexts {
+    UserActionContext "{673B48E48DC33781}" {
+     ContextName "default"
+     Position PointInfo "{673B48E49F9E382B}" {
+      Offset 0 0.2073 0
+     }
+     Radius 0.2
+    }
+   }
+   additionalActions {
+    SCR_OpenStorageAction "{673C78E13B272045}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{673C78E13356CBDD}" {
+      Name "#AR-Inventory_OpenStorage"
+     }
+    }
+    SCR_PickUpItemAction "{673B48E4FEC7BE49}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{673B48E4CEBBF666}" {
+      Name "#AR-Inventory_PickUp"
+      m_sIconName "pick-up"
+     }
+     "Sort Priority" -100
+    }
+   }
+  }
+  RplComponent "{658B340BDAF50D06}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+ }
+ coords 0 0 0
+}

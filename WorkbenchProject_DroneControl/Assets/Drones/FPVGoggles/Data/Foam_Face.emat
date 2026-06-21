@@ -1,0 +1,6 @@
+MatPBRBasic {
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ RoughnessScale 0.8
+ BCRMap "{67CCBA501E8615AF}Assets/Drones/FPVGoggles/Data/HD FPV_Foam Face Diffuse.edds"
+}

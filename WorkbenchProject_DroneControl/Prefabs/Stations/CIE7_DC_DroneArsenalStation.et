@@ -1,0 +1,44 @@
+GenericEntity {
+ ID "7DC0AA0000000001"
+ components {
+  MeshObject "{7DC0AA0000000002}" {
+   Object "{468DC8CD41213919}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01_USSR_general.xob"
+  }
+  RigidBody "{7DC0AA0000000003}" {
+   ModelGeometry 1
+   Static 1
+  }
+  ActionsManagerComponent "{7DC0AA0000000004}" {
+   ActionContexts {
+    UserActionContext "{7DC0AA0000000005}" {
+     ContextName "default"
+     Position PointInfo "{7DC0AA0000000006}" {
+      Offset 0 0.55 0
+     }
+     Radius 1.8
+    }
+   }
+   additionalActions {
+    CIE7_DC_OpenArsenalAction "{7DC0AA0000000007}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0AA0000000008}" {
+      Name "#CIE7_DC_OpenArsenal"
+     }
+     "Sort Priority" 0
+     m_fOpenDuration 0.5
+    }
+   }
+  }
+  CIE7_DC_DroneArsenalComponent "{7DC0AA0000000009}" {
+   m_sCatalogResource "Configs/EntityCatalog/Drones/CIE7_DC_LocalTestCatalog.conf"
+   m_sCatalogIdOverride ""
+   m_bResetStockOnRestart 0
+   m_bAdminLogTakes 1
+  }
+  RplComponent "{7DC0AA000000000A}" {
+  }
+ }
+ coords 0 0 0
+}

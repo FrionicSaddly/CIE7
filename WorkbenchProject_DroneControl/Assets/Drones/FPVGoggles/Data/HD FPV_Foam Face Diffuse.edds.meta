@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{67CCBA501E8615AF}Assets/Drones/FPVGoggles/Data/HD FPV_Foam Face Diffuse.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

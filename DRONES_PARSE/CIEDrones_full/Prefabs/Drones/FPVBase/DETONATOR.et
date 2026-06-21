@@ -1,0 +1,20 @@
+GenericEntity : "{F26421FDD2406AC2}Prefabs/Drones/FPVBase/RPGWarhead.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{EA798E66710A40E7}Assets/Weapons/Explosives/DemoBlock_M112/DemoBlock_M112_Fuze.xob"
+   Materials {
+    MaterialAssignClass "{673ABEB18ECBCF61}" {
+     SourceMaterial "DefaultGeneratedMaterial"
+     AssignedMaterial "{05D1AFB162F1F870}Assets/Drones/FPV/Data/PG7VLMAT.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{673ABEB18ECBCF16}" {
+   Slots {
+    EntitySlotInfo a {
+    }
+   }
+  }
+ }
+}

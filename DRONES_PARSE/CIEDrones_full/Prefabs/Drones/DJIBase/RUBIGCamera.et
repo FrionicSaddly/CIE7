@@ -1,0 +1,14 @@
+GenericEntity : "{5A605E0B80EC0B21}Prefabs/Drones/DJIBase/DJICamera.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{91C461418E538545}Assets/Drones/Vampire_cam.xob"
+   Materials {
+    MaterialAssignClass "{673A8218E965132D}" {
+     SourceMaterial "Vampire"
+     AssignedMaterial "{A7E0B983BCCDAF67}Assets/Drones/RU/Data/VampireRU.emat"
+    }
+   }
+  }
+ }
+}

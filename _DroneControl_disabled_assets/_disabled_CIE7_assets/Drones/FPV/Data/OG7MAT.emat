@@ -1,0 +1,5 @@
+MatPBRBasic {
+ MetalnessScale 1.911
+ BCRMap "{BB853E30DC819ACD}Assets/Drones/FPV/Data/OG7_BCR.edds"
+ NMOMap "{835D85A205F6C853}Assets/Drones/FPV/Data/OG7_NMO.edds"
+}

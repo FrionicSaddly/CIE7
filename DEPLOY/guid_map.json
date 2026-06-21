@@ -1,0 +1,122 @@
+{
+  "Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Coyote.emat": {
+    "bcr": "{2828414E6E60A055}",
+    "nmo": "{DCF80DCF3DEA1FC8}"
+  },
+  "Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Flecktarn.emat": {
+    "bcr": "{D47A379997228D00}",
+    "nmo": "{53EFAC20ABAFF2AE}"
+  },
+  "Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_MC.emat": {
+    "bcr": "{ED6563B85585220E}",
+    "nmo": "{E89A33A6B3B9866D}"
+  },
+  "Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Olive.emat": {
+    "bcr": "{25E589C138ACD964}",
+    "nmo": "{61144A1124F404F9}"
+  },
+  "Assets/Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_RG.emat": {
+    "bcr": "{01B1F6A4C0922877}",
+    "nmo": "{F77306DA774DAB0E}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_Coyote.emat": {
+    "bcr": "{979D6F45DB896A04}",
+    "nmo": "{1184AECF4B0DD80B}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_Flecktarn.emat": {
+    "bcr": "{74DB51F81AADFD62}",
+    "nmo": "{D72E5A99D616C1AC}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_MC.emat": {
+    "bcr": "{FFD9AC737DE25913}",
+    "nmo": "{F4A27C71050ADA81}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_Olive.emat": {
+    "bcr": "{F4CA4DBFD5DA29EE}",
+    "nmo": "{CF9AEF81BE85B5CA}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_RG.emat": {
+    "bcr": "{A55D32F0DA808C76}",
+    "nmo": "{568B31A5E0F453D2}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_Coyote.emat": {
+    "bcr": "{347E42E55427AE60}",
+    "nmo": "{F367D32A7073DA90}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_Flecktarn.emat": {
+    "bcr": "{C4A52F5701D030A1}",
+    "nmo": "{B3C06093F6C132A2}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_MC.emat": {
+    "bcr": "{92F68E6AA10B8D38}",
+    "nmo": "{F03EA4812314886E}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_Olive.emat": {
+    "bcr": "{1F55D6CF2C93930F}",
+    "nmo": "{644BF0404C27CB88}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_RG.emat": {
+    "bcr": "{476D0339FF2C4E66}",
+    "nmo": "{A4080D1F5D3D1ED7}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_Coyote.emat": {
+    "bcr": "{F8BE00690E1462A8}",
+    "nmo": "{E03345581960DA28}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_Flecktarn.emat": {
+    "bcr": "{B0AC146BFCB88D85}",
+    "nmo": "{7849B3187D0BB8A9}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_MC.emat": {
+    "bcr": "{5B0E4B86BA75EBD0}",
+    "nmo": "{A8472A9F3EE9CB90}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_Olive.emat": {
+    "bcr": "{D62A6A67E3785EE1}",
+    "nmo": "{73B4FDD2DB2C4273}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_RG.emat": {
+    "bcr": "{D516CC7D11C54C94}",
+    "nmo": "{DC826CE4EAB3BBC4}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_Coyote.emat": {
+    "bcr": "{ECADF42B666E9856}",
+    "nmo": "{34205126E7009864}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_Flecktarn.emat": {
+    "bcr": "{9BDCDFA4B35DEF88}",
+    "nmo": "{D2E364C61E090342}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_MC.emat": {
+    "bcr": "{6F5A57CF58D47B45}",
+    "nmo": "{B4A87875CC273095}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_Olive.emat": {
+    "bcr": "{AD536AA069A6E8DB}",
+    "nmo": "{CEAC5F8EDFFE3499}"
+  },
+  "Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_RG.emat": {
+    "bcr": "{5B1188662D06C5E4}",
+    "nmo": "{382A5266F5538991}"
+  },
+  "Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote.emat": {
+    "bcr": "{7A64EB7AF0EE2B33}",
+    "nmo": "{3476ED1E52107864}"
+  },
+  "Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Flecktarn.emat": {
+    "bcr": "{9C8520C63BC16669}",
+    "nmo": "{040B10221159187E}"
+  },
+  "Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_MC.emat": {
+    "bcr": "{1BBDACAF06C7C3D7}",
+    "nmo": "{B43B94A3687C06F1}"
+  },
+  "Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Olive.emat": {
+    "bcr": "{1D915C0A31BE3654}",
+    "nmo": "{2CAF744CCE70FC54}"
+  },
+  "Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_RG.emat": {
+    "bcr": "{195555C24E253853}",
+    "nmo": "{D80E5B59CA6CC092}"
+  }
+}

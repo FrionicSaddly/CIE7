@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A2938FB5C5A20CD6}anims/DroneController/dronecontroller.aw"
+ Configurations {
+  AWResourceClass PC {
+  }
+  AWResourceClass XBOX_ONE : PC {
+  }
+  AWResourceClass XBOX_SERIES : PC {
+  }
+  AWResourceClass PS4 : PC {
+  }
+  AWResourceClass PS5 : PC {
+  }
+  AWResourceClass HEADLESS : PC {
+  }
+ }
+}

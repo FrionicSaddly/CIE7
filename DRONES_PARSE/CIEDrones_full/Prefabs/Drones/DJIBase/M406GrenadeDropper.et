@@ -1,0 +1,30 @@
+GenericEntity : "{D1F489A772F01320}Prefabs/Drones/DJIBase/VOG25GrenadeDropper.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{0B14D71F69360619}Assets/Weapons/Ammo/Grenades/M433/M433.xob"
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 1
+   CenterOfMass 0 0 0.099
+   LinearDamping 0
+   AngularDamping 0
+   ModelGeometry 0
+   Geometries {
+    PhysicsSphereGeometry a {
+     Mass 1
+     Offset 0 -0.019 0.041
+     Radius 0.04
+    }
+   }
+  }
+  SCR_ExplosiveTriggerComponent "{66F72C65D70EC8E6}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66F72C65D70EC8E4}" {
+     EffectPrefab "{620E8AF45A5143D7}Prefabs/Weapons/Warheads/Warhead_Grenade_HE_M406.et"
+    }
+   }
+  }
+ }
+ coords -0.293 0.249 0.157
+}

@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+01E23E9AD99E0D9B
+}/
+Assets/Drones/FPV/FPX_POD2.xob
+"
+ Configurations {
+  
+XOBResourceClass
+ PC {
+  }
+  
+XOBResourceClass
+ XBOX_ONE : PC {
+  }
+  
+XOBResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+XOBResourceClass
+ PS4 : PC {
+  }
+  
+XOBResourceClass
+ PS5 : PC {
+  }
+  
+XOBResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{48641B67A2046610}Assets/Drones/FPVs/NewFPV/Data/f405_V3_alb.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

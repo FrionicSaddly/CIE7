@@ -1,0 +1,18 @@
+GenericEntity : "Prefabs/Drones/FPVBase/FPVWreck.et" {
+ ID "65A29C46B5531F96"
+ components {
+  MeshObject "{65A29C4CEDA32B75}" {
+   Object "Assets/Drones/FPV/FPV_BODI.xob"
+  }
+  SAL_DroneCleanUpComponent "{65E8A9CEFACB52FD}" {
+   m_fMinutesTillCleanup 0.2
+  }
+  SCR_EditableVehicleComponent "{65D51A33FF50E026}" {
+   Enabled 0
+   m_UIInfo SCR_EditableEntityUIInfo "{65D51A33F49D6CA9}" {
+    Name "#Drone_Wreck"
+   }
+  }
+ }
+ coords 1.514 -0.586 0.01
+}

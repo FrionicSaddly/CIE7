@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "Assets/Drones/FPVs/NewFPV/FPVNewRotor.xob"
+  }
+  Hierarchy "{7DC0F71000000001}" {
+  }
+ }
+}

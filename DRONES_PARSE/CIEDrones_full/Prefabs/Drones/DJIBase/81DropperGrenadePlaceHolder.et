@@ -1,0 +1,13 @@
+GenericEntity : "{F3A8FD9D4D13BDB4}Prefabs/Drones/DJIBase/82DropperGrenadePlaceHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{299588829D57B4DD}Assets/Weapons/Ammo/Shells/81mm_Mortar_M252/Shell_81mm_HE_M821.xob"
+   LODFactors {
+    1 1 1 1000
+   }
+   PixelSizeScale 1
+  }
+ }
+ coords 0.026 0.191 0.52
+}

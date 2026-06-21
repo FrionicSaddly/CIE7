@@ -1,0 +1,23 @@
+GenericEntity {
+ ID "EABA497FA223655D"
+ components {
+  MeshObject "{7C859A309784D6C9}" {
+   Object ""
+  }
+  RigidBody "{05DBCE9B214D69A9}" {
+   ModelGeometry 1
+  }
+  ActionsManagerComponent "{63950A5A0433AB77}" {
+  }
+  MeshObject "{C53BB6DC49D3544E}" {
+   Object "{468DC8CD41213919}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01_USSR_general.xob"
+  }
+  RigidBody "{140EE645637EBC7B}" {
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_EditableEntityComponent "{867100324707E8A9}" {
+   m_sDisplayName "MCP generated minimal box"
+  }
+ }
+}

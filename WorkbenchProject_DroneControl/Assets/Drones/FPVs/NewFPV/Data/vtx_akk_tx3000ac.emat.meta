@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B9F1223D8299EE01}Assets/Drones/FPVs/NewFPV/Data/vtx_akk_tx3000ac.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

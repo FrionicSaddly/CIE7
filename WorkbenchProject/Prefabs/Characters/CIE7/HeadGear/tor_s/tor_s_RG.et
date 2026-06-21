@@ -1,0 +1,33 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "AE78F553E2DB4270"
+ components {
+  MeshObject "{
+   Object "{5B0E4B86BA75EBD0}Assets/Characters/HeadGear/CIE7/tor_s/tor_s.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{73B4FDD2DB2C4273}Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_RG.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName SCR_ItemHintUIInfo "{
+     Name "TOR S (RangerGreen)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 1.2
+     SizeSetupStrategy Manual
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutHeadCoverArea "{5DB09132BBC2018D}" {
+   }
+   ItemMaterialsOverride {
+    "{73B4FDD2DB2C4273}Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_RG.emat"
+   }
+  }
+ }
+}

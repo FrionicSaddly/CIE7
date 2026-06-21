@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3FBBE24ADE2A3677}Assets/Drones/FPVGoggles/Data/Matte_Black_2.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

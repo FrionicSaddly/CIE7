@@ -1,0 +1,199 @@
+GenericEntity {
+ ID "CFBAA4B725411E45"
+ components {
+  Persistence "{64D2A681D575B34C}" {
+  }
+  SignalsManagerComponent "{CC7B64C6BCDC281E}" {
+  }
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   DistanceManagement 0
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   InheritVisibility 1
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      ErectLimitsHorizontal -90 90
+      ErectLimitsVertical -90 90
+      CrouchLimitsHorizontal -90 90
+      CrouchLimitsVertical -90 90
+      ProneLimitsHorizontal -90 90
+      ProneLimitsVertical -90 90
+      LowerGunCollisionDistance 0.05
+     }
+     ItemMovementSwayAttributes "{58B9009CD03086A9}" {
+      BobMagnitudeLinear 0.03 -0.01 -0.01
+      BobMagnitudeAngular -6.25 5 0
+      TargetVelocity 3.6
+      TargetVelocitySteepness 3
+      TargetVelocityLimit 3.6
+     }
+     SCR_RecoilCameraShakeParams "{58DEF2AB0413E346}" {
+      m_fBlendOutTime 0.089
+      m_fMaxVelocity 15
+      m_vTranslationMin 0.004 0.004 0
+      m_vTranslationMax 0.005 0.005 0
+      m_fFOVModifier 0.985
+      m_vRotationImpulseMin 0.005 0.005 7
+      m_vRotationImpulseMax 0.012 0.012 8
+      m_fMinImpulseThreshold 0.01
+      m_fImpulseCrouchMagnitudeModifier 0.7
+      m_fImpulseProneMagnitudeModifier 1
+      m_fCrouchMagnitudeModifier 0.5
+      m_fProneMagnitudeModifier 0.33
+     }
+    }
+    m_SlotType SLOT_WEAPONS_STORAGE
+   }
+   StoragePurpose 32
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     SightsPosition PointInfo "{BB23A63796688E69}" {
+      PivotID "eye"
+     }
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimVariablesToBind {
+      "WeaponInspectionState"
+     }
+    }
+   }
+   SignalsSourceAccess SignalsSourceAccessClass "{CC7B64C6B99546FB}" {
+   }
+   obstructionTestBBScale 0.2 0.1 0.05
+   sightsCameraRollScaler -1
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    m_MagIndicator SCR_MagazineIndicatorConfiguration "{565ECA2FE3F0F3FB}" : "{7C114BA7C59E198D}Configs/WeaponInfo/MagazineIndicators/box.conf" {
+    }
+   }
+   WeaponSlotType "primary"
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5086F9ADF588DCA4}" {
+     ContextName "default"
+     Position PointInfo "{5086F9ADE97650DF}" {
+     }
+    }
+    UserActionContext "{5956E32BAAADE657}" {
+     UIInfo SCR_ActionContextUIInfo "{608488A963951E31}" : "{970293F8561231D4}Configs/UI/NearbyInteractionContext/NearbyContextWeapons.conf" {
+     }
+     ContextName "bipod"
+     Position PointInfo "{5956E329E6B11261}" {
+     }
+     Radius 0.05
+    }
+    UserActionContext "{5A1E58F7B04F9BE5}" {
+     UIInfo SCR_ActionContextUIInfo "{608488A95953A22A}" : "{970293F8561231D4}Configs/UI/NearbyInteractionContext/NearbyContextWeapons.conf" {
+     }
+     ContextName "magazine"
+     Radius 0.1
+    }
+    UserActionContext "{5A1E58F7AED270D4}" {
+     UIInfo SCR_ActionContextUIInfo "{608488A95BEC69AC}" : "{970293F8561231D4}Configs/UI/NearbyInteractionContext/NearbyContextWeapons.conf" {
+     }
+     ContextName "firemode"
+     Radius 0.1
+    }
+   }
+   additionalActions {
+    SCR_EquipWeaponAction "{51ECFC668352E6C8}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{51ECFC6680E087F3}" {
+      Name "#AR-Inventory_Equip"
+      m_sIconName "pick-up"
+     }
+    }
+    SCR_EquipWeaponHolsterAction "{589291C195FC57CB}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{589291C1860E802C}" {
+      Name "#AR-Inventory_EquipHolster"
+      m_sIconName "pick-up"
+     }
+     "Sort Priority" 1
+    }
+    SCR_PickUpItemAction "{51EC842F84AD2146}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{51EC842F8A980615}" {
+      Name "#AR-Inventory_PickUp"
+      m_sIconName "pick-up"
+     }
+     "Sort Priority" 2
+    }
+    SCR_WeaponAction "{5956E32B11AEE106}" {
+     ParentContextList {
+      "bipod"
+     }
+     UIInfo SCR_ActionUIInfo "{5956E3286E397B0C}" {
+      Name "Bipod"
+      m_sIconName "bipod"
+     }
+     m_WeaponActionType Bipod
+    }
+    SCR_ToggleSafetyUserAction "{5A1E58F79FF7125E}" {
+     ParentContextList {
+      "firemode"
+     }
+     UIInfo SCR_ActionUIInfo "{5A1E58F666517323}" {
+      Name "#AR-Keybind_WeaponSafety"
+      m_sIconName "not-available"
+     }
+    }
+    SCR_DetachMagazineUserAction "{5A1E58F790AF821D}" {
+     ParentContextList {
+      "magazine"
+     }
+     UIInfo SCR_ActionUIInfo "{5A1E58F788F40D95}" {
+      Name "#AR-UserAction_Detach"
+      m_sIconName "magazine"
+     }
+    }
+    SCR_FireModeSwitchUserAction "{5A1E74156C2DB00D}" {
+     ParentContextList {
+      "firemode"
+     }
+     UIInfo SCR_ActionUIInfo "{5A1E74156A71364F}" {
+      Name "#AR-ControlsHint_NextFireMode"
+      m_sIconName "availability-full"
+     }
+    }
+   }
+  }
+  WeaponGamepadEffectsManagerComponent "{61A2E5C3F4458F86}" {
+   EffectContexts {
+    GamepadEffectContext "{61A2E5C3EE0A1736}" {
+     Name "Weapon"
+    }
+   }
+   "Default Chambered Trigger effect" GamepadTriggerEffect "{61D30BF7F0381163}" : "{18523135C9051B39}Prefabs/Weapons/Core/Configs/TriggerEffects/Charged/TriggerEffect_Charged.conf" {
+   }
+   "Default ADS Trigger effect" GamepadTriggerEffect "{61B129618F212411}" : "{7194991724224602}Prefabs/Weapons/Core/Configs/TriggerEffects/ADS/TriggerEffect_ADS.conf" {
+   }
+   "Default Deployment effect" GamepadTriggerEffect "{61C377CC2932DEB0}" : "{B304BE7D80CD076F}Prefabs/Weapons/Core/Configs/TriggerEffects/ADS/TriggerEffect_ADSDeployed.conf" {
+   }
+   "Default Empty Fire Trigger effect" GamepadTriggerEffect "{61B12961A9A552E1}" : "{0F3D24E63B0AFAF7}Prefabs/Weapons/Core/Configs/TriggerEffects/Empty/TriggerEffect_Empty.conf" {
+   }
+   "Default Firing Trigger effect" GamepadTriggerEffect "{61D30BF7F81F8C61}" : "{9BC0B370BB78C4E9}Prefabs/Weapons/Core/Configs/TriggerEffects/Fire/TriggerEffect_Fire.conf" {
+   }
+  }
+  NwkPhysicsMovementComponent "{5EC2D09D38507493}" {
+  }
+  RplComponent "{E052E71DCB007AF2}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{E893278B93B2D937}" {
+  }
+ }
+ Flags 4194307
+}

@@ -1,0 +1,23 @@
+GenericEntity : "{C1DD26CBDC2FD74B}Prefabs/Items/Equipment/Tripods/6T7/DeployablePreview_Tripod_6T7_NSV.et" {
+ ID "6550A3C55B1229CA"
+ components {
+  MeshObject "{6550A3C5D166E6F9}" {
+   Object "{49FD7E94A32367BF}Assets/Drones/MAVIC/DJIPRO.xob"
+  }
+ }
+ {
+  GenericEntity {
+   ID "6550AB1BCD1F470E"
+   components {
+    MeshObject "{6550AB1BCD1F47A6}" {
+     Enabled 0
+     Object ""
+    }
+    Hierarchy "{6550AB1BCD1F4794}" {
+     Enabled 0
+    }
+   }
+   coords 0 0.455 -0.571
+  }
+ }
+}

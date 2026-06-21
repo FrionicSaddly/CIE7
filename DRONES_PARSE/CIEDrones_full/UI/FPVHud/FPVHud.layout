@@ -1,0 +1,20 @@
+FrameWidgetClass "{690ACCC966CBF4AD}" : "{3DD4E524949841A7}UI/FPVHud/FPVHudLayout.layout" {
+ {
+  TextWidgetClass "{66F7119CF9B65A4E}" {
+   Prefab "{66F7119CF9B65A4E}"
+   Slot FrameWidgetSlot "{65A548E1526A9A62}" {
+    PositionX -780.212
+    OffsetLeft -780.2
+    PositionY -537.361
+    OffsetTop -537.4
+    SizeX 300
+    OffsetRight 480.2
+    SizeY 60
+    OffsetBottom 477.4
+   }
+   Text "ARMED"
+   "Font Size" 30
+   "Min Font Size" 24
+  }
+ }
+}

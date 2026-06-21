@@ -1,0 +1,13 @@
+Prefabs/Drones/DJIBase/BIGCamera.et
+Prefabs/Drones/DJIBase/BIGCameraRotator.et
+Prefabs/Drones/DJIBase/BIGRotor.et
+Prefabs/Drones/DJIBase/DJIPROCamera.et
+Prefabs/Drones/DJIBase/DJIPROCameraRotator.et
+Prefabs/Drones/DJIBase/RUBIGCamera.et
+Prefabs/Drones/DJIBase/RUBIGCameraRotator.et
+Prefabs/Drones/DJIBase/TM62MDropperPod.et
+Prefabs/Drones/FPVBase/FPVRotor.et
+Prefabs/Drones/FPVBase/OG7X3.et
+Prefabs/Drones/FPVBase/POD.et
+Prefabs/Drones/FPVBase/POD2.et
+Prefabs/Drones/FPVBase/RPG.et

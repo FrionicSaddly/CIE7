@@ -1,0 +1,275 @@
+GenericEntity {
+ ID "65C307CCA3F6D370"
+ components {
+  MeshObject "{65C307CCBAB3C806}" {
+   Object "{468DC8CD41213919}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01_USSR_general.xob"
+   Materials {
+    MaterialAssignClass "{65D5353AA04E0CBA}" {
+     SourceMaterial "ArsenalBox_01_Decal"
+     AssignedMaterial "{70273A91BC829677}Assets/Props/Military/AmmoBox/ArsenalBox_01/Data/ArsenalBox_01_Decal_Dron_CIE.emat"
+    }
+   }
+  }
+  RigidBody "{65C307CC96FF88AC}" {
+   ModelGeometry 1
+   Static 1
+  }
+  ActionsManagerComponent "{65C307CD7738BBF3}" {
+   ActionContexts {
+    UserActionContext "{65C307CD5DC9AF89}" {
+     ContextName "default"
+     Position PointInfo "{65C307CD4A1E3EB1}" {
+      Offset 0 0.464 0
+     }
+     Radius 1.5
+    }
+   }
+   additionalActions {
+    CIE_TakeDrone "{68716170A2A497AE}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68716170A2A49749}" {
+      Name "#FPV_PG"
+     }
+     "Sort Priority" 4
+     resourceName "{9D087F3BA5A3B498}Prefabs/Drones/Drones/FPV_PG7.et"
+     resourceQuantity 3
+     RequiredRank LIEUTENANT
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone4"
+     m_factionKey "US"
+    }
+    CIE_TakeDrone "{65C307CE839C87D5}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{65C307CEFAD33136}" {
+      Name "#FPV_PG"
+      m_sIconName "rearm"
+     }
+     Duration 0
+     PerformPerFrame 0
+     "Sort Priority" 4
+     m_bLoopAction 0
+     m_bLowerWeaponOnUse 0
+     resourceName "{9E3F9C6248B3E00F}Prefabs/Drones/Drones/FPV_PG7RU.et"
+     resourceQuantity 3
+     RequiredRank LIEUTENANT
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone4"
+     m_factionKey "USSR"
+    }
+    CIE_TakeDrone "{65D6E7E5333B37F3}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{65C37BC0A7EC0718}" {
+      Name "#FPV_OG"
+     }
+     "Sort Priority" 5
+     resourceName "{E180CA29BEAF09BB}Prefabs/Drones/Drones/FPV_OG7.et"
+     resourceQuantity 3
+     RequiredRank LIEUTENANT
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone5"
+     m_factionKey "US"
+    }
+    CIE_TakeDrone "{65D6E7E594A2CC97}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{65C37BC0A7EC0718}" {
+      Name "#FPV_OG"\
+      ""
+     }
+     "Sort Priority" 5
+     resourceName "{4A5556F231C519A8}Prefabs/Drones/Drones/FPV_OG7RU.et"
+     resourceQuantity 3
+     RequiredRank LIEUTENANT
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone5"
+     m_factionKey "USSR"
+    }
+    CIE_TakeDrone "{67093152C2DDEE35}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{67093152C2DDE637}" {
+      Name "#CASE"
+     }
+     "Sort Priority" 1
+     resourceName "{D4415BF25418EE21}Prefabs/Drones/Drones/CASE.et"
+     resourceQuantity 1
+     RequiredRank SERGEANT
+     m_fCooldownTime 900
+     m_sCooldownId "TakeDrone3"
+     m_factionKey ""
+    }
+    CIE_TakeDrone "{6662FD2360A8C5FE}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6662FD2360A8C585}" {
+      Name "#DJIRGD"
+     }
+     "Sort Priority" 6
+     resourceName "{914B204DA2F9CE5E}Prefabs/Drones/Drones/DJIPRORGD5Dropper.et"
+     resourceQuantity 1
+     RequiredRank LIEUTENANT
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone6"
+    }
+    CIE_TakeDrone "{6662FD23D1AFBE29}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6662FD23D1AFB9EA}" {
+      Name "#VAMPIRE"
+     }
+     "Sort Priority" 7
+     resourceName "{0FA90B122AF517BC}Prefabs/Items/Equipment/VAMPIRE.et"
+     resourceQuantity 1
+     RequiredRank MAJOR
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone7"
+     m_factionKey "US"
+    }
+    CIE_TakeDrone "{6662FD23EC78860B}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6662FD23EC7881D3}" {
+      Name "#DJIS2000"
+     }
+     "Sort Priority" 7
+     resourceName "{01C0CFF436BBD443}Prefabs/Items/Equipment/DJIS2000.et"
+     resourceQuantity 1
+     RequiredRank MAJOR
+     m_fCooldownTime 1200
+     m_sCooldownId "TakeDrone7"
+     m_factionKey "USSR"
+    }
+    CIE_TakeDrone "{687D243A0D336472}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{687D243A0D32990E}" {
+      Name "#ANTENNA"
+     }
+     "Sort Priority" 8
+     resourceName "{F09518802063A355}Prefabs/Items/Equipment/DroneAntenna/DroneAntenna.et"
+     resourceQuantity 1
+     RequiredRank CAPTAIN
+     m_fCooldownTime 300
+     m_sCooldownId "TakeDrone8"
+    }
+    CIE_TakeDrone "{68C6B41E633AF5EE}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68C6B41E633AED37}" {
+      Name "#EW"
+     }
+     "Sort Priority" 9
+     resourceName "{4977C9711C8F1943}Prefabs/Items/Equipment/Backpacks/JammerBag.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 300
+     m_sCooldownId "TakeDrone9"
+    }
+    CIE_TakeDrone "{68C6B41E6EF1D53E}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68C6B41E6EF1D4D3}" {
+      Name "#STATION"
+     }
+     "Sort Priority" 10
+     resourceName "{6356BFD802DEB290}Prefabs/Characters/Items/DroneCommandStation.et"
+     resourceQuantity 1
+     RequiredRank CAPTAIN
+     m_fCooldownTime 300
+     m_sCooldownId "TakeDrone10"
+    }
+    CIE_TakeDrone "{68C6B41ED67D66D5}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68C6B41ED67D6667}" {
+      Name "#CIE-DS_Mavic_battery"
+     }
+     "Sort Priority" 11
+     resourceName "{21D0258AC9F69D4D}Prefabs/Items/Equipment/BATTDJIPRO.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 10
+     m_sCooldownId "TakeDrone11"
+    }
+    CIE_TakeDrone "{68C6B41EC3A219DF}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68C6B41EC3A21966}" {
+      Name "#CIE-DS_VAMPIRE_battery"
+     }
+     "Sort Priority" 12
+     resourceName "{E082202B0F7933C7}Prefabs/Items/Equipment/BATT.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 10
+     m_sCooldownId "TakeDrone12"
+     m_factionKey "US"
+    }
+    CIE_TakeDrone "{68D51414F4FF6506}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68D51414F4FF646E}" {
+      Name "Vampire Propeller Blade"
+     }
+     "Sort Priority" 12
+     resourceName "{E3F775CD7402C942}Prefabs/Items/Equipment/LOPASTI.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 30
+     m_sCooldownId "TakeDrone12"
+     m_factionKey "US"
+    }
+    CIE_TakeDrone "{68C6B41EFE0ED475}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68C6B41EFE0ED400}" {
+      Name "#CIE-DS_DJIS2000_battery"
+     }
+     "Sort Priority" 12
+     resourceName "{8AB30E980BE3AB87}Prefabs/Items/Equipment/BATTRU.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 10
+     m_sCooldownId "TakeDrone12"
+     m_factionKey "USSR"
+    }
+    CIE_TakeDrone "{68D51414A7417F12}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68D51414A7417EAB}" {
+      Name "Propeller Blades for DJI S2000"
+     }
+     "Sort Priority" 12
+     resourceName "{91E01404A709F774}Prefabs/Items/Equipment/LOPASTIRU.et"
+     resourceQuantity 1
+     RequiredRank PRIVATE
+     m_fCooldownTime 30
+     m_sCooldownId "TakeDrone12"
+     m_factionKey "USSR"
+    }
+   }
+  }
+  RplComponent "{65C307CCFCAA052A}" {
+  }
+ }
+ coords 127.508 1 125.036
+}

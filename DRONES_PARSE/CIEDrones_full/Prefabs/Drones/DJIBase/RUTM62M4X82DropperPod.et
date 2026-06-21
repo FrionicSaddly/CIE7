@@ -1,0 +1,8 @@
+GenericEntity : "{2DC1219EF2AF85B8}Prefabs/Drones/DJIBase/TM62MDropperGrenadePlaceHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{AB77874F30066AD3}Assets/Drones/RU/RUPOD.xob"
+  }
+ }
+}

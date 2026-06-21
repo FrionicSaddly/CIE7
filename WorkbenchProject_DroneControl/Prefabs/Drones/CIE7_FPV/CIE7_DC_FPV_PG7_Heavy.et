@@ -1,0 +1,85 @@
+GenericEntity {
+ ID "7DC0F7000000020"
+ components {
+  MeshObject "{7DC0F70000000201}" {
+   Object "Assets/Drones/FPVs/NewFPV/FPVNew.xob"
+  }
+  RigidBody "{7DC0F70000000202}" {
+   Mass 3
+   LinearDamping 0.12
+  }
+  ActionsManagerComponent "{7DC0F70000000204}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000205}" {
+     UIInfo UIInfo "{7DC0F70000000218}" {
+      Name "FPV Drone"
+     }
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000206}" { Offset 0 0.25 0 }
+     Radius 1.5
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000207}" {
+     ParentContextList { "default" }
+     UIInfo UIInfo "{7DC0F70000000215}" {
+      Name "Connect FPV Drone"
+     }
+     "Sort Priority" 0
+    }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F70000000209}" {
+   m_sFlightProfileName "FPV PG-7 heavy strike"
+   m_fFrameMassKg 1.2
+   m_fPayloadMassKg 2.1
+   m_fAgility 0.9
+   m_fMaxHorizontalSpeed 24
+   m_fMaxClimbSpeed 10
+   m_fHorizontalAcceleration 14
+   m_fVerticalAcceleration 8
+   m_fYawRateDegPerSec 115
+   m_fMinResponsiveness 0.2
+  }
+  SlotManagerComponent "{7DC0F7000000020C}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.1831 0.1214 0.1845
+     Angles 0 19 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.1831 0.1214 0.1845
+     Angles 0 25 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.1831 0.1214 -0.1845
+     Angles 0 12 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.1831 0.1214 -0.1845
+     Angles 0 83.5167 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Camera {
+     Offset -0.0022 -0.003 0.2245
+     Angles 25 0 0
+     Prefab "{5367DA080C05DB88}Prefabs/Drones/FPVBase/CameraEntityFPV.et"
+    }
+    EntitySlotInfo WarheadHolder {
+     Offset 0 0.0268 -0.0138
+     Prefab "{E9BD8ACD40C4987D}Prefabs/Drones/FPVBase/POD.et"
+    }
+    EntitySlotInfo Warhead {
+     Offset 0.0015 -0.0038 -0.0203
+     Angles 0 0 0
+     Prefab "{A908802AC9AD2BB4}Prefabs/Drones/FPVBase/RPG.et"
+    }
+   }
+  }
+  RplComponent "{7DC0F7000000020A}" {}
+ }
+ coords 0 0 0
+}

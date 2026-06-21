@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{872626E6D0FE0B27}anims/DroneController/dronecontroller.agr"
+ Configurations {
+  AGRResourceClass PC {
+  }
+  AGRResourceClass XBOX_ONE : PC {
+  }
+  AGRResourceClass XBOX_SERIES : PC {
+  }
+  AGRResourceClass PS4 : PC {
+  }
+  AGRResourceClass PS5 : PC {
+  }
+  AGRResourceClass HEADLESS : PC {
+  }
+ }
+}

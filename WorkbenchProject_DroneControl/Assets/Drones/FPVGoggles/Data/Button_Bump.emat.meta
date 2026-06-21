@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D248CADA52DAC1B3}Assets/Drones/FPVGoggles/Data/Button_Bump.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

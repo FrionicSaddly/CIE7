@@ -1,0 +1,42 @@
+AnimSetTemplateSource {
+ Groups {
+  AnimSetTemplateSource_AnimationGroup "{69215352E88DFCBD}" {
+   Name "Gadget"
+   Animations {
+    "Aimspace"
+    "FingerAnim"
+    "Idle"
+    "Idle_Vehicle"
+    "Offset"
+    "TEMP"
+    "WeaponLower"
+   }
+   Columns {
+    "CroLow"
+    "CroRas"
+    "ErcLow"
+    "ErcRas"
+    "PneLow"
+    "PneRas"
+   }
+  }
+  AnimSetTemplateSource_AnimationGroup "{69215352E88DFCC0}" {
+   Name "Inspection"
+   Animations {
+    "In"
+    "Out"
+    "Pose"
+   }
+   Columns {
+    "Cro"
+    "CroAdj"
+    "CroLow"
+    "Erc"
+    "ErcAdj"
+    "ErcLow"
+    "Pne"
+    "PneLow"
+   }
+  }
+ }
+}

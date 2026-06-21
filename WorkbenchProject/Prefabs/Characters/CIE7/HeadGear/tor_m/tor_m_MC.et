@@ -1,0 +1,33 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "C4A52F5701D030A1"
+ components {
+  MeshObject "{
+   Object "{38C69BF7F2C12AED}Assets/Characters/HeadGear/CIE7/tor_m/tor_m.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{6C0B3FA8067BF52A}Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_MC.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName SCR_ItemHintUIInfo "{
+     Name "TOR M (Multicam)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 1.2
+     SizeSetupStrategy Manual
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutHeadCoverArea "{5DB09132BBC2018D}" {
+   }
+   ItemMaterialsOverride {
+    "{6C0B3FA8067BF52A}Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_MC.emat"
+   }
+  }
+ }
+}

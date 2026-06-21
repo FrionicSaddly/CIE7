@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{9C8520C63BC16669}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Flecktarn_BCR.edds"
+ NMOMap "{040B10221159187E}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Flecktarn_NMO.edds"
+}

@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+94D52628ADD10571
+}/
+Assets/Drones/GOGGLES/DJI_poditem.xob
+"
+ Configurations {
+  
+XOBResourceClass
+ PC {
+  }
+  
+XOBResourceClass
+ XBOX_ONE : PC {
+  }
+  
+XOBResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+XOBResourceClass
+ PS4 : PC {
+  }
+  
+XOBResourceClass
+ PS5 : PC {
+  }
+  
+XOBResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

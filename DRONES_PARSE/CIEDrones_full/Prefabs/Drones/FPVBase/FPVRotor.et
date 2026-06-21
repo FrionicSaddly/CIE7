@@ -1,0 +1,8 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{2C1B457F9243B03B}Assets/Drones/FPV/FPV_ROTOR.xob"
+  }
+ }
+}

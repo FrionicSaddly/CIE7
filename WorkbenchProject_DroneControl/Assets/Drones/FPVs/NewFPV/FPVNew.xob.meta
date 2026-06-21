@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{34EC35AE580BCC8C}Assets/Drones/FPVs/NewFPV/FPVNew.xob"
+ Configurations {
+  TXOCommonClass PC {
+  }
+  TXOCommonClass XBOX_ONE : PC {
+  }
+  TXOCommonClass XBOX_SERIES : PC {
+  }
+  TXOCommonClass PS4 : PC {
+  }
+  TXOCommonClass PS5 : PC {
+  }
+  TXOCommonClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,26 @@
+GenericEntity : "{14DF229D178CAAD0}Prefabs/Weapons/Warheads/Warhead_Mine_PMN4.et" {
+ ID "9D9BE68EA2672F76"
+ components {
+  BaseTriggerComponent "{55129E81CBAA1390}" {
+   PROJECTILE_EFFECTS {
+    ExplosionDamageContainer "{5A12D2D8ABE24913}" {
+     ExplosionEffects {
+      BaseExplosionDamage "{5D8D1EB3EF9D02C6}" {
+       DamageDistance 1.5
+      }
+      BaseExplosionDamage "{61DAF5E24D9CA168}" {
+       DamageDistance 0.5
+      }
+      BaseExplosionDamage "{5D8D1EB3EBB36077}" {
+       DamageValue 5
+       DamageDistance 2
+      }
+      ExplosionImpulseEffect "{5E6D1CEE09A33086}" {
+       DamageDistance 5
+      }
+     }
+    }
+   }
+  }
+ }
+}

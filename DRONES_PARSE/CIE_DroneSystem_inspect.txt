@@ -1,0 +1,55 @@
+﻿Parsing .pak...
+Pak header:	AwABAJwB2SVwfDdNRVVQDAMMVAACAQhRAAAAAA==
+
+Parsing file tree...
+Pak contains 49 file(s)
+
+.../Props/Military/AmmoBox/ArsenalBox_01/Data/ArsenalBox_01_Decal_Dron_CIE.emat
+Assets/Props/Military/AmmoBox/ArsenalBox_01/Data/Drone_A.edds
+Configs/Arsenal/123123.conf
+Configs/Arsenal/ArsenalLoadoutSaveBlacklists.conf
+Configs/EntityCatalog/Admin/Admin_Items.conf
+Configs/EntityCatalog/UA/Drones_UA.conf
+DroneBox.et
+DroneBoxCOPI.et
+DroneBox_Test.et
+Localization/CIE-DS.cs_cz.conf
+Localization/CIE-DS.de_de.conf
+Localization/CIE-DS.en_us.conf
+Localization/CIE-DS.es_es.conf
+Localization/CIE-DS.fr_fr.conf
+Localization/CIE-DS.it_it.conf
+Localization/CIE-DS.ja_jp.conf
+Localization/CIE-DS.ko_kr.conf
+Localization/CIE-DS.pl_pl.conf
+Localization/CIE-DS.pt_br.conf
+Localization/CIE-DS.ru_ru.conf
+Localization/CIE-DS.uk_ua.conf
+Localization/CIE-DS.zh_cn.conf
+Prefabs/Characters/Items/DroneCommandStation.et
+Prefabs/DroneHouse.et
+Prefabs/Drones/DJIBase/DJI81Dropper.et
+Prefabs/Drones/DJIBase/DJI82Dropper.et
+Prefabs/Drones/DJIBase/DJIBase.et
+Prefabs/Drones/DJIBase/DJIBattery.et
+Prefabs/Drones/DJIBase/DJIRGD5Dropper.et
+Prefabs/Drones/FPVBase/FPVBattery.et
+Prefabs/Drones/FPVBase/FPVRPG.et
+Prefabs/Items/Equipment/Backpacks/JammerBag.et
+Prefabs/Items/Equipment/Backpacks/JammerBagStatic.et
+Prefabs/Items/Equipment/DroneAntenna/DroneAntenna.et
+.../Military/Radar/ApproachRadar_RPL5_01/ApproachRadar_RPL5_01_CIE_Reb.et
+PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Antenna_S_USSR_01.et
+PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Antenna_S_US_01.et
+scripts/Game/Config/CIE_DroneCatalog.c
+scripts/Game/Faction/CIE_SCR_CampaignFaction.c
+scripts/Game/UI/CIE_DroneArsenalMenuUI.c
+scripts/Game/UI/CIE_DroneArsenalSlotUI.c
+scripts/Game/UserActions/SupportStations/CIE_OpenDroneArsenalAction.c
+scripts/Game/UserActions/SupportStations/SCR_TakeDrone.c
+UI/layouts/Menus/DroneArsenal/CIE_DroneArsenalMenu.layout
+UI/layouts/Menus/DroneArsenal/CIE_DroneArsenalSlot.layout
+unnamed.ent
+unnamed_Layers/default.layer
+Worlds/Test.ent
+Worlds/Test_Layers/default.layer

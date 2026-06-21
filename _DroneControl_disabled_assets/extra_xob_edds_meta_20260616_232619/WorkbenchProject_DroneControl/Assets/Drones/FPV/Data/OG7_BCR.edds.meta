@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+B4B372E5D57E5CA7
+}/
+Assets/Drones/FPV/Data/OG7_BCR.edds
+"
+ Configurations {
+  
+SourceTextureClass
+ PC {
+  }
+  
+SourceTextureClass
+ XBOX_ONE : PC {
+  }
+  
+SourceTextureClass
+ XBOX_SERIES : PC {
+  }
+  
+SourceTextureClass
+ PS4 : PC {
+  }
+  
+SourceTextureClass
+ PS5 : PC {
+  }
+  
+SourceTextureClass
+ HEADLESS : PC {
+  }
+ }
+}

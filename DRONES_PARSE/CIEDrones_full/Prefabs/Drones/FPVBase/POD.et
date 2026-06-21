@@ -1,0 +1,8 @@
+GenericEntity : "{911DCEC00E3D4C8E}Prefabs/Drones/FPVBase/RoundHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{4D37E672D4097709}Assets/Drones/FPV/FPX_POD.xob"
+  }
+ }
+}

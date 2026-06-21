@@ -1,0 +1,8 @@
+MatPBRBasic {
+ MetalnessScale 0
+ AOScale 4.237
+ DielectricReflectance 0.081
+ GlobalAOPower 0.817
+ BCRMap "{56176DECCF53E32B}Assets/Drones/Data/Vampire_BCR.edds"
+ NMOMap "{6ECFD67E1624B1B5}Assets/Drones/Data/Vampire_NMO.edds"
+}

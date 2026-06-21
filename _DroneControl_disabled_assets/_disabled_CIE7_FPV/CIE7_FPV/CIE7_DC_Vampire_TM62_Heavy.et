@@ -1,0 +1,94 @@
+﻿GenericEntity {
+ ID "7DC0F70000000500"
+ components {
+  MeshObject "{7DC0F70000000501}" {
+   Object "Assets/Drones/Vampire_base.xob"
+  }
+  RigidBody "{7DC0F70000000502}" {
+   Mass 12
+   LinearDamping 0.22
+  }
+  SlotManagerComponent "{7DC0F70000000503}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.4789 0.609 0.8207
+     Angles 0 -155.8743 0
+     Prefab "Prefabs/Drones/DJIBase/BIGRotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.4789 0.609 0.8207
+     Angles 0 86.9708 0
+     Prefab "Prefabs/Drones/DJIBase/BIGRotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset 0.4789 0.609 -0.8207
+     Angles 0 -148.92841 0
+     Prefab "Prefabs/Drones/DJIBase/BIGRotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset -0.4789 0.609 -0.8207
+     Angles 0 86.9708 0
+     Prefab "Prefabs/Drones/DJIBase/BIGRotor.et"
+    }
+    EntitySlotInfo CameraBody {
+     Offset 0 0.459 0.2498
+     Prefab "Prefabs/Drones/DJIBase/BIGCamera.et"
+    }
+    EntitySlotInfo CameraRotator {
+     Offset 0 0.4633 0.2348
+     Prefab "Prefabs/Drones/DJIBase/BIGCameraRotator.et"
+    }
+    EntitySlotInfo Pod {
+     Prefab "Prefabs/Drones/DJIBase/TM62MDropperPod.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{7DC0F70000000504}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000505}" {
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000506}" {
+      Offset 0 0.58 0
+     }
+     Radius 1.8
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000507}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F70000000508}" {
+      Name "#CIE7_DC_FPV_ConnectDrone"
+      m_sIconName "dualsense-controller"
+     }
+    }
+    CIE7_DC_FPVDisconnectAction "{7DC0F70000000509}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F7000000050A}" {
+      Name "#CIE7_DC_FPV_Disconnect"
+      m_sIconName "cancel"
+     }
+    }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F7000000050B}" {
+   m_sFlightProfileName "Vampire TM-62 heavy lift"
+   m_fFrameMassKg 4.5
+   m_fPayloadMassKg 10
+   m_fAgility 0.45
+   m_fMaxHorizontalSpeed 12
+   m_fMaxClimbSpeed 3
+   m_fDrag 4
+   m_fHorizontalAcceleration 2.6
+   m_fVerticalAcceleration 1.8
+   m_fYawRateDegPerSec 32
+   m_fMinResponsiveness 0.12
+  }
+  RplComponent "{7DC0F7000000050C}" {
+  }
+ }
+ coords 0 0 0
+}

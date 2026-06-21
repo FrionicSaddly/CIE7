@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{0000000000000000}Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_RG_BCR.edds"
+ NMOMap "{0000000000000000}Assets/Characters/HeadGear/CIE7/tor2l/Data/tor2l_RG_NMO.edds"
+}

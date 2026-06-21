@@ -1,0 +1,762 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ Color 1 1 1 0
+ {
+  RTTextureWidgetClass "{7C1D5A8E21A64D01}" {
+   Name "RTTexture"
+   Slot FrameWidgetSlot "{7C1D5A8E21A64D02}" {
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 711
+    OffsetRight -711
+    SizeY 582
+    OffsetBottom -582
+   }
+   Color 1 1 1 0
+   {
+    PanelWidgetClass "{7C1D5A8E21A64D03}" {
+     Name "ScreenColor"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D04}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 711
+      OffsetRight -711
+      SizeY 582
+      OffsetBottom -582
+     }
+     Color 0.4141 0.7765 0.7342 1
+     style full
+    }
+    PanelWidgetClass "{7C1D5A8E21A64D05}" {
+     Name "FrameMask"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D06}" {
+      PositionX 13
+      OffsetLeft 13
+      PositionY 12
+      OffsetTop 12
+      SizeX 687
+      OffsetRight -700
+      SizeY 558
+      OffsetBottom -570
+     }
+     Color 0 0 0 0.06
+     style full
+    }
+    FrameWidgetClass "{7C1D5A8E21A64D07}" {
+     Name "TopDecor"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D08}" {
+      PositionX 32
+      OffsetLeft 32
+      PositionY 28
+      OffsetTop 28
+      SizeX 647
+      OffsetRight -679
+      SizeY 132
+      OffsetBottom -160
+     }
+     Color 1 1 1 0
+     {
+      FrameWidgetClass "{7C1D5A8E21A64D09}" {
+       Name "TopLeftIcons"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D0A}" {
+        PositionX 0
+        OffsetLeft 0
+        PositionY 8
+        OffsetTop 8
+        SizeX 120
+        OffsetRight -120
+        SizeY 32
+        OffsetBottom -40
+       }
+       "Is Enabled" 0
+       "Is Visible" 0
+       IsPixelPerfect 0
+       Color 1 1 1 0
+       {
+        PanelWidgetClass "{7C1D5A8E21A64D0B}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D0C}" {
+          PositionX 2
+          OffsetLeft 2
+          PositionY 10
+          OffsetTop 10
+          SizeX 4
+          OffsetRight -6
+          SizeY 4
+          OffsetBottom -14
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D0D}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D0E}" {
+          PositionX 8
+          OffsetLeft 8
+          PositionY 4
+          OffsetTop 4
+          SizeX 4
+          OffsetRight -12
+          SizeY 4
+          OffsetBottom -8
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D0F}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D10}" {
+          PositionX 14
+          OffsetLeft 14
+          PositionY 10
+          OffsetTop 10
+          SizeX 4
+          OffsetRight -18
+          SizeY 4
+          OffsetBottom -14
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D11}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D12}" {
+          PositionX 8
+          OffsetLeft 8
+          PositionY 16
+          OffsetTop 16
+          SizeX 4
+          OffsetRight -12
+          SizeY 4
+          OffsetBottom -20
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D13}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D14}" {
+          PositionX 36
+          OffsetLeft 36
+          PositionY 5
+          OffsetTop 5
+          SizeX 4
+          OffsetRight -40
+          SizeY 16
+          OffsetBottom -21
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D15}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D16}" {
+          PositionX 42
+          OffsetLeft 42
+          PositionY 8
+          OffsetTop 8
+          SizeX 4
+          OffsetRight -46
+          SizeY 10
+          OffsetBottom -18
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D17}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D18}" {
+          PositionX 56
+          OffsetLeft 56
+          PositionY 11
+          OffsetTop 11
+          SizeX 12
+          OffsetRight -68
+          SizeY 4
+          OffsetBottom -15
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D19}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D1A}" {
+          PositionX 68
+          OffsetLeft 68
+          PositionY 7
+          OffsetTop 7
+          SizeX 4
+          OffsetRight -72
+          SizeY 12
+          OffsetBottom -19
+         }
+         Color 0 0 0 1
+         style full
+        }
+        FrameWidgetClass "{7C1D5A8E21A64D1B}" {
+         Name "SilentIndicator"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D1C}" {
+          PositionX 84
+          OffsetLeft 84
+          PositionY 2
+          OffsetTop 2
+          SizeX 26
+          OffsetRight -110
+          SizeY 24
+          OffsetBottom -26
+         }
+         "Is Enabled" 0
+         "Is Visible" 0
+         IsPixelPerfect 0
+         Color 1 1 1 0
+         {
+          PanelWidgetClass "{7C1D5A8E21A64D1D}" {
+           Slot FrameWidgetSlot "{7C1D5A8E21A64D1E}" {
+            PositionX 0
+            OffsetLeft 0
+            PositionY 8
+            OffsetTop 8
+            SizeX 8
+            OffsetRight -8
+            SizeY 8
+            OffsetBottom -16
+           }
+           Color 0 0 0 1
+           style full
+          }
+          PanelWidgetClass "{7C1D5A8E21A64D1F}" {
+           Slot FrameWidgetSlot "{7C1D5A8E21A64D20}" {
+            PositionX 8
+            OffsetLeft 8
+            PositionY 4
+            OffsetTop 4
+            SizeX 4
+            OffsetRight -12
+            SizeY 16
+            OffsetBottom -20
+           }
+           Color 0 0 0 1
+           style full
+          }
+          PanelWidgetClass "{7C1D5A8E21A64D21}" {
+           Slot FrameWidgetSlot "{7C1D5A8E21A64D22}" {
+            PositionX 16
+            OffsetLeft 16
+            PositionY 4
+            OffsetTop 4
+            SizeX 4
+            OffsetRight -20
+            SizeY 4
+            OffsetBottom -8
+           }
+           Color 0 0 0 1
+           style full
+          }
+          PanelWidgetClass "{7C1D5A8E21A64D23}" {
+           Slot FrameWidgetSlot "{7C1D5A8E21A64D24}" {
+            PositionX 20
+            OffsetLeft 20
+            PositionY 0
+            OffsetTop 0
+            SizeX 4
+            OffsetRight -24
+            SizeY 4
+            OffsetBottom -4
+           }
+           Color 0 0 0 1
+           style full
+          }
+          PanelWidgetClass "{7C1D5A8E21A64D25}" {
+           Slot FrameWidgetSlot "{7C1D5A8E21A64D26}" {
+            PositionX 20
+            OffsetLeft 20
+            PositionY 16
+            OffsetTop 16
+            SizeX 4
+            OffsetRight -24
+            SizeY 4
+            OffsetBottom -20
+           }
+           Color 0 0 0 1
+           style full
+          }
+         }
+        }
+       }
+      }
+      FrameWidgetClass "{7C1D5A8E21A64D27}" {
+       Name "BarsRoot"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D28}" {
+        PositionX 37
+        OffsetLeft 37
+        PositionY 54
+        OffsetTop 54
+        SizeX 574.8
+        OffsetRight -611.8
+        SizeY 36
+        OffsetBottom -90
+       }
+       "Is Visible" 0
+       Color 1 1 1 0
+       {
+        PanelWidgetClass "{7C1D5A8E21A64D29}" {
+         Name "Bar1"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D2A}" {
+          PositionX 8
+          OffsetLeft 8
+          PositionY 22
+          OffsetTop 22
+          SizeX 106.96
+          OffsetRight -114.96
+          SizeY 7
+          OffsetBottom -29
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D2B}" {
+         Name "Bar2"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D2C}" {
+          PositionX 120.96
+          OffsetLeft 120.96
+          PositionY 18
+          OffsetTop 18
+          SizeX 106.96
+          OffsetRight -227.92
+          SizeY 11
+          OffsetBottom -29
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D2D}" {
+         Name "Bar3"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D2E}" {
+          PositionX 233.92
+          OffsetLeft 233.92
+          PositionY 14
+          OffsetTop 14
+          SizeX 106.96
+          OffsetRight -340.88
+          SizeY 15
+          OffsetBottom -29
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D2F}" {
+         Name "Bar4"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D30}" {
+          PositionX 346.88
+          OffsetLeft 346.88
+          PositionY 10
+          OffsetTop 10
+          SizeX 106.96
+          OffsetRight -453.84
+          SizeY 19
+          OffsetBottom -29
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D61}" {
+         Name "Bar5"
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D62}" {
+          PositionX 459.84
+          OffsetLeft 459.84
+          PositionY 6
+          OffsetTop 6
+          SizeX 106.96
+          OffsetRight -566.8
+          SizeY 23
+          OffsetBottom -29
+         }
+         Color 0 0 0 1
+         style full
+        }
+       }
+      }
+      FrameWidgetClass "{7C1D5A8E21A64D31}" {
+       Name "BatteryRoot"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D32}" {
+        PositionX 558
+        OffsetLeft 558
+        PositionY 2
+        OffsetTop 2
+        SizeX 86
+        OffsetRight -644
+        SizeY 32
+        OffsetBottom -34
+       }
+       Color 1 1 1 0
+       {
+        PanelWidgetClass "{7C1D5A8E21A64D33}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D34}" {
+          PositionX 0
+          OffsetLeft 0
+          PositionY 0
+          OffsetTop 0
+          SizeX 68
+          OffsetRight -68
+          SizeY 28
+          OffsetBottom -28
+         }
+         Color 0 0 0 0
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D35}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D36}" {
+          PositionX 0
+          OffsetLeft 0
+          PositionY 0
+          OffsetTop 0
+          SizeX 68
+          OffsetRight -68
+          SizeY 3
+          OffsetBottom -3
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D37}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D38}" {
+          PositionX 0
+          OffsetLeft 0
+          PositionY 25
+          OffsetTop 25
+          SizeX 68
+          OffsetRight -68
+          SizeY 3
+          OffsetBottom -28
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D39}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D3A}" {
+          PositionX 0
+          OffsetLeft 0
+          PositionY 0
+          OffsetTop 0
+          SizeX 3
+          OffsetRight -3
+          SizeY 28
+          OffsetBottom -28
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D3B}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D3C}" {
+          PositionX 65
+          OffsetLeft 65
+          PositionY 0
+          OffsetTop 0
+          SizeX 3
+          OffsetRight -68
+          SizeY 28
+          OffsetBottom -28
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D3D}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D3E}" {
+          PositionX 68
+          OffsetLeft 68
+          PositionY 8
+          OffsetTop 8
+          SizeX 10
+          OffsetRight -78
+          SizeY 12
+          OffsetBottom -20
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D3F}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D40}" {
+          PositionX 8
+          OffsetLeft 8
+          PositionY 7
+          OffsetTop 7
+          SizeX 10
+          OffsetRight -18
+          SizeY 14
+          OffsetBottom -21
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D41}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D42}" {
+          PositionX 22
+          OffsetLeft 22
+          PositionY 7
+          OffsetTop 7
+          SizeX 10
+          OffsetRight -32
+          SizeY 14
+          OffsetBottom -21
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D43}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D44}" {
+          PositionX 36
+          OffsetLeft 36
+          PositionY 7
+          OffsetTop 7
+          SizeX 10
+          OffsetRight -46
+          SizeY 14
+          OffsetBottom -21
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D45}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D46}" {
+          PositionX 50
+          OffsetLeft 50
+          PositionY 7
+          OffsetTop 7
+          SizeX 10
+          OffsetRight -60
+          SizeY 14
+          OffsetBottom -21
+         }
+         Color 0 0 0 1
+         style full
+        }
+       }
+      }
+     }
+    }
+    FrameWidgetClass "{7C1D5A8E21A64D47}" {
+     Name "SearchRoot"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D48}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 711
+      OffsetRight -711
+      SizeY 582
+      OffsetBottom -582
+     }
+     Color 1 1 1 0
+     {
+      FrameWidgetClass "{7C1D5A8E21A64D4B}" {
+       Name "SearchFlagsRoot"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D4C}" {
+        PositionX 168
+        OffsetLeft 168
+        PositionY 300
+        OffsetTop 300
+        SizeX 376
+        OffsetRight -544
+        SizeY 38
+        OffsetBottom -338
+       }
+       "Is Visible" 0
+       Color 1 1 1 0
+       {
+        PanelWidgetClass "{7C1D5A8E21A64D4D}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D4E}" {
+          PositionX 0
+          OffsetLeft 0
+          PositionY 4
+          OffsetTop 4
+          SizeX 44
+          OffsetRight -44
+          SizeY 30
+          OffsetBottom -34
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D4F}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D50}" {
+          PositionX 60
+          OffsetLeft 60
+          PositionY 4
+          OffsetTop 4
+          SizeX 44
+          OffsetRight -104
+          SizeY 30
+          OffsetBottom -34
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D51}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D52}" {
+          PositionX 120
+          OffsetLeft 120
+          PositionY 4
+          OffsetTop 4
+          SizeX 44
+          OffsetRight -164
+          SizeY 30
+          OffsetBottom -34
+         }
+         Color 0 0 0 1
+         style full
+        }
+        PanelWidgetClass "{7C1D5A8E21A64D53}" {
+         Slot FrameWidgetSlot "{7C1D5A8E21A64D54}" {
+          PositionX 180
+          OffsetLeft 180
+          PositionY 4
+          OffsetTop 4
+          SizeX 44
+          OffsetRight -224
+          SizeY 30
+          OffsetBottom -34
+         }
+         Color 0 0 0 1
+         style full
+        }
+       }
+      }
+      TextWidgetClass "{7C1D5A8E21A64D55}" {
+       Name "SearchTimerText"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D56}" {
+        PositionX 220
+        OffsetLeft 220
+        PositionY 374
+        OffsetTop 374
+        SizeX 272
+        OffsetRight -492
+        SizeY 52
+        OffsetBottom -426
+       }
+       "Is Visible" 0
+       Color 0 0 0 1
+       Text "00:00"
+       "Font Size" 44
+       "Min Font Size" 22
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{691B57FFB75D698F}" {
+        Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+       }
+      }
+      ImageWidgetClass "{691B57F271CD2BC7}" {
+       Name "SearchText"
+       Slot FrameWidgetSlot "{691B57F271CD2B39}" {
+        PositionX 126
+        OffsetLeft 126
+        PositionY 172
+        OffsetTop 172
+        SizeX 460
+        OffsetRight -586
+        SizeY 92
+        OffsetBottom -264
+       }
+       Texture "{27E0DDCE28BB7D88}UI/Detector/search.edds"
+       Size 120 28
+      }
+     }
+    }
+    FrameWidgetClass "{7C1D5A8E21A64D57}" {
+     Name "LiveRoot"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D58}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 711
+      OffsetRight -711
+      SizeY 582
+      OffsetBottom -582
+     }
+     "Is Visible" 0
+     Color 1 1 1 0
+     {
+      TextWidgetClass "{7C1D5A8E21A64D59}" {
+       Name "ModelText"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D5A}" {
+        PositionX 120
+        OffsetLeft 120
+        PositionY 174
+        OffsetTop 174
+        SizeX 470
+        OffsetRight -590
+        SizeY 72
+        OffsetBottom -246
+       }
+       Color 0 0 0 1
+       Text "DJI"
+       "Font Size" 62
+       "Min Font Size" 28
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{691B57FFED139203}" {
+        Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+       }
+      }
+      TextWidgetClass "{7C1D5A8E21A64D5B}" {
+       Name "DroneCountText"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D5C}" {
+        PositionX 118
+        OffsetLeft 118
+        PositionY 268
+        OffsetTop 268
+        SizeX 476
+        OffsetRight -594
+        SizeY 74
+        OffsetBottom -342
+       }
+       Color 0 0 0 1
+       Text "2409"
+       "Font Size" 66
+       "Min Font Size" 28
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{691B57FFE4561860}" {
+        Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+       }
+      }
+      TextWidgetClass "{7C1D5A8E21A64D5D}" {
+       Name "LiveTimerText"
+       Slot FrameWidgetSlot "{7C1D5A8E21A64D5E}" {
+        PositionX 220
+        OffsetLeft 220
+        PositionY 380
+        OffsetTop 380
+        SizeX 272
+        OffsetRight -492
+        SizeY 52
+        OffsetBottom -432
+       }
+       Color 0 0 0 1
+       Text "00:00"
+       "Font Size" 44
+       "Min Font Size" 22
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{691B57FFFB3274C9}" {
+        Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+       }
+      }
+     }
+    }
+    TextWidgetClass "{7C1D5A8E21A64D5F}" {
+     Name "BottomDigitsText"
+     Slot FrameWidgetSlot "{7C1D5A8E21A64D60}" {
+      PositionX 32.728
+      OffsetLeft 32.728
+      PositionY 494.584
+      OffsetTop 494.584
+      SizeX 450
+      OffsetRight -482.728
+      SizeY 60.5
+      OffsetBottom -555.084
+     }
+     Color 0 0 0 1
+     Text "0123456789"
+     "Font Size" 44
+     "Min Font Size" 14
+     FontProperties FontProperties "{691B57FF29EFC3CF}" {
+      Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+     }
+    }
+   }
+  }
+ }
+}

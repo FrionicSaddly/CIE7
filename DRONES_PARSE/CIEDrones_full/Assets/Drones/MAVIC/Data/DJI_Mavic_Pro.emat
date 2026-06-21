@@ -1,0 +1,10 @@
+MatPBRBasic {
+ TITemperature1 15
+ TITemperatureCoef1 0.14
+ TITemperature2 11.76
+ TITemperatureCoef2 0.184
+ TITemperature3 29.41
+ TITemperatureCoef3 0.265
+ BCRMap "{F27729A09B8171A0}Assets/Drones/MAVIC/Data/DJI_Mavic_Pro_BCR.edds"
+ NMOMap "{CAAF923242F6233E}Assets/Drones/MAVIC/Data/DJI_Mavic_Pro_NMO.edds"
+}

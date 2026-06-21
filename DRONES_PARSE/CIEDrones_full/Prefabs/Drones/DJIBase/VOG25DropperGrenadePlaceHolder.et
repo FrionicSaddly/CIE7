@@ -1,0 +1,17 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   LODFactors {
+    1 1 1 1 1 1000
+   }
+   PixelSizeScale 10
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Enabled 0
+  }
+  RplComponent "{658B340BDAF50D06}" {
+   "Rpl State Override" Runtime
+  }
+ }
+}

@@ -1,0 +1,20 @@
+GenericEntity : "{09D6A1C9543E4A95}Prefabs/Items/Core/Backpack_Base.et" {
+ ID "511E9C6ADE70F798"
+ components {
+  RigidBody "{511E9C6ADE70F7BC}" {
+   Enabled 0
+  }
+  SAL_DroneJammerComponent "{66F620F06939FA77}" {
+   Enabled 0
+  }
+  SCR_SoundDataComponent "{5B18D20D84337DE1}" {
+   Enabled 0
+  }
+  RplComponent "{5254D6A2EFEE1AA3}" {
+   Enabled 0
+  }
+  Hierarchy "{56D289372426E9B6}" {
+   Enabled 0
+  }
+ }
+}

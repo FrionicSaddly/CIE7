@@ -1,0 +1,8 @@
+GenericEntity : "{A4F062E36D6517DA}Prefabs/Drones/DJIBase/DJICameraRotator.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{7204DA3A5FE40C35}Assets/Drones/MAVIC/DJI_CAMRAM.xob"
+  }
+ }
+}

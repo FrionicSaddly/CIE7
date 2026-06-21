@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+58878B2A38C5C1F5
+}/
+Prefabs/Drones/FPVBase/DOP.et
+"
+ Configurations {
+  
+EntityTemplateResourceClass
+ PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS4 : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS5 : PC {
+  }
+  
+EntityTemplateResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

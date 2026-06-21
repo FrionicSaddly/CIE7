@@ -1,0 +1,5 @@
+MatPBRBasic {
+ RoughnessScale 0.333
+ MetalnessScale 0
+ BCRMap "{5DD5677785D0B4D5}Assets/Drones/FPVs/NewFPV/Data/BakedBolt.edds"
+}

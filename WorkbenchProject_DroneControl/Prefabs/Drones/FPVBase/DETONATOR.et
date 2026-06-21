@@ -1,0 +1,16 @@
+GenericEntity {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{EA798E66710A40E7}Assets/Weapons/Explosives/DemoBlock_M112/DemoBlock_M112_Fuze.xob"
+  }
+  SlotManagerComponent "{673ABEB18ECBCF16}" {
+   Slots {
+    EntitySlotInfo a {
+    }
+   }
+  }
+  Hierarchy "{7DC0F71000000006}" {
+  }
+ }
+}

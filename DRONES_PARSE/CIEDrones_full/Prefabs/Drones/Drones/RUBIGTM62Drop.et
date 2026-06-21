@@ -1,0 +1,426 @@
+GenericEntity : "{358CAF5CD0C8D04D}Prefabs/Drones/DJIBase/DJIVOG25Dropper.et" {
+ ID "659863D5118F3377"
+ components {
+  SAL_DroneSoundComponent "{659C775FD18F485D}" {
+   Filenames {
+    "{1676E907C6C66B04}Sounds/BigDroneRotors.acp"
+   }
+  }
+  AIKnowledgeComponent "{65B1396D69850481}" {
+   Enabled 0
+  }
+  CLBR_DroneInfoComponent "{6850C6EDDF426025}" {
+   m_fDetectRadiusMeters 2000
+   m_sDetectorDisplayModelLabel "DJI S2000"
+  }
+  CLBR_PayloadDropInputComponent "{686CF00EDBE3B319}" {
+   m_eTrigger DOWN
+  }
+  CLBR_PayloadDropperComponent "{686CF00EDEA8A2C9}" {
+  }
+  CLBR_PayloadMagazineComponent "{686CF00EDD75027F}" {
+  }
+  FactionAffiliationComponent "{65B1396D6DE515C3}" {
+   Enabled 0
+  }
+  InventoryItemComponent "{65AB2523310F27D1}" {
+   Attributes SCR_ItemAttributeCollection "{65AB252330249C83}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#Drone_name_TMRU"
+     Description "#Drone_baseRU"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{65ACFD96E4CDB70C}" {
+     Weight 15
+     ItemVolume 15000
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D4E9E38931C544}" {
+      CameraDistanceToItem 1.5
+      PreviewModel ""
+      PreviewPrefab "{2A55232AD2C3BDD0}Prefabs/Drones/Drones/RUBIGTM62Drop.et"
+      ShowAllChildrens 1
+     }
+    }
+    m_Size SLOT_3x3
+   }
+  }
+  MeshObject "{659863D74A35D5DA}" {
+   Object "{CF7C7014DF2DBD98}Assets/Drones/RU/RUDRON.xob"
+   LODFactors {
+    1 1 1 1 1 1 1 1
+   }
+  }
+  RigidBody "{659863D747DB7DA8}" {
+   Mass 0.2
+   LinearDamping 0.1
+  }
+  SAL_CameraZoomComponent "{65A23C4DF4B2E231}" {
+   m_iMaxZoom 1
+  }
+  SAL_DroneBatteryComponent "{65AAA9DA6F0BB1F5}" {
+   m_bBatteryBig 1
+   m_fBigMaxBattery 3500
+   m_fBigDrainMultiplier 1.6
+  }
+  SAL_DroneControllerComponent "{659863D74259DF47}" {
+   m_DroneStablizerProfile SAL_DroneStablizerProfile "{659C775FE5A6A7EF}" {
+    m_fMaxHorizontalSpeed 20
+    m_fMaxTiltDegrees 25
+    m_fTiltThrustGain 1.1
+   }
+   m_fIdleLinearDamping 0.1
+   m_fIdleAngularDamping 0.1
+   m_fIdleThrottleThreshold 0.01
+   m_fIdleMassOverride 0.45
+   m_fIdleRecoveryDelaySeconds 3
+   m_fIdleEngineOffActivationDelaySeconds 1.5
+  }
+  SAL_DroneHealthComponent "{65A29C6C04B54BFD}" {
+   m_fDroneHealth 1
+   m_fDamageBase 5
+   m_fDamagePower 10
+   m_sDroneWreckPrefab "{AF3B9171A740ABAE}Prefabs/Drones/DJIBase/RUBIGWreck.et"
+  }
+  SAL_DroneSignalComponent "{65AAA9DA6B1749D7}" {
+   m_fDroneRange 3500
+  }
+  SAL_DropperComponent "{66F72C62B665AF5C}" {
+   Enabled 0
+   m_DropperGrenade "{182D0E75F94F3D3D}Prefabs/Drones/DJIBase/TM62MGrenadeDropper.et"
+   m_DropperGrenadeReload "{D6EF54367CECE1D9}Prefabs/Weapons/Explosives/Mine_TM62M/Mine_TM62M.et"
+   m_DropperGrenadePlaceholder "{2DC1219EF2AF85B8}Prefabs/Drones/DJIBase/TM62MDropperGrenadePlaceHolder.et"
+  }
+  SCR_DamageManagerComponent "{65B927D8FC893CFB}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Drone {
+     ColliderNames {
+      "UCX_bodi"
+     }
+     MaxHealth 65
+     DamageReduction 8
+     "Collision multiplier" 0.7
+     "Kinetic multiplier" 3
+     "Fragmentation multiplier" 10
+     "Explosive multiplier" 100
+     "DamageState threshold" {
+      0.4
+     }
+     m_aDamagePassRules {
+      SCR_DamagePassRule "{673AB020073F6038}" {
+      }
+     }
+     m_fFireMultiplier 10
+     m_pDestructionHandler SCR_DestructionBaseHandler "{673AB020073F6021}" {
+      m_bAllowHideWreck 0
+     }
+     m_sDestructionParticle ""
+    }
+    SCR_DestructibleHitzone ROTOR {
+     ColliderNames {
+      "UCL_rot.001" "UCL_rot.002" "UCL_rot.003" "UCL_rot.004" "UCL_rot.005" "UCL_rot.006" "UCL_rot.007" "UCL_rot.008" "UBX_food.001" "UBX_food.002" "UBX_food.003" "UBX_food.004" "UBX_food.005" "UBX_food.006" "UBX_food.007" "UBX_food.008"
+     }
+     ParentHZs {
+      ParentHitZone "{673AB020073F6027}" {
+       Parent "Drone"
+       DamageMultiplier 1000
+      }
+     }
+     BaseDamageMultiplier 10000
+     "Collision multiplier" 10000
+     "Kinetic multiplier" 10000
+     "Explosive multiplier" 10000
+    }
+   }
+   "Fall damage min speed" 1
+   "Fall damage max speed" 1
+   CollisionVelocityThreshold 1
+   "Heavy damage threshold" 1
+  }
+  SCR_EditableVehicleComponent "{65AF1B36819DCFB8}" {
+   Enabled 0
+   m_UIInfo SCR_EditableEntityUIInfo "{65AF1B36AFD2EE1C}" {
+    Name "#Drone_name_TMRU"
+    m_Image ""
+   }
+  }
+  SCR_MultiPartDeployableItemComponent "{673AB020073F602F}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{673AB020073F6010}" {
+     m_sReplacementPrefab "{01C0CFF436BBD443}Prefabs/Items/Equipment/DJIS2000.et"
+     m_aAdditionalPrefabs {
+      SCR_AdditionalDeployablePart "{673AB020073F6012}" {
+       m_sPrefab "{91E01404A709F774}Prefabs/Items/Equipment/LOPASTIRU.et"
+      }
+     }
+    }
+   }
+   m_bSearchInUserInventory 1
+  }
+  SlotManagerComponent "{659863D7B9C69FEF}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.4291 1.0082 1.0389
+     Angles 7.4491 -20 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.4288 1.0081 1.0379
+     Angles 7.147 20 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.4304 1.0081 -1.0381
+     Angles -8.1506 20 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.43 1.008 -1.0364
+     Angles -6.8975 -20 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Camera {
+     Offset -0.0019 0.5505 0.3715
+    }
+    EntitySlotInfo CameraBody {
+     Offset 0 0.5978 0.3481
+     Enabled 1
+     Prefab "{B9D03EFAB33A6E44}Prefabs/Drones/DJIBase/RUBIGCamera.et"
+    }
+    EntitySlotInfo CameraRotator {
+     Offset 0 0.6031 0.3317
+     Enabled 1
+     Prefab "{F841C589031E47B5}Prefabs/Drones/DJIBase/RUBIGCameraRotator.et"
+    }
+    CLBR_PayloadSlotInfo_Normal GrenadeDropper {
+     Offset 0.1342 0.4869 -0.0306
+     Angles -9.9311 0 0
+     Prefab ""
+    }
+    CLBR_PayloadSlotInfo_NormalB GrenadeDropper2 {
+     Offset 0.0473 0.4869 -0.0306
+     Angles -9.9311 0 0
+    }
+    CLBR_PayloadSlotInfo_NormalC GrenadeDropper3 {
+     Offset -0.0473 0.4869 -0.0306
+     Angles -9.9311 0 0
+    }
+    CLBR_PayloadSlotInfo_NormalD GrenadeDropper4 {
+     Offset -0.1342 0.4869 -0.0306
+     Angles -9.9311 0 0
+    }
+    CLBR_PayloadSlotInfo_Heavy GrenadeDropperBig {
+     Offset 0 0.4341 0.158
+    }
+    EntitySlotInfo Pod {
+     Prefab "{E5E09C5624BF30F8}Prefabs/Drones/DJIBase/RUTM62M4X82DropperPod.et"
+    }
+    EntitySlotInfo Rotor5 {
+     Offset -1.0381 1.0082 -0.4282
+     Angles -6.3419 65 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor6 {
+     Offset 1.0392 1.0083 -0.4287
+     Angles -6.9609 -65 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor7 {
+     Offset 1.0392 1.0082 0.4286
+     Angles 8.1175 65 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+    EntitySlotInfo Rotor8 {
+     Offset -1.0386 1.008 0.4285
+     Angles 8.1248 -65 0
+     Prefab "{79089F8488BFDE0C}Prefabs/Drones/DJIBase/RUBIGRotor.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{659863D77B18E89B}" {
+   ActionContexts {
+    UserActionContext "{659881F9A8C1BB40}" {
+     Position PointInfo "{659881F9A1E2296D}" {
+      Offset 0 0.5777 0
+     }
+     Radius 1
+    }
+   }
+   additionalActions {
+    SAL_ConnectToDrone "{659881F9BE92DE15}" {
+     UIInfo SCR_ActionContextUIInfo "{659881F9B8D270EF}" {
+      m_sIconName "dualsense-controller"
+     }
+    }
+    SAL_ReplaceBattery "{65ACFD96759B880F}" {
+     UIInfo SCR_ActionContextUIInfo "{65ACFD966F819835}" {
+      m_sIconName "veh_battery"
+     }
+     Duration 2
+    }
+    SAL_PickUpDroneAction "{65ACFD96778EE500}" {
+     ParentContextList {
+     }
+     UIInfo UIInfo "{66F72C62B665AF7B}" {
+      Name ""
+     }
+     "Sort Priority" 4
+    }
+    CLBR_ReloadPayloadAction "{66F72C62B665AF79}" {
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_82#SlotONE"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     m_DropPrefab "{1A53298B5264CB7E}Prefabs/Weapons/Ammo/Drop_Shell_82mm_HE_O832DU.et"
+     m_ConsumeItemPrefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+     m_LoadedVisualPrefab "{F3A8FD9D4D13BDB4}Prefabs/Drones/DJIBase/82DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadHeavyPayloadAction "{686D31D48E1CAF68}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_TM"
+      m_sIconName "mine"
+     }
+     Duration 2
+     "Sort Priority" 2
+     m_DropPrefab "{4E87AF49A66F7F10}Prefabs/Weapons/Ammo/Drop_Mine_HEDP_TM62M.et"
+     m_ConsumeItemPrefab "{D6EF54367CECE1D9}Prefabs/Weapons/Explosives/Mine_TM62M/Mine_TM62M.et"
+     m_LoadedVisualPrefab "{2DC1219EF2AF85B8}Prefabs/Drones/DJIBase/TM62MDropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadAction "{686D31D4B4D768CF}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_81#SlotONE"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 3
+     m_DropPrefab "{93CFEAB702F7AE94}Prefabs/Weapons/Ammo/Drop_Shell_81mm_HE_M821.et"
+     m_ConsumeItemPrefab "{38BAE094333E31BF}Prefabs/Weapons/Ammo/Ammo_Shell_81mm_HE_M821.et"
+     m_LoadedVisualPrefab "{558D75922A8551BB}Prefabs/Drones/DJIBase/81DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadBAction "{686D31D4EC8E3FF7}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_82#SlotTWO"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 4
+     m_DropPrefab "{1A53298B5264CB7E}Prefabs/Weapons/Ammo/Drop_Shell_82mm_HE_O832DU.et"
+     m_ConsumeItemPrefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+     m_LoadedVisualPrefab "{F3A8FD9D4D13BDB4}Prefabs/Drones/DJIBase/82DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadBAction "{686D31D4EDAE30D3}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_81#SlotTWO"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 5
+     m_DropPrefab "{93CFEAB702F7AE94}Prefabs/Weapons/Ammo/Drop_Shell_81mm_HE_M821.et"
+     m_ConsumeItemPrefab "{38BAE094333E31BF}Prefabs/Weapons/Ammo/Ammo_Shell_81mm_HE_M821.et"
+     m_LoadedVisualPrefab "{558D75922A8551BB}Prefabs/Drones/DJIBase/81DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadCAction "{686D31D4E31FCBD9}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_82#SlotTHREE"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 6
+     m_DropPrefab "{1A53298B5264CB7E}Prefabs/Weapons/Ammo/Drop_Shell_82mm_HE_O832DU.et"
+     m_ConsumeItemPrefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+     m_LoadedVisualPrefab "{F3A8FD9D4D13BDB4}Prefabs/Drones/DJIBase/82DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadCAction "{686D31D4E0B82FF2}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_81#SlotTHREE"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 7
+     m_DropPrefab "{93CFEAB702F7AE94}Prefabs/Weapons/Ammo/Drop_Shell_81mm_HE_M821.et"
+     m_ConsumeItemPrefab "{38BAE094333E31BF}Prefabs/Weapons/Ammo/Ammo_Shell_81mm_HE_M821.et"
+     m_LoadedVisualPrefab "{558D75922A8551BB}Prefabs/Drones/DJIBase/81DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadDAction "{686D31D4E65CCE78}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_82#SlotFOUR"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 8
+     m_DropPrefab "{1A53298B5264CB7E}Prefabs/Weapons/Ammo/Drop_Shell_82mm_HE_O832DU.et"
+     m_ConsumeItemPrefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+     m_LoadedVisualPrefab "{F3A8FD9D4D13BDB4}Prefabs/Drones/DJIBase/82DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    CLBR_ReloadPayloadDAction "{686D31D4E7AAA7B1}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{66F72C62B665AF78}" {
+      Name "#Attach_ammunition_81#SlotFOUR"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 9
+     m_DropPrefab "{93CFEAB702F7AE94}Prefabs/Weapons/Ammo/Drop_Shell_81mm_HE_M821.et"
+     m_ConsumeItemPrefab "{38BAE094333E31BF}Prefabs/Weapons/Ammo/Ammo_Shell_81mm_HE_M821.et"
+     m_LoadedVisualPrefab "{558D75922A8551BB}Prefabs/Drones/DJIBase/81DropperGrenadePlaceHolder.et"
+     m_iDropLogic 1
+     m_vSpawnOffsetLS 0 0 0
+    }
+    SCR_DeployMultiPartInventoryItemAction "{673AB020073F6045}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{673AB020073F6044}" {
+      Name "#Disassemble_drone"
+      m_sIconName "tools"
+     }
+     Duration 8
+     "Sort Priority" 12
+     m_bCheckTilt 1
+     m_bCheckForAvailableSpace 1
+     m_bShowVisualisation 1
+    }
+   }
+  }
+ }
+ coords 0 0.154 0
+}

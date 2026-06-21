@@ -1,0 +1,15 @@
+GenericEntity : "{B43EDE2A4B8F6A95}DroneBox.et" {
+ ID "65C307CCA3F6D370"
+ components {
+  MeshObject "{65C307CCBAB3C806}" {
+   Object "{90E8963688E77897}Assets/Props/Veh/DAF/ModularHouse.xob"
+  }
+  ActionsManagerComponent "{65C307CD7738BBF3}" {
+   ActionContexts {
+    UserActionContext "{65C307CD5DC9AF89}" {
+     Radius 4.95
+    }
+   }
+  }
+ }
+}

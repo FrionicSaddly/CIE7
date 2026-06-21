@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{A00E456CF9056CCD}Assets/Drones/MAVIC/Data/Pult_BCR.edds"
+ NMOMap "{98D6FEFE20723E53}Assets/Drones/MAVIC/Data/Pult_NMO.edds"
+}

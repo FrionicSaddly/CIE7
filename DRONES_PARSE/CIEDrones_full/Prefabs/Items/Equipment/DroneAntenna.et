@@ -1,0 +1,33 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  InventoryItemComponent "{65E2E240DADA1D82}" {
+   Attributes SCR_ItemAttributeCollection "{65E2E240D7D3DF15}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Description "#Antenna_base"
+    }
+   }
+  }
+  SAL_DroneCleanUpComponent "{65EA1CA22D8FB35E}" {
+   m_fMinutesTillCleanup 7
+  }
+  CLBR_NoGarbageCleanupComponent "{68572AC10418C8BA}" {
+  }
+  ActionsManagerComponent "{65D6B8BCB5AF1A47}" {
+   additionalActions {
+    SAL_ConnectToAntenna "{65D6B8BCC5B237D2}" {
+     UIInfo SCR_ActionContextUIInfo "{6738BB7A0BE6D40E}" {
+      Name "#Connect_To_Antenna"
+      m_sIconName "connection"
+     }
+    }
+    SAL_DistanceActionAntenna "{65E2E243EC3D82FB}" {
+     UIInfo SCR_ActionContextUIInfo "{6738BB7BCFD39E1A}" {
+      Name "#Distance_to_Disconnect"
+      m_sIconName "radio-signal"
+     }
+    }
+   }
+  }
+ }
+}

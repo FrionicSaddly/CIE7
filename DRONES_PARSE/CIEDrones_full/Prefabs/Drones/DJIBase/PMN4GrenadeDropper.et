@@ -1,0 +1,16 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 1
+   CenterOfMass 0 0 0
+   LinearDamping 0.1
+   AngularDamping 0.1
+   CCDRadius 0.05
+  }
+  SAL_DropperGrenadeComponent "{66F711909BACBF8A}" {
+   m_rMine "{CECE0E341CA2A9AE}Prefabs/Weapons/Explosives/Mine_PMN4/Mine_PMN4Live.et"
+  }
+ }
+ coords -2.341 2.632 2.238
+}

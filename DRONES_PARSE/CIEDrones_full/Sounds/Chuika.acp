@@ -1,0 +1,171 @@
+AudioClass {
+ sounds {
+  SoundClass "2057" {
+   id 2057
+   name "CHUIKA"
+   version 5
+   tl -53 -183
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "5138:65" {
+       id 5138
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   priority 100
+   outState 7179
+   outStatePort 7175
+   bypassVolumeTest 1
+   transformation Offset
+   offsetName "CHUIKA"
+  }
+ }
+ mixers {
+  MixerClass "7179" {
+   id 7179
+   name "OutputState"
+   version 4
+   tl 194 -131
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:7175" {
+     id 7175
+     links {
+      ConnectionClass "2057:65" {
+       id 2057
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+   path "{B764D803219C775E}Sounds/FinalMix.afm"
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ shaders {
+  ShaderClass "5138" {
+   id 5138
+   name "Shader 1"
+   version 5
+   tl -277 -180
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "6172:65" {
+       id 6172
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "3091:65" {
+       id 3091
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "1045:65" {
+       id 1045
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "4100:65" {
+       id 4100
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass "3091" : "{197B780224F9CD10}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-10LUFS_to_-8LUFS.conf" {
+   id 3091
+   comment ""
+   version 5
+   tl -276 -311
+   parent "{197B780224F9CD10}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-10LUFS_to_-8LUFS.conf"
+   innerRange 1
+   outerRange 5
+   slopeFactor 40
+  }
+ }
+ frequency {
+  FrequencyClass "1045" {
+   id 1045
+   name "Freq"
+   version 5
+   tl -276 -247
+   pi {
+    16 0
+   }
+   pu {
+    16 0
+   }
+   enableDistanceAtt 1
+  }
+ }
+ banks_local {
+  BankLocalClass "4100" {
+   id 4100
+   name "Warning Sound"
+   version 7
+   tl -507.609 -182.286
+   Volume -12
+   Pitch 9
+   Preload 1
+   Samples {
+    AudioBankSampleClass "Chuyka_detection.wav" {
+     Filename "{3141D318E3D16096}Sounds/Chuyka_detection.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "6172" {
+   id 6172
+   name "Spatiality 4"
+   version 5
+   tl -277 -376
+   SpatialFactorSource Curve
+   SFCurve {
+    CurvePoint "1" {
+     X 1
+    }
+    CurvePoint "2" {
+     X 2
+     Y 1
+    }
+   }
+  }
+ }
+ version 1
+}

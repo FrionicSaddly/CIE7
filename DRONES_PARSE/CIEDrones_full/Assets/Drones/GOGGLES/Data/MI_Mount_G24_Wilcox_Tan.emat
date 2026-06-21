@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{3F54C0502D0C41B5}Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_BCR.edds"
+ NMOMap "{078C7BC2F47B132B}Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_NMO.edds"
+}

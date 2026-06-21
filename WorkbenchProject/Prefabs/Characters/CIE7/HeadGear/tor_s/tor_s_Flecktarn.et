@@ -1,0 +1,33 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "D516CC7D11C54C94"
+ components {
+  MeshObject "{
+   Object "{5B0E4B86BA75EBD0}Assets/Characters/HeadGear/CIE7/tor_s/tor_s.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{770A59A85C499D76}Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_Flecktarn.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName SCR_ItemHintUIInfo "{
+     Name "TOR S (Flecktarn)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 1.2
+     SizeSetupStrategy Manual
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutHeadCoverArea "{5DB09132BBC2018D}" {
+   }
+   ItemMaterialsOverride {
+    "{770A59A85C499D76}Assets/Characters/HeadGear/CIE7/tor_s/Data/tor_s_Flecktarn.emat"
+   }
+  }
+ }
+}

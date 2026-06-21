@@ -1,0 +1,74 @@
+AnimSrcGraph {
+ AnimSetTemplate "{F9A7B1E610570054}Assets/Items/CHUIKA/workspaces/Radio_Chuika.ast"
+ ControlTemplate AnimSrcGCT "{69215352E8911935}" {
+  Variables {
+   AnimSrcGCTVarFloat AimY {
+    MinValue -90
+    MaxValue 90
+   }
+   AnimSrcGCTVarInt Stance {
+    DefaultValue 0
+    MaxValue 2
+   }
+   AnimSrcGCTVarBool Low {
+    DefaultValue 0
+   }
+   AnimSrcGCTVarFloat AimX {
+    MinValue -90
+    MaxValue 90
+   }
+   AnimSrcGCTVarBool Temp {
+   }
+   AnimSrcGCTVarInt WeaponType {
+    MaxValue 20
+   }
+   AnimSrcGCTVarBool FreeLook {
+   }
+   AnimSrcGCTVarFloat ADSAdjust {
+    DefaultValue 1
+    MaxValue 1
+   }
+   AnimSrcGCTVarInt ItemInspectionState {
+    MaxValue 1
+   }
+  }
+  Commands {
+   AnimSrcGCTCmd CMD_Item_Action {
+   }
+  }
+  IkChains {
+   AnimSrcGCTIkChain Head {
+    Joints {
+     "neck2"
+     "neck3"
+     "head"
+    }
+    MiddleJoint "neck3"
+    ChainAxis "+y"
+   }
+   AnimSrcGCTIkChain LeftArm {
+    Joints {
+     "leftarm"
+     "leftarmtwist"
+     "leftforearm"
+     "leftforearmtwist"
+     "lefthand"
+    }
+    MiddleJoint "leftforearm"
+    ChainAxis "+y"
+   }
+  }
+  GlobalTags {
+   "ITEM"
+   "GADGET"
+   "RADIO"
+   "ANPRC68"
+  }
+ }
+ Debug AnimSrcGD "{69215352E8911949}" {
+ }
+ GraphFilesResourceNames {
+  "{C45BC95CB931BD91}Assets/Items/CHUIKA/workspaces/Radio_Chuika.agf"
+ }
+ DefaultRunNode "MasterControl"
+}

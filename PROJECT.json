@@ -1,0 +1,18 @@
+{
+  "project": "CIE7",
+  "mod_id": "CIE7",
+  "mod_display_name": "CIE7",
+  "distribution": "closed_tvt",
+  "workshop": false,
+  "naming_policy": "real_gear_names",
+  "naming_notes": "Keep in-game and asset names: TOR, tor_m, 6B7-1M, Bagari, KBS, Korsar. Mod container is CIE7 only. New GUIDs + remeshed assets, not name obfuscation.",
+  "poly_mode": "optimal",
+  "helmet_target_faces": 6500,
+  "vest_target_faces": 12000,
+  "camos": ["Multicam", "Olive", "RangerGreen", "Flecktarn", "CoyoteBrown"],
+  "wave1": ["tor_l", "tor_m", "tor_s", "tor2l", "6b7-1m", "Bagari", "KBS_vest", "Korsar_item"],
+  "status": "gameready_procedural_textures",
+  "texture_mode": "CIE7_procedural_original",
+  "texture_size": 2048,
+  "texture_pipeline": "python C:\\Users\\frionic\\Tools\\cie7_full_gameready.py",
+}

@@ -1,0 +1,46 @@
+GenericEntity : "{9B625CAE6DEE1DAB}Prefabs/Items/Equipment/Tripods/M2/Part_M2_Gun.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{76AE277AE3B496AC}Assets/Drones/Vampire_lopasti.xob"
+  }
+  SCR_DeployableInventoryItemInventoryComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5222EB4D07D865FA}" {
+     Name "#Drone_lopasti"
+     Description ""
+     m_aItemHints {
+      SCR_CombiningInventoryItemHintUIInfo "{6550AB11AF606194}" {
+       Description "#Drone_name_base"
+       IconSetName "Icon_Task_Seize_Relay_UI"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 5
+     RestingAdditiveRotationLS 0 0 0
+     RestingAdditiveOffsetLS 0 0 0
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   WornMaterialsOverride {
+    "{39223195052750BE}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Data/BAGDRONE.emat"
+   }
+   ItemModel "{76AE277AE3B496AC}Assets/Drones/Vampire_lopasti.xob"
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   additionalActions {
+    SCR_EquipClothAction "{686489300775159B}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{686489306D5F4E7B}" {
+      Name "#AR-Inventory_Equip"
+      m_sIconName "pick-up"
+     }
+    }
+   }
+  }
+ }
+}

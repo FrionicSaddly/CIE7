@@ -1,0 +1,189 @@
+GenericEntity : "{77CA4803A4A2B8E3}Prefabs/Drones/FPVBase/FPVRPG.et" {
+ ID "65932E3D2F6C309A"
+ components {
+  AIKnowledgeComponent "{65AE5C09542A3F69}" {
+   Enabled 0
+  }
+  CLBL_LauncherComponent "{686D31C0FC5B3402}" {
+   m_sFireInputAction "DropGrenadeDrone"
+   m_ProjectilePrefab "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+   m_ConsumeItemPrefab "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+   m_vFireOffsetLS 1 1 1
+  }
+  FactionAffiliationComponent "{66E8648CAB1438A3}" {
+   Enabled 0
+  }
+  InventoryItemComponent "{65AB25234576F8FB}" {
+   Attributes SCR_ItemAttributeCollection "{65AB252343D23B3A}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#FPVOG_name"
+     Description "#FPVOG_base"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D4E9E38931C544}" {
+      PreviewPrefab "{E180CA29BEAF09BB}Prefabs/Drones/Drones/FPV_OG7.et"
+      LodModel 2
+      ShowAllChildrens 1
+     }
+    }
+   }
+  }
+  MeshObject "{65932E3A1462927F}" {
+   Object "{465E4778366970CD}Assets/Drones/FPV/FPV_BODI.xob"
+  }
+  SAL_DroneControllerComponent "{65967B50676709BE}" {
+   m_AP_FeatureEnabled 0
+  }
+  SAL_DroneExplosionComponent "{65A45D68462685BF}" {
+   Enabled 0
+  }
+  SAL_DroneHealthComponent "{65A29C6C8DC04DAD}" {
+   m_sDroneWreckPrefab "{040DE81E067329D9}Prefabs/Drones/FPVBase/FPVW.et"
+  }
+  CLBR_DroneInfoComponent "{686D31D40AB4C200}" {
+   Enabled 0
+   m_fDetectRadiusMeters 300
+  }
+  CLBR_InstantDetonateComponent "{686D31D40AB4C248}" {
+   Enabled 0
+  }
+  SCR_DamageManagerComponent "{65B9338893072F7F}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Drone {
+     ColliderNames {
+      "UCX_DRONE" "UCX_DRONE.001" "UCX_RAMA" "UCX_RAMA.001" "UCX_RAMA.002" "UCX_RAMA.003" "UCL_ROTOR" "UCL_ROTOR2" "UCL_ROTOR1" "UCL_ROTOR4" "UCL_ROTOR5" "UCL_ROTOR6" "UCL_ROTOR7"
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{65AF169A26951569}" {
+   Enabled 0
+   m_UIInfo SCR_EditableEntityUIInfo "{65AF169A49E83200}" {
+    Name "#FPVOG_name"
+    m_Image ""
+   }
+  }
+  SCR_ExplosiveChargeComponent "{65CA060FB12784C7}" {
+   Enabled 0
+  }
+  SCR_ExplosiveTriggerComponent "{65CA060FB3785B1E}" {
+   Enabled 0
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{65CA060FCB92CFC6}" {
+     EffectPrefab "{F5D96D52DC3251F6}Prefabs/Weapons/Warheads/Warhead_Shell_HE_O832DU.et"
+     ParticleEffect "{318510C6FB1633D9}Particles/Weapon/Explosion_Mortar_Base.ptc"
+    }
+   }
+  }
+  SCR_MultiPartDeployableItemComponent "{686D31D40AB4C2B0}" {
+   Enabled 0
+   m_aVariants {
+    SCR_DeployableVariantContainer "{686D31D40AB4C2B2}" {
+     m_sReplacementPrefab "{9D087F3BA5A3B498}Prefabs/Drones/Drones/FPV_PG7.et"
+     m_aRequiredElements {
+      SCR_RequiredDeployablePart "{686D31D40AB4C2B5}" {
+       m_sPrefab "{7FFF16C8A3524841}Prefabs/Drones/FPVBase/PG7VLitem.et"
+       m_sPartName "#PG7_FPV"
+      }
+     }
+     m_aAdditionalPrefabs {
+      SCR_AdditionalDeployablePart "{686D31D40AB4C2B7}" {
+       m_sPrefab "{315254FB8142B202}Prefabs/Drones/FPVBase/OG7X3item.et"
+      }
+     }
+    }
+   }
+   m_bSearchInUserInventory 1
+  }
+  SlotManagerComponent "{65932E3A16300B2D}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.1831 0.1214 0.1845
+     Angles 0 19 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.1831 0.1214 0.1845
+     Angles 0 25 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.1831 0.1214 -0.1845
+     Angles 0 12 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.1831 0.1214 -0.1845
+     Angles 0 83.5167 0
+     Prefab "{A70DF28CB01C1454}Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Camera {
+     Offset -0.0009 0.0961 0.1618
+     Angles -89.669 0 0
+    }
+    EntitySlotInfo WarheadHolder {
+     Offset 0 0.0268 0
+     Prefab "{3AECE0B541694B88}Prefabs/Drones/FPVBase/POD2.et"
+    }
+    EntitySlotInfo Warhead {
+     Offset 0.0015 0.0394 0.002
+     Angles 0 0 180
+     Enabled 0
+     Prefab "{4D93B8D1E32ED338}Prefabs/Drones/FPVBase/RPG22PlaceHolder.et"
+    }
+    EntitySlotInfo Contacts {
+     Offset 0 0 0
+     Enabled 0
+     Prefab "{6368AB830A34E38C}Prefabs/Drones/FPVBase/TRIGER.et"
+    }
+    CLBL_LauncherProjectileSlotInfo RPG22 {
+     Offset 0 0.041 0
+    }
+    EntitySlotInfo DOP {
+     Prefab "{F45DF0B2FE42A362}Prefabs/Drones/FPVBase/DOP.et"
+    }
+    EntitySlotInfo BATT {
+     Offset 0 0.1166 0
+     Prefab "{1762474F85FCCCE3}Prefabs/Drones/FPVBase/BAT.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{65932E3A3F9915A0}" {
+   additionalActions {
+    SAL_ConnectToDrone "{65932E3D03898E5B}" {
+     UIInfo SCR_ActionContextUIInfo "{65932E3D1E82E1DD}" {
+      m_sIconName "dualsense-controller"
+     }
+    }
+    SAL_ReplaceBattery "{65ACFD965259DD1D}" {
+     UIInfo SCR_ActionContextUIInfo "{65ACFD966F819835}" {
+      m_sIconName "veh_battery"
+     }
+    }
+    CLBL_LauncherReloadAction "{686D31D44DB72D22}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{686D31D45BBEB1EA}" {
+      Name "41535246"
+      m_sIconName "artilleryFireMission"
+     }
+     Duration 2
+     "Sort Priority" 3
+    }
+    SCR_DeployMultiPartInventoryItemAction "{686D31D40AB4C2A2}" {
+     ParentContextList {
+      "DroneBody"
+     }
+     UIInfo SCR_ActionContextUIInfo "{686D31D40AB4C2A5}" {
+      Name "#Change_ammunition_type"
+      m_sIconName "rearm-ammo"
+     }
+     Duration 2
+     "Sort Priority" 1
+    }
+   }
+  }
+ }
+ coords 0 -0.084 0
+}

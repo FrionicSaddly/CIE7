@@ -1,0 +1,7 @@
+SCR_ManualCamera {
+ ID "658F14978D39CCF0"
+ components {
+  CLBR_DroneCameraAudioMuteComponent "{8CFC7A0A1C2D4E70}" {
+  }
+ }
+}

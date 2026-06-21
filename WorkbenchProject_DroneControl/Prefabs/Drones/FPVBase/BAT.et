@@ -1,0 +1,8 @@
+GenericEntity : "Prefabs/Drones/FPVBase/Contacts.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "Assets/Drones/FPV/BETTERY.xob"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1ADA40BC1F7E7FF5}Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

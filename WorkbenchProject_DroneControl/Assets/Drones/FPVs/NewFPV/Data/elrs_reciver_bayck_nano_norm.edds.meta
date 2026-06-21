@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FF8980F1519236FF}Assets/Drones/FPVs/NewFPV/Data/elrs_reciver_bayck_nano_norm.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

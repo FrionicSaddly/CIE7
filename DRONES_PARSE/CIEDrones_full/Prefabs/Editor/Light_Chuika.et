@@ -1,0 +1,15 @@
+GameEntity : "{A50B7F75B249F351}Prefabs/Vehicles/Core/Lights/VehicleEmissiveSurface_Base.et" {
+ ID "54DEF484EE00449D"
+ components {
+  MeshObject "{54DEF48745980A1F}" {
+   Object "{9268C47CF9739C7D}Assets/Items/CHUIKA/Chuika_Light.xob"
+   Materials {
+    MaterialAssignClass "{690EF2A221349F5C}" {
+     SourceMaterial "chuika"
+     AssignedMaterial "{2D1768FC7E21B42D}Assets/Items/CHUIKA/Data/chuika_light.emat"
+    }
+   }
+  }
+ }
+ coords -18.928 0.997 -16.09
+}

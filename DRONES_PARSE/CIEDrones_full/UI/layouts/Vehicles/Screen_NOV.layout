@@ -1,0 +1,340 @@
+FrameWidgetClass "{690947DFCFD3FACA}" {
+ Name "rootFrame"
+ Color 1 1 1 0
+ {
+  RTTextureWidgetClass "{690947DFCFD3FACC}" {
+   Name "RTTexture"
+   Slot FrameWidgetSlot "{60602B7603D074F8}" {
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 1216
+    OffsetRight -1216
+    SizeY 1024
+    OffsetBottom -1024
+   }
+   Color 1 1 1 0
+   {
+    RenderTargetWidgetClass "{690947DFCFD3FACE}" {
+     Name "RenderTarget"
+     Slot FrameWidgetSlot "{60ECE595488F2636}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 1216
+      OffsetRight -1216
+      SizeY 1024
+      OffsetBottom -1024
+     }
+     "Ignore Cursor" 0
+     refresh 30
+    }
+    OverlayWidgetClass "{690947DFCFD3F531}" : "{F0BD5D8217DC4544}UI/layouts/Sights/Optic_OverlayDiag.layout" {
+     Name "OverlayDiag"
+     Slot FrameWidgetSlot "{60ECE5948A67C6B1}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 1216
+      OffsetRight -1216
+      SizeY 1024
+      OffsetBottom -1024
+     }
+     {
+      TextWidgetClass "{60ECE59AD747B9ED}" {
+       Prefab "{60ECE59AD747B9ED}"
+       "Is Visible" 0
+      }
+     }
+    }
+    OverlayWidgetClass "{690947DFCFD3F530}" {
+     Name "OverlayWidgets"
+     Slot FrameWidgetSlot "{60602B747DA0E816}" {
+      Anchor 0 0 1 1
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX -76.44
+      OffsetRight 0
+      SizeY 0
+      OffsetBottom 0
+     }
+     {
+      ImageWidgetClass "{690947DFCFD3F533}" {
+       Name "Intermediary"
+       Slot OverlayWidgetSlot "{60697CD74830717C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       Texture "{3481940CEDA50D49}UI/layouts/Sights/shatteredGlass.edds"
+       Size 2120 1020
+      }
+      ImageWidgetClass "{690947DFCFD3F532}" {
+       Name "Destroyed"
+       Slot OverlayWidgetSlot "{60697CD74830717C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       Texture "{5A67189A9BF3D69A}UI/layouts/Sights/deadScreen.edds"
+       Size 1366 909
+      }
+      OverlayWidgetClass "{690947DFCFD31D22}" {
+       Name "Overlay"
+       Slot OverlayWidgetSlot "{60602B76FA1A5B9A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        OverlayWidgetClass "{690947DFCFD31D24}" {
+         Name "Overlay_STT"
+         Slot OverlayWidgetSlot "{6057778551DC762B}" {
+         }
+         {
+          ImageWidgetClass "{690947DFCFD31D27}" {
+           Name "STT"
+           Slot OverlayWidgetSlot "{590AC8514A125E66}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 0 0 0 0
+           }
+           "Is Enabled" 0
+           "Is Visible" 0
+           IsPixelPerfect 0
+           Size 500 500
+           Range 1
+          }
+          ImageWidgetClass "{690947DFCFD31D26}" {
+           Name "STT_Cross"
+           Slot OverlayWidgetSlot "{590AC8514A125E66}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 0 0 0 0
+           }
+           "Is Enabled" 0
+           "Is Visible" 0
+           IsPixelPerfect 0
+           Size 500 500
+           Range 1
+          }
+         }
+        }
+       }
+      }
+      FrameWidgetClass "{690947DFCFD33957}" {
+       Name "Frame"
+       Slot OverlayWidgetSlot "{60602B76FA1A5B10}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        OverlayWidgetClass "{690947DFCFD33958}" {
+         Name "Overlay"
+         Slot FrameWidgetSlot "{605B0E5589EE85D1}" {
+          Anchor 0 0 1 1
+          PositionX 0
+          OffsetLeft 0
+          PositionY 0
+          OffsetTop 0
+          SizeX 0
+          OffsetRight 0
+          SizeY 0
+          OffsetBottom 0
+         }
+         {
+          HorizontalLayoutWidgetClass "{690947DFCFD33959}" {
+           Name "HorizontalLayout"
+           Slot OverlayWidgetSlot "{60602B74B5D16166}" {
+            VerticalAlign 2
+           }
+           {
+            OverlayWidgetClass "{690947DFCFD49323}" {
+             Name "FooterData0"
+             Slot LayoutSlot "{605B0E5540A68985}" {
+             }
+             {
+              ImageWidgetClass "{690947DFCFD49320}" {
+               Name "ImageWhite"
+               Slot OverlayWidgetSlot "{605B0E55197F12FC}" {
+                Padding 10 0 10 0
+               }
+               Size 128 64
+              }
+              ImageWidgetClass "{690947DFCFD49321}" {
+               Name "ImageBlack"
+               Slot OverlayWidgetSlot "{605B0E55795D8028}" {
+                VerticalAlign 2
+                Padding 10 0 10 0
+               }
+               Color 0 0 0 1
+               Size 120 62
+              }
+             }
+            }
+            OverlayWidgetClass "{690947DFCFD4A177}" {
+             Name "FooterData1"
+             Slot LayoutSlot "{605B0E5540A68985}" {
+             }
+             {
+              ImageWidgetClass "{690947DFCFD4A170}" {
+               Name "ImageWhite"
+               Slot OverlayWidgetSlot "{60602B74B5D162B9}" {
+                Padding 10 0 10 0
+               }
+               Size 128 64
+              }
+              ImageWidgetClass "{690947DFCFD403E5}" {
+               Name "ImageBlack"
+               Slot OverlayWidgetSlot "{605B0E55795D8028}" {
+                VerticalAlign 2
+                Padding 10 0 10 0
+               }
+               Color 0 0 0 1
+               Size 120 62
+              }
+             }
+            }
+            OverlayWidgetClass "{690947DFCFD403E4}" {
+             Name "FooterData2"
+             Slot LayoutSlot "{605B0E5540A68985}" {
+             }
+             {
+              ImageWidgetClass "{690947DFCFD403E7}" {
+               Name "ImageWhite"
+               Slot OverlayWidgetSlot "{605B0E55175B6C9B}" {
+                Padding 10 0 10 0
+               }
+               Size 128 64
+              }
+              ImageWidgetClass "{690947DFCFD403E6}" {
+               Name "ImageBlack"
+               Slot OverlayWidgetSlot "{605B0E55795D8028}" {
+                VerticalAlign 2
+                Padding 10 0 10 0
+               }
+               Color 0 0 0 1
+               Size 120 62
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        PanelWidgetClass "{690947DFCFD403F9}" {
+         Name "ByteCodePanel"
+         Slot FrameWidgetSlot "{605B0E5931C57528}" {
+          Anchor 0 0 1 1
+          PositionX 317
+          OffsetLeft 317
+          PositionY 935
+          OffsetTop 935
+          SizeX -648.04
+          OffsetRight 331.04
+          SizeY -999
+          OffsetBottom 64
+         }
+         Color 0.084 0.084 0.084 0.5
+         style full
+         {
+          OverlayWidgetClass "{690947DFCFD403F8}" {
+           Name "Overlay"
+           Slot FrameWidgetSlot "{605B0E5AEFAA6596}" {
+            Anchor 0 0 1 1
+            PositionX 0
+            OffsetLeft 0
+            PositionY 0
+            OffsetTop 0
+            SizeX 0
+            OffsetRight 0
+            SizeY 0
+            OffsetBottom 0
+           }
+           {
+            HorizontalLayoutWidgetClass "{690947DFCFD403FB}" {
+             Name "HorizontalLayoutLeft"
+             Slot OverlayWidgetSlot "{60602B74B5D16218}" {
+              HorizontalAlign 0
+             }
+             {
+              TextWidgetClass "{690947DFCFD467BC}" {
+               Name "Text0"
+               Slot LayoutSlot "{605B0E5AC8F4ADBA}" {
+                Padding 2 2 2 2
+               }
+               Text "K100xK1"
+               "Font Size" 18
+               "Min Font Size" 18
+               FontProperties FontProperties "{605B0E5BC985AA16}" {
+                Font "{5196F42331A88551}UI/Fonts/Matrix_5x3.fnt"
+               }
+              }
+             }
+            }
+            HorizontalLayoutWidgetClass "{690947DFCFD467BD}" {
+             Name "HorizontalLayoutRight"
+             Slot OverlayWidgetSlot "{605B0E5AF35395A5}" {
+              HorizontalAlign 2
+             }
+             {
+              TextWidgetClass "{690947DFCFD5C7F6}" {
+               Name "Text5"
+               Slot LayoutSlot "{605B0E5AC8F4ADBA}" {
+                HorizontalAlign 2
+                Padding 2 2 2 2
+               }
+               Text "35 00 57 00 00 00 00 50.74 76 F50:49x50"
+               "Font Size" 18
+               "Min Font Size" 18
+               FontProperties FontProperties "{605B0E5A3677383D}" {
+                Font "{5196F42331A88551}UI/Fonts/Matrix_5x3.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      ImageWidgetClass "{690947DFCFD5C7F1}" {
+       Name "BSOD"
+       Slot OverlayWidgetSlot "{607CF85AA2CC29EB}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Z Order" 100
+       "Is Visible" 0
+       Color 0.791 0.791 0.791 1
+       Texture "{4027818B48D79DDE}UI/Textures/Sights/BSOD.edds"
+       Size 1480 900
+       Range 1
+      }
+     }
+    }
+    UserWidgetClass "{690947DFCFD5C7F0}" {
+     Name "User0"
+     Slot FrameWidgetSlot "{5E68C0255852B1D4}" {
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 100
+      OffsetRight -100
+      SizeY 30
+      OffsetBottom -30
+     }
+    }
+   }
+  }
+  UserWidgetClass "{690947DFCFD5C7F3}" {
+   Name "User0"
+   Slot FrameWidgetSlot "{5E68C0255D555699}" {
+   }
+  }
+ }
+}

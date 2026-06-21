@@ -1,0 +1,87 @@
+GenericEntity : "Prefabs/Drones/FPVBase/RPGWarhead.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "Assets/Drones/FPV/OG7PLUS.xob"
+   Materials {
+    MaterialAssignClass "{6848A1CB7F0890C1}" {
+     SourceMaterial "zip"
+     AssignedMaterial "Assets/Drones/FPV/Data/zipru.emat"
+    }
+    MaterialAssignClass "{6848A1CB7F089330}" {
+     SourceMaterial "zip2"
+     AssignedMaterial "Assets/Drones/FPV/Data/zipru.emat"
+    }
+   }
+  }
+  SAL_DroneCleanUpComponent "{68572AC4F41CC602}" {
+  }
+  SCR_DamageManagerComponent "{65B933884B65AF78}" {
+   Enabled 0
+  }
+  SCR_DeployableInventoryItemInventoryComponent "{673CA5E4BA1DD12E}" {
+   Attributes SCR_ItemAttributeCollection "{673CA5E4A424F1AD}" {
+    ItemDisplayName UIInfo "{673CA5E4A424F19B}" {
+     Name "#OG7_FPV"
+     Description "#OG7_FPV_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{673CA5E4FA7A8409}" {
+     Weight 2.8
+     SizeSetupStrategy Manual
+     ItemVolume 600
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{673CA5E4F14AF205}" {
+      CameraPreset Top
+      CameraOrbitAngles 0 0 90
+      CameraDistanceToItem 1.2
+      FOV 12
+     }
+    }
+    m_SlotType SLOT_BACKPACK
+   }
+  }
+  SlotManagerComponent "{673CA5E241204988}" {
+   Slots {
+    EntitySlotInfo AA {
+     Offset -0.0192 0.006 0.0169
+     Angles 0 -90 0
+     Prefab "Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+    EntitySlotInfo A {
+     Offset 0.0187 0.0066 -0.0018
+     Angles 0 -90 0
+     Prefab "Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+    EntitySlotInfo AAA {
+     Offset 0 0.0413 0.0014
+     Angles 0 -90 0
+     Prefab "Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{673CA5E7B22794C9}" {
+   ActionContexts {
+    UserActionContext "{673CA5E78847722D}" {
+     ContextName "default"
+     Position PointInfo "{508AC2ABEAC4A0F5}" {
+      Angles 90 0 0
+     }
+     Radius 0.4
+     Height 1.6
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{673CA5E7B1B0FC21}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{51EC842E413D3E1D}" {
+      Name "#AR-Inventory_PickUp"
+      m_sIconName "pick-up"
+     }
+    }
+   }
+  }
+ }
+}

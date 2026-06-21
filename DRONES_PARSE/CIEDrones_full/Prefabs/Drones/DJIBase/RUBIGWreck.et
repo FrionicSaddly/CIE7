@@ -1,0 +1,59 @@
+GenericEntity : "{D326D010DF556A79}Prefabs/Drones/DJIBase/DJIWreck.et" {
+ ID "65A29C46BDA25B00"
+ components {
+  MeshObject "{65A29C4CEDA32B75}" {
+   Object "{CF7C7014DF2DBD98}Assets/Drones/RU/RUDRON.xob"
+  }
+  RigidBody "{65A29C4CE19B5E17}" {
+   Mass 20
+  }
+  SAL_DroneCleanUpComponent "{65E8A9CF0CC9DDFC}" {
+   m_fMinutesTillCleanup 2
+  }
+  SCR_EditableVehicleComponent "{65D51A33C24A30E2}" {
+   Enabled 0
+   m_UIInfo SCR_EditableEntityUIInfo "{65D51A33D3F95EFE}" {
+    Name "#Drone_Wreck"
+    m_Image ""
+   }
+  }
+  SCR_MultiPartDeployableItemComponent "{684A91186BF554CC}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{684A91186F277435}" {
+     m_sReplacementPrefab "{01C0CFF436BBD443}Prefabs/Items/Equipment/DJIS2000.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{684A91187B86B74C}" {
+   ActionContexts {
+    UserActionContext "{684A91187F39BA72}" {
+     UIInfo UIInfo "{684A9118A47E693E}" {
+      Name "Drone"
+     }
+     ContextName "Drone"
+     Position PointInfo "{684A9118B9FDDD11}" {
+      Offset 0 0.8493 0
+     }
+     Radius 1
+    }
+   }
+   additionalActions {
+    SCR_DeployMultiPartInventoryItemAction "{684A9118493FCF6F}" {
+     ParentContextList {
+      "Drone"
+     }
+     UIInfo SCR_ActionContextUIInfo "{67330566B6921945}" {
+      Name "#Disassemble_drone"
+      m_sIconName "tools"
+     }
+     Duration 8
+     "Sort Priority" 8
+     m_bCheckTilt 1
+     m_bCheckForAvailableSpace 1
+     m_bShowVisualisation 1
+    }
+   }
+  }
+ }
+ coords -2.385 -0.672 -2.92
+}

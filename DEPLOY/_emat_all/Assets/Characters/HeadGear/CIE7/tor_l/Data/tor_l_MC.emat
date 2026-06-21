@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{92F68E6AA10B8D38}Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_MC_BCR.edds"
+ NMOMap "{F03EA4812314886E}Assets/Characters/HeadGear/CIE7/tor_l/Data/tor_l_MC_NMO.edds"
+}

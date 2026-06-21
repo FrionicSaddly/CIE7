@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+4CAC761F6198B36C
+}/
+Assets/Drones/FPV/Data/OG7_NMO.edds
+"
+ Configurations {
+  
+EDDSResourceClass
+ PC {
+  }
+  
+EDDSResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EDDSResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EDDSResourceClass
+ PS4 : PC {
+  }
+  
+EDDSResourceClass
+ PS5 : PC {
+  }
+  
+EDDSResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

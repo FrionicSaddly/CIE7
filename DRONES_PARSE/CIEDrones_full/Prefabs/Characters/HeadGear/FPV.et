@@ -1,0 +1,119 @@
+GameEntity : "{B7BA7694F821F556}Prefabs/Items/Equipment/Nightvision/PVS14/NVG_PVS14Dual.et" {
+ ID "5D7765E30127E8B9"
+ components {
+  BaseLightManagerComponent "{5D7765E30127E89F}" {
+   Enabled 0
+  }
+  InventoryItemComponent "{5DB09136B1C985CE}" {
+   Attributes SCR_ItemAttributeCollection "{5DB09136B1C985C1}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5DB09136B1C985EB}" {
+     Name "#Drone_Goggles_2pod"
+     Description "#Drone_Goggles_2_base"
+     m_aItemHints {
+      SCR_InventoryItemHintUIInfo "{61CC8C4C7DC3AE72}" {
+       Name "#slotnvg"
+      }
+     }
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{5DB09136B1C985D2}" {
+     ItemVolume 300
+    }
+    CustomAttributes {
+     RHS_CustomAttributes "{5DB8F5B98D9963BA}" {
+     }
+    }
+    m_Size SLOT_2x1
+   }
+  }
+  MeshObject "{5DB09136B1C985B5}" {
+   Object "{C15A02CAA7AA166F}Assets/Drones/GOGGLES/DJI_GLPVN14.xob"
+   Materials {
+    MaterialAssignClass "{68EA012A39CC0DFE}" {
+     SourceMaterial "MI_Goggles_V2_DJI"
+     AssignedMaterial "{3F3875DF819E80AC}Assets/Drones/GOGGLES/Data/MI_Goggles_V2_DJI_2.emat"
+    }
+    MaterialAssignClass "{68EA012A39CC0DEC}" {
+     SourceMaterial "MI_Mount_G24_Wilcox_Tan"
+     AssignedMaterial "{E813B456F158C88D}Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_2.emat"
+    }
+   }
+  }
+  ProcAnimComponent "{5D7765E30127E8D5}" {
+   Parameters {
+    ProcAnimParams "{5D7765E30127E8DB}" {
+    }
+   }
+  }
+  SAL_DroneCleanUpComponent "{684A91192757DD9E}" {
+  }
+  SAL_DroneGogglesComponent "{6846891A5F9ED0E9}" {
+  }
+  CLBR_FPVNoSignalOverlayComponent "{8BFC7A0A1C2D4E69}" {
+  }
+  CLBR_NoGarbageCleanupComponent "{684A911923EB4052}" {
+  }
+  CLBR_RhinoFpvAttachmentComponent "{5D7765E30127E8D1}" {
+   m_fAnimationLength 0
+   m_sNVGGooglesHDRMatrial ""
+   m_sNVGGooglesFilmGrainMaterial ""
+   m_sImageMask ""
+   m_fWidthOverride 0
+   m_fHeightOverride 0
+   m_fMaxBlemOpacity 0
+   m_fMinBlemOpacity 0
+   m_aGainLevels {
+   }
+   m_bUseMask 0
+   m_bIsAvialbleInTPP 0
+   m_bIsAvialbleOutADS 0
+   m_bIsAvialbleInADS 0
+   m_fMaxZoomLevel 0
+  }
+  SCR_MultiPartDeployableItemComponent "{684D563976533850}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{684D5639774302A8}" {
+     m_sReplacementPrefab "{04D40D695AC69784}Prefabs/Characters/HeadGear/FPV_Goggles+.et"
+     m_aAdditionalPrefabs {
+      SCR_AdditionalDeployablePart "{684D5638E28590D1}" {
+       m_sPrefab "{79EEB819B9BF27A4}Prefabs/Items/Equipment/FPVPODGLASS.et"
+      }
+     }
+    }
+   }
+   m_bSearchInUserInventory 1
+  }
+  BaseLoadoutClothComponent "{5DB09136B1C9859A}" {
+   WornModel "{C15A02CAA7AA166F}Assets/Drones/GOGGLES/DJI_GLPVN14.xob"
+   ItemModel "{3399EDF9850C04A1}Assets/Drones/GOGGLES/DJI_GLPVN14item.xob"
+  }
+  ActionsManagerComponent "{5DB09136B1C99451}" {
+   additionalActions {
+    RHS_AttachToClothAction "{5DB0A0703A3A47C8}" {
+    }
+    RHS_DetachFromClothAction "{5D776513222A1BC0}" {
+     ParentContextList {
+     }
+    }
+    RHS_ReplaceClothAction "{5DB6D278A139E6CD}" {
+     ParentContextList {
+     }
+    }
+    RHS_NVG_Toggle_Illuminator_Action "{5DCEACC6AD03532D}" {
+     ParentContextList {
+     }
+    }
+    SCR_DeployMultiPartInventoryItemAction "{684D563954002AB5}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionContextUIInfo "{684D5638A0289D4B}" {
+      Name "#Disassemble_goggles"
+      m_sIconName "tools"
+     }
+     "Sort Priority" 2
+    }
+   }
+  }
+ }
+ coords -0.002 0 0
+}

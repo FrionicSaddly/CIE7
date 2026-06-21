@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DE9AA6DFFD85B41D}anims/DroneController/dronecontroller_player.asi"
+ Configurations {
+  ASIResourceClass PC {
+  }
+  ASIResourceClass XBOX_ONE : PC {
+  }
+  ASIResourceClass XBOX_SERIES : PC {
+  }
+  ASIResourceClass PS4 : PC {
+  }
+  ASIResourceClass PS5 : PC {
+  }
+  ASIResourceClass HEADLESS : PC {
+  }
+ }
+}

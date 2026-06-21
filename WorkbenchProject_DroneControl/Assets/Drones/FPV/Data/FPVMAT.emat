@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "Assets/Drones/FPV/Data/FPV_BCR.edds"
+ NMOMap "Assets/Drones/FPV/Data/FPV_NMO.edds"
+}

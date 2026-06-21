@@ -1,0 +1,58 @@
+{
+  "key": "Korsar_item",
+  "kind": "vest",
+  "target_faces": 12000,
+  "mesh": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\mesh\\Korsar_item_gameready.obj",
+  "fbx": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\mesh\\Korsar_item_gameready.fbx",
+  "mesh_stats": {},
+  "textures": {
+    "Multicam": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Multicam\\Korsar_item_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Multicam\\Korsar_item_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Multicam\\Korsar_item_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Multicam\\Korsar_item_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Multicam\\Korsar_item_metallic.png"
+    },
+    "Olive": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Olive\\Korsar_item_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Olive\\Korsar_item_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Olive\\Korsar_item_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Olive\\Korsar_item_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Olive\\Korsar_item_metallic.png"
+    },
+    "RangerGreen": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\RangerGreen\\Korsar_item_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\RangerGreen\\Korsar_item_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\RangerGreen\\Korsar_item_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\RangerGreen\\Korsar_item_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\RangerGreen\\Korsar_item_metallic.png"
+    },
+    "Flecktarn": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Flecktarn\\Korsar_item_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Flecktarn\\Korsar_item_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Flecktarn\\Korsar_item_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Flecktarn\\Korsar_item_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\Flecktarn\\Korsar_item_metallic.png"
+    },
+    "CoyoteBrown": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\CoyoteBrown\\Korsar_item_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\CoyoteBrown\\Korsar_item_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\CoyoteBrown\\Korsar_item_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\CoyoteBrown\\Korsar_item_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\Korsar_item\\textures\\CoyoteBrown\\Korsar_item_metallic.png"
+    }
+  },
+  "camos": [
+    "Multicam",
+    "Olive",
+    "RangerGreen",
+    "Flecktarn",
+    "CoyoteBrown"
+  ],
+  "texture_mode": "CIE7_procedural"
+}

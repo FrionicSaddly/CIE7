@@ -1,0 +1,29 @@
+GenericEntity {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "Assets/Drones/FPVs/RPGWarhead.xob"
+  }
+  SlotManagerComponent "{673ABEB115707157}" {
+   Slots {
+    EntitySlotInfo AA {
+     Offset -0.0192 0.006 0.0169
+     Angles 0 -90 0
+     Prefab "{5B74E8DB459548DC}Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+    EntitySlotInfo A {
+     Offset 0.0187 0.0066 -0.0018
+     Angles 0 -90 0
+     Prefab "{5B74E8DB459548DC}Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+    EntitySlotInfo AAA {
+     Offset 0 0.0413 0.0014
+     Angles 0 -90 0
+     Prefab "{5B74E8DB459548DC}Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+   }
+  }
+  Hierarchy "{7DC0F71000000004}" {
+  }
+ }
+}

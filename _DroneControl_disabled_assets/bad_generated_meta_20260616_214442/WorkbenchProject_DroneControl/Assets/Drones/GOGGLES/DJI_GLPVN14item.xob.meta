@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+95AEE3FBC5BFD625
+}/
+Assets/Drones/GOGGLES/DJI_GLPVN14item.xob
+"
+ Configurations {
+  
+XOBResourceClass
+ PC {
+  }
+  
+XOBResourceClass
+ XBOX_ONE : PC {
+  }
+  
+XOBResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+XOBResourceClass
+ PS4 : PC {
+  }
+  
+XOBResourceClass
+ PS5 : PC {
+  }
+  
+XOBResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

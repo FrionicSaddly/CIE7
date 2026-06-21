@@ -1,0 +1,553 @@
+AnimSrcGraphFile {
+ Sheets {
+  AnimSrcGraphSheet Main {
+   Nodes {
+    AnimSrcNodeBlendT LowerWeaponB {
+     EditorPos 250.6 167.9
+     BlendTime "0.3"
+     BlendFn "S"
+     TriggerOn ""
+     TriggerOff ""
+     Child0 "FreeLookB"
+     Child1 "WeaponLower"
+     Optimization "Always eval left"
+    }
+    AnimSrcNodePose idlePose {
+     EditorPos 259.1 186.9
+     Source "Gadget.Idle"
+    }
+    AnimSrcNodeGroupSelect PneLowG {
+     EditorPos 269.1 166.2
+     Child "FreeLookB"
+     Group "Gadget"
+     Column "PneLow"
+    }
+    AnimSrcNodeBlend BufferB {
+     EditorPos 258.5 176.8
+     BlendWeight "1"
+     Child0 "BufferUse"
+     Child1 "GadgetAimspaceB"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeGroupSelect CroLowG {
+     EditorPos 266.4 166.1
+     Child "FreeLookB"
+     Group "Gadget"
+     Column "CroLow"
+    }
+    AnimSrcNodeBufferUse BufferUse {
+     EditorPos 254 178.1
+     BufferName "FullbodyGadget"
+    }
+    AnimSrcNodeIK2 "IK2 " {
+     EditorPos 256.7 175
+     Child "IK2 Target"
+     Weight "clamp(normalize(AimY, -65, -20), 0, 0.9)"
+     Chains {
+      AnimSrcIkBinding "{69215352E890F67A}" {
+       IkTarget "HeadTarget"
+       IkChain "LeftArm"
+      }
+     }
+     Solver AnimSrcNodeIK2TwoBoneSolver "{69215352E890F67C}" {
+      SnapRotation 1
+      AllowStretching 1
+     }
+     Version 1
+    }
+    AnimSrcNodeGroupSelect ErcRasG {
+     EditorPos 247.7 165.9
+     Child "LowerWeaponB"
+     Group "Gadget"
+     Column "ErcRas"
+    }
+    AnimSrcNodeIK2Target "IK2 Target" {
+     EditorPos 256.6 175.9
+     Child "BufferB"
+     Chains {
+      AnimSrcIkTargetBinding "{69215352E890F683}" {
+       IkTarget "HeadTarget"
+       IkChain "Head"
+       LocalSpaceOffset AnimSrcTransformOffset "{69215352E890F681}" {
+        Position 0 0 0
+        Rotation 0 0 0
+        Pose "Gadget.Offset"
+        FromBone "head"
+        ToBone "lefthand"
+        FromFrame 0
+        ToFrame 0
+        BonesAreInModelSpace 1
+       }
+      }
+     }
+    }
+    AnimSrcNodeGroupSelect PneRasG {
+     EditorPos 253.7 166
+     Child "LowerWeaponB"
+     Group "Gadget"
+     Column "PneRas"
+    }
+    AnimSrcNodeGroupSelect CroRasG {
+     EditorPos 250.6 165.9
+     Child "LowerWeaponB"
+     Group "Gadget"
+     Column "CroRas"
+    }
+    AnimSrcNodeBlendT FreeLookB {
+     EditorPos 258.5 174
+     BlendTime "0.3"
+     BlendFn "S"
+     Condition "FreeLook || IsAttachment(\"Vehicle\")"
+     Child0 "IK2 "
+     Child1 "BufferB"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodePose WeaponLower {
+     EditorPos 253.3 168.4
+     Source "Gadget.WeaponLower"
+     Time "0.0"
+    }
+    AnimSrcNodeStateMachine RasLowSTM {
+     Tags {
+     }
+     EditorPos 259 158.4
+     states {
+      AnimSrcNodeState Ras {
+       EditorPos 257.2 159.7
+       Child "RasSTM"
+       StartCondition "!Low && WeaponType != 0"
+      }
+      AnimSrcNodeState Low {
+       EditorPos 260.4 159.7
+       Child "LowSTM"
+       StartCondition "Low || WeaponType == 0"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69215352E890F688}" {
+       FromState "Ras"
+       ToState "Low"
+       Duration "0.2"
+       Condition "Low && HasVariableChanged(Low) || WeaponType == 0 && HasVariableChanged(WeaponType)"
+      }
+      AnimSrcNodeTransition "{69215352E890F689}" {
+       FromState "Low"
+       ToState "Ras"
+       Duration "0.2"
+       Condition "!Low && HasVariableChanged(Low) || WeaponType != 0 && HasVariableChanged(WeaponType)"
+      }
+     }
+    }
+    AnimSrcNodeStateMachine RasSTM {
+     EditorPos 250.3 163.6
+     states {
+      AnimSrcNodeState Erc {
+       EditorPos 247.9 164.7
+       Child "ErcRasG"
+       StartCondition "Stance == 0"
+      }
+      AnimSrcNodeState Cro {
+       EditorPos 250.4 164.3
+       Child "CroRasG"
+       StartCondition "Stance == 1"
+      }
+      AnimSrcNodeState Pne {
+       EditorPos 252.9 164.7
+       Child "PneRasG"
+       StartCondition "Stance == 2"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69215352E890F68D}" {
+       FromState "Erc"
+       ToState "Cro"
+       Duration "0.35"
+       Condition "Stance == 1 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F692}" {
+       FromState "Cro"
+       ToState "Erc"
+       Duration "0.35"
+       Condition "Stance == 0 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F690}" {
+       FromState "Cro"
+       ToState "Pne"
+       Duration "0.35"
+       Condition "Stance == 2 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F691}" {
+       FromState "Cro"
+       ToState "Cro"
+      }
+      AnimSrcNodeTransition "{69215352E890F696}" {
+       FromState "Pne"
+       ToState "Cro"
+       Duration "0.35"
+       Condition "Stance == 1 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F697}" {
+       FromState "Erc"
+       ToState "Pne"
+       Duration "0.35"
+       Condition "Stance == 2 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F695}" {
+       FromState "Pne"
+       ToState "Erc"
+       Duration "0.35"
+       Condition "Stance == 0 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeGroupSelect ErcLowG {
+     EditorPos 264.1 166
+     Child "FreeLookB"
+     Group "Gadget"
+     Column "ErcLow"
+    }
+    AnimSrcNodeStateMachine LowSTM {
+     EditorPos 266.1 163.4
+     states {
+      AnimSrcNodeState Erc {
+       EditorPos 263.7 164.6
+       Child "ErcLowG"
+       StartCondition "Stance == 0"
+      }
+      AnimSrcNodeState Cro {
+       EditorPos 266.2 164
+       Child "CroLowG"
+       StartCondition "Stance == 1"
+      }
+      AnimSrcNodeState Pne {
+       EditorPos 268.7 164.6
+       Child "PneLowG"
+       StartCondition "Stance == 2"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69215352E890F6A6}" {
+       FromState "Erc"
+       ToState "Cro"
+       Duration "0.35"
+       Condition "Stance == 1 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6A7}" {
+       FromState "Cro"
+       ToState "Erc"
+       Duration "0.35"
+       Condition "Stance == 0 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6A4}" {
+       FromState "Cro"
+       ToState "Pne"
+       Duration "0.35"
+       Condition "Stance == 2 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6A5}" {
+       FromState "Pne"
+       ToState "Cro"
+       Duration "0.35"
+       Condition "Stance == 1 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6AA}" {
+       FromState "Pne"
+       ToState "Erc"
+       Duration "0.35"
+       Condition "Stance == 0 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6AB}" {
+       FromState "Erc"
+       ToState "Pne"
+       Duration "0.35"
+       Condition "Stance == 2 && HasVariableChanged(Stance)"
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeStateMachine MasterControl {
+     EditorPos 273.7 152
+     states {
+      AnimSrcNodeState Compass_Adrianov {
+       EditorPos 271.1 153.5
+       Child "RasLowSTM"
+      }
+      AnimSrcNodeState Inspection {
+       EditorPos 276.4 153.5
+       Child "InspectionLowRas"
+       TimeStorage "Real Time"
+       IsExit 1
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69215352E890F6AF}" {
+       FromState "Compass_Adrianov"
+       ToState "Inspection"
+       Duration "0.25"
+       Condition "ItemInspectionState != 0"
+       BlendFn "S"
+       Events {
+        AnimSrcEventGeneric "{5A44F841C4206170}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_RADIO_INSPECT_IN.LeftHand"
+        }
+       }
+      }
+      AnimSrcNodeTransition "{69215352E890F6AD}" {
+       FromState "Inspection"
+       ToState "Compass_Adrianov"
+       Duration "0.25"
+       Condition "RemainingTimeLess(0.3) || ItemInspectionState == 0"
+       BlendFn "S"
+       PostEval 1
+       Events {
+        AnimSrcEventGeneric "{5A44F84130A891D4}" {
+         Name "Sound"
+         UserString "SOUND_CHAR_MOVEMENT_RADIO_INSPECT_OUT.LeftHand"
+        }
+       }
+      }
+     }
+    }
+    AnimSrcNodeGroupSelect "Group Select 11396" {
+     EditorPos 284.7 168.9
+     Child "Source 28854"
+     Group "Inspection"
+     Column "Erc"
+    }
+    AnimSrcNodeGroupSelect "Group Select 25923" {
+     EditorPos 291.8 168.9
+     Child "Source 28854"
+     Group "Inspection"
+     Column "Pne"
+    }
+    AnimSrcNodeGroupSelect "Group Select 41296" {
+     EditorPos 282.4 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "ErcAdj"
+    }
+    AnimSrcNodeGroupSelect "Group Select 16364" {
+     EditorPos 295.5 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "ErcAdj"
+    }
+    AnimSrcNodeGroupSelect "Group Select 25840" {
+     EditorPos 304.9 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "PneLow"
+    }
+    AnimSrcNodeBlend "Blend 34856" {
+     EditorPos 300.4 167.5
+     BlendWeight "ADSAdjust"
+     Child0 "CroLowG 40010"
+     Child1 "Group Select 19964"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeGroupSelect "CroLowG 40010" {
+     EditorPos 300.1 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "CroLow"
+    }
+    AnimSrcNodeGroupSelect "Group Select 19964" {
+     EditorPos 302.3 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "CroLow"
+    }
+    AnimSrcNodeGroupSelect "Group Select 40288" {
+     EditorPos 289.4 168.9
+     Child "Source 28854"
+     Group "Inspection"
+     Column "Cro"
+    }
+    AnimSrcNodeGroupSelect "Group Select 14888" {
+     EditorPos 297.8 168.8
+     Child "Source 28854"
+     Group "Inspection"
+     Column "ErcLow"
+    }
+    AnimSrcNodeBlend "Blend 14496" {
+     EditorPos 297.5 167.5
+     BlendWeight "ADSAdjust"
+     Child0 "Group Select 16364"
+     Child1 "Group Select 14888"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeStateMachine InspectionRas {
+     EditorPos 287.3 165.6
+     states {
+      AnimSrcNodeState ErcRas {
+       Tags {
+        "rass"
+       }
+       EditorPos 284.4 166.4
+       Child "Blend 16449"
+       StartCondition "Stance == 0"
+       IsExit 1
+      }
+      AnimSrcNodeState CroRas {
+       EditorPos 287.4 166.4
+       Child "Blend 29093"
+       StartCondition "Stance == 1"
+       IsExit 1
+      }
+      AnimSrcNodeState PneRas {
+       EditorPos 290.1 166.4
+       Child "Group Select 25923"
+       StartCondition "Stance == 2"
+       IsExit 1
+      }
+     }
+    }
+    AnimSrcNodeStateMachine InspectionLowRas {
+     EditorPos 293.2 158.2
+     states {
+      AnimSrcNodeState Ras {
+       EditorPos 290.1 158.9
+       Child "InspectionRas"
+       StartCondition "!Low"
+      }
+      AnimSrcNodeState Low {
+       EditorPos 297.2 158.9
+       Child "InspectionLow"
+       StartCondition "Low"
+      }
+     }
+     transitions {
+      AnimSrcNodeTransition "{69215352E890F6BB}" {
+       FromState "Ras"
+       ToState "Low"
+       Duration "0.3"
+       Condition "Low && HasVariableChanged(Low)"
+       PostEval 1
+      }
+      AnimSrcNodeTransition "{69215352E890F6B9}" {
+       FromState "Low"
+       ToState "Ras"
+       Duration "0.3"
+       Condition "!Low && HasVariableChanged(Low) "
+       PostEval 1
+      }
+     }
+    }
+    AnimSrcNodeBlend "Blend 29093" {
+     EditorPos 287.4 167.9
+     BlendWeight "ADSAdjust"
+     Child0 "CroLowG 37346"
+     Child1 "Group Select 40288"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeStateMachine InspectionLow {
+     EditorPos 300.3 165.8
+     states {
+      AnimSrcNodeState PneLow {
+       EditorPos 303.4 166.5
+       Child "Group Select 25840"
+       StartCondition "Stance == 2"
+       IsExit 1
+      }
+      AnimSrcNodeState ErcLow {
+       Tags {
+        "low"
+       }
+       EditorPos 297.5 166.4
+       Child "Blend 14496"
+       StartCondition "Stance == 0 && Low"
+       IsExit 1
+      }
+      AnimSrcNodeState CroLow {
+       EditorPos 300.4 166.5
+       Child "Blend 34856"
+       StartCondition "Stance == 1"
+       IsExit 1
+      }
+     }
+    }
+    AnimSrcNodeGroupSelect "CroLowG 37346" {
+     EditorPos 287.2 168.9
+     Child "Source 28854"
+     Group "Inspection"
+     Column "CroLow"
+    }
+    AnimSrcNodeSource "Source 28854" {
+     EditorPos 295.7 172.6
+     Source "Inspection.Pose"
+     Looptype Loop
+    }
+    AnimSrcNodeBlend "Blend 16449" {
+     EditorPos 284.3 167.8
+     BlendWeight "ADSAdjust"
+     Child0 "Group Select 41296"
+     Child1 "Group Select 11396"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeSource "Finger Anim" {
+     EditorPos 260.9 182.5
+     Source "Gadget.ErcRas.FingerAnim"
+     Looptype Loop
+    }
+    AnimSrcNodeBlend fingerAnimationB_1_1 {
+     EditorPos 258.9 180.8
+     BlendWeight "1"
+     Child0 "Blend T 40249"
+     Child1 "Finger Anim"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeBlend GadgetAimspaceB {
+     EditorPos 258.9 178.8
+     BlendWeight "1.0"
+     Child0 "fingerAnimationB_1_1"
+     Child1 "GadgetAimspaceB 14699"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodePose2 GadgetAimspace {
+     EditorPos 270.475 185.337
+     Source "Gadget.ErcRas.Aimspace"
+     ValueX "AimY"
+     ValueY "0.0"
+     Table "Y(0):       X(-90) = 1.5, X(0) = 1, X(90) = 2"
+    }
+    AnimSrcNodePose2 "GadgetAimspace 24184" {
+     EditorPos 273.3 186.2
+     Source "Gadget.ErcRas.Aimspace"
+     ValueX "AimY"
+     ValueY "0.0"
+     Table "Y(0):       X(-90) = 0.53, X(0) = 1, X(90) = 2"
+    }
+    AnimSrcNodeBlend "GadgetAimspaceB 14699" {
+     EditorPos 270.975 182.537
+     BlendWeight "ADSAdjust"
+     Child0 "GadgetAimspace"
+     Child1 "GadgetAimspace 24184"
+     Optimization "Skip blended out"
+    }
+    AnimSrcNodeBlendT "Blend T 40249" {
+     EditorPos 259.1 184.5
+     Condition "IsAttachment(\"Vehicle\")"
+     Child0 "idlePose"
+     Child1 "Source 36287"
+     Optimization "Always eval both"
+    }
+    AnimSrcNodeSource "Source 36287" {
+     EditorPos 262.5 185.4
+     Source "Gadget.Idle_Vehicle"
+    }
+   }
+  }
+ }
+}

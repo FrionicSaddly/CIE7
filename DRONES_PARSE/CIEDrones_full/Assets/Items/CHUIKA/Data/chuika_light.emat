@@ -1,0 +1,14 @@
+MatPBRBasic {
+ SpecularIBL 0.212 0.212 0.212 1
+ Emissive 1 0 0 1
+ EmissiveLV 6
+ EmissiveAbsoluteLV 0
+ ApplyAlbedoToEmissive 1
+ Specular 0.212 0.212 0.212 1
+ RoughnessScale 1.755
+ MetalnessScale 0.5
+ DielectricReflectance 0.05
+ EmissiveMap "{90B314FF5E4C5193}Assets/Items/CHUIKA/Data/chuika.001_BCR.edds"
+ BCRMap "{90B314FF5E4C5193}Assets/Items/CHUIKA/Data/chuika.001_BCR.edds"
+ NMOMap "{A86BAF6D873B030D}Assets/Items/CHUIKA/Data/chuika.001_NMO.edds"
+}

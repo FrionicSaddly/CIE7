@@ -1,0 +1,7 @@
+MatPBRBasic {
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ BCRMap "Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_BCR.edds"
+ OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ NMOMap "Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_NMO.edds"
+}

@@ -1,0 +1,14 @@
+GenericEntity : "{7CED2E8704F6A347}Prefabs/Drones/FPVBase/Contacts.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{A86F8057F889872F}Assets/Drones/FPV/BETTERY.xob"
+   Materials {
+    MaterialAssignClass "{6738BB76AEF510E4}" {
+     SourceMaterial "DRONE"
+     AssignedMaterial "{CF35B8BF939DCB43}Assets/Drones/FPV/Data/FPVMATRU.emat"
+    }
+   }
+  }
+ }
+}

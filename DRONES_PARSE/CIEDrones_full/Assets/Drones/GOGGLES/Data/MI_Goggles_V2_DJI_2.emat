@@ -1,0 +1,7 @@
+MatPBRBasic {
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ BCRMap "{E2C77DBCF82E165D}Assets/Drones/GOGGLES/Data/MI_Goggles_V2_DJI_BCR.edds"
+ OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ NMOMap "{DA1FC62E215944C3}Assets/Drones/GOGGLES/Data/MI_Goggles_V2_DJI_NMO.edds"
+}

@@ -1,0 +1,195 @@
+FrameWidgetClass {
+ {
+  ImageWidgetClass "{6726C061818BE838}" {
+   Name "Header1"
+   Slot FrameWidgetSlot "{6726C061818BC56E}" {
+    Anchor 0 0 1 0
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX -1920
+    OffsetRight 0
+    SizeY 80
+    OffsetBottom -80
+   }
+   Color 0 0 0 1
+  }
+  ImageWidgetClass "{6726C060A0BF397F}" : "{AA9D697E14165666}UI/DJIHud/Grenade3.layout" {
+   Name "Grenade3"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 412
+    OffsetLeft 412
+    OffsetTop -15.8
+    OffsetRight -579.8
+    OffsetBottom -98
+   }
+   "Is Visible" 0
+  }
+  ImageWidgetClass "{6726C060EAFCCB5E}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "Grenade4"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 609
+    OffsetLeft 609
+    OffsetTop -15.8
+    OffsetRight -776.8
+    OffsetBottom -98
+   }
+   "Is Visible" 0
+  }
+  ImageWidgetClass "{673E8D6F4A760A35}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "StabOn"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 1000
+    OffsetLeft 1000
+    PositionY -6.5
+    OffsetTop -6.5
+    OffsetRight -1167.8
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{835B18DBD6FA2CEB}UI/stab.edds"
+  }
+  ImageWidgetClass "{673E8D6F54B374A0}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "StabOff"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 1000
+    OffsetLeft 1000
+    PositionY -6.5
+    OffsetTop -6.5
+    OffsetRight -1167.8
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{B228A88CB458BAF4}UI/pro.edds"
+  }
+  ImageWidgetClass "{673E8D6C80868C69}" {
+   Name "Grenade2"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 216.96
+    OffsetLeft 216.96
+    PositionY -15.8
+    OffsetTop -15.8
+    SizeX 167.8
+    OffsetRight -384.76
+    SizeY 113.8
+    OffsetBottom -98
+   }
+   "Is Visible" 0
+   Texture "{366BCC61F7E25D8C}UI/DJIHud/Data/grenadeHUD.edds"
+   Size 1024 1024
+  }
+  ImageWidgetClass "{684EF1A2E6743344}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "AP1_Indicator"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 889
+    OffsetLeft 889
+    PositionY -6.5
+    OffsetTop -6.5
+    OffsetRight -1056.8
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{D7EAA88F9122D5A3}UI/AP1_badge.edds"
+  }
+  ImageWidgetClass "{684EF1A26E5B60B4}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "HOME_Indicator"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 770
+    OffsetLeft 770
+    PositionY -6.5
+    OffsetTop -6.5
+    SizeX 93.1
+    OffsetRight -863.1
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{C0C1A822DDEA8BD3}UI/pin_white_256_transparent.edds"
+  }
+  ImageWidgetClass "{684F4A509AB9A240}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "COMBAT_Indicator"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 830.8
+    OffsetLeft 830.8
+    PositionY -6.5
+    OffsetTop -6.5
+    SizeX 93.1
+    OffsetRight -923.9
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{C0C1A822DDEA8BD3}UI/pin_white_256_transparent.edds"
+  }
+  ImageWidgetClass "{684F614219108FAE}" : "{E38E331A37D9E94D}UI/DJIHud/Grenade4.layout" {
+   Name "AP2_Indicator"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 889
+    OffsetLeft 889
+    PositionY -6.5
+    OffsetTop -6.5
+    OffsetRight -1056.8
+    SizeY 93.1
+    OffsetBottom -86.6
+   }
+   "Is Visible" 0
+   Texture "{2830F5DB11D645E5}UI/AP2_badge.edds"
+  }
+  ImageWidgetClass "{6864892C25BAD3D1}" {
+   Name "GrenadeBig"
+   Slot FrameWidgetSlot "{67254BCD534DF97E}" {
+    PositionX 20
+    OffsetLeft 20
+    PositionY -15.783
+    OffsetTop -15.8
+    SizeX 167.791
+    OffsetRight -187.8
+    SizeY 113.742
+    OffsetBottom -98
+   }
+   "Is Visible" 0
+   Texture "{366BCC61F7E25D8C}UI/DJIHud/Data/grenadeHUD.edds"
+   Size 1024 1024
+  }
+  ImageWidgetClass "{65AAA9DA87EB33B0}" {
+   Prefab "{65AAA9DA87EB33B0}"
+   "Is Visible" 0
+  }
+  ImageWidgetClass "{65CB45B92B2F8CED}" {
+   Prefab "{65CB45B92B2F8CED}"
+   Slot FrameWidgetSlot "{65CB45B92B2F8F0E}" {
+    PositionX 20
+    OffsetLeft 20
+    OffsetTop -15.8
+    OffsetRight -187.8
+    OffsetBottom -98
+   }
+  }
+  ImageWidgetClass "{65AAA9DAD666010E}" {
+   Prefab "{65AAA9DAD666010E}"
+   "Is Visible" 0
+  }
+  TextWidgetClass "{65E8CA3332C97CF0}" {
+   Prefab "{65E8CA3332C97CF0}"
+   Slot FrameWidgetSlot "{65AAA9DD3F5CD0C1}" {
+    OffsetLeft -594.2
+    OffsetTop -6.5
+    OffsetRight 463.2
+    OffsetBottom -87.3
+   }
+  }
+  ImageWidgetClass "{62C92C05E2FC8463}" {
+   Prefab "{62C92C05E2FC8463}"
+   Slot FrameWidgetSlot "{62C92C05AAE212B5}" {
+    OffsetLeft -956.6
+    OffsetTop -540
+    OffsetRight -963.4
+    OffsetBottom -540
+   }
+  }
+ }
+}

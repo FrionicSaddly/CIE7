@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B6B36514660EBE98}Assets/Drones/FPVs/NewFPV/Data/elrs_reciver_bayck_nano.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

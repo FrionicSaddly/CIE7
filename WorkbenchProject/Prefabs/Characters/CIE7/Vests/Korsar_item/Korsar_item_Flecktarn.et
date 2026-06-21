@@ -1,0 +1,34 @@
+GenericEntity : "{93690AE7A4BAD926}Prefabs/Characters/Core/Vest_Base.et" {
+ ID "ED6563B85585220E"
+ components {
+  MeshObject "{
+   Object "{D72E5A99D616C1AC}Assets/Characters/Vests/CIE7/Korsar_item/Korsar_item.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{48764E58D07842BF}Assets/Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_Flecktarn.emat"
+    }
+   }
+  }
+  RHS_ClothNodeStorageComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName UIInfo "{
+     Name "Korsar M3 (Flecktarn)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 4.5
+     SizeSetupStrategy Manual
+     ItemDimensions 30 30 30
+    }
+    m_Size SLOT_3x3
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutArmoredVestSlotArea "{5D537134CE2FE280}" {
+   }
+   ItemMaterialsOverride {
+    "{48764E58D07842BF}Assets/Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_Flecktarn.emat"
+   }
+  }
+ }
+}

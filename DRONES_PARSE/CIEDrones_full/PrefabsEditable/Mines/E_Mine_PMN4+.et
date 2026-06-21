@@ -1,0 +1,10 @@
+GenericEntity : "{4F6673E18A5A5974}PrefabsEditable/Mines/E_Mine_PMN4.et" {
+ ID "5968D2B6A82C6019"
+ components {
+  RigidBody "{5968D9C731425A95}" {
+   Active Active
+   Static 0
+   CCDRadius 0.05
+  }
+ }
+}

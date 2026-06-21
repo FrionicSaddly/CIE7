@@ -1,0 +1,20 @@
+GenericEntity : "{D326D010DF556A79}Prefabs/Drones/DJIBase/DJIWreck.et" {
+ ID "65A29C46BDA25B00"
+ components {
+  MeshObject "{65A29C4CEDA32B75}" {
+   Object "{49FD7E94A32367BF}Assets/Drones/MAVIC/DJIPRO.xob"
+  }
+  RigidBody "{65A29C4CE19B5E17}" {
+   Mass 2
+  }
+  SAL_DroneCleanUpComponent "{65E8A9CF0CC9DDFC}" {
+   m_fMinutesTillCleanup 0.5
+  }
+  SCR_EditableVehicleComponent "{65D51A33C24A30E2}" {
+   Enabled 0
+   m_UIInfo SCR_EditableEntityUIInfo "{65D51A33D3F95EFE}" {
+    Name "#Drone_Wreck"
+   }
+  }
+ }
+}

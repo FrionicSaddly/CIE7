@@ -1,0 +1,35 @@
+Projectile : "{262F0D09C4130826}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_VOG25.et" {
+ ID "DA5C6308000CDEF2"
+ components {
+  InventoryItemComponent "{52627A12350994B6}" {
+   Enabled 0
+  }
+  MeshObject "{851AA4A2AE0A56BF}" {
+   InheritVisibility 1
+  }
+  ShellMoveComponent "{20FB66C5FA209A29}" {
+   InitSpeed 0.1
+   InitSpeedVariation 0
+   ParentSpeedMultiplier 0.1
+   DispersionMultiplier 0
+   TimeToLive 100
+   BallisticTableConfig "{DE05D35E129A681F}Configs/Weapons/AIBallisticTables/AIBT_Rocket_Base.conf"
+   AirDrag 0.00031
+  }
+  ActionsManagerComponent "{51888D453FDEC72A}" {
+   additionalActions {
+    SCR_PickUpItemAction "{51888D45C4EC0A2D}" {
+     ParentContextList {
+     }
+    }
+    SCR_AttachItemFromInventoryAction "{5E5C9E5B492112AC}" {
+     ParentContextList {
+     }
+    }
+   }
+  }
+  RplComponent "{5188CD84136622B4}" {
+   "Rpl State Override" None
+  }
+ }
+}

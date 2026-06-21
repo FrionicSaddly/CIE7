@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "Assets/Drones/GOGGLES/Data/MI_Goggles_V2_DJI_BCR.edds"
+ NMOMap "Assets/Drones/GOGGLES/Data/MI_Goggles_V2_DJI_NMO.edds"
+}

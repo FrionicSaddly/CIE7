@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{550A53F7D04EAA7F}anims/DroneController/p_dronecontroller12_ik.anm"
+ Configurations {
+  ANMResourceClass PC {
+  }
+  ANMResourceClass XBOX_ONE : PC {
+  }
+  ANMResourceClass XBOX_SERIES : PC {
+  }
+  ANMResourceClass PS4 : PC {
+  }
+  ANMResourceClass PS5 : PC {
+  }
+  ANMResourceClass HEADLESS : PC {
+  }
+ }
+}

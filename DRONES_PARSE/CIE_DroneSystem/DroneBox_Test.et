@@ -1,0 +1,43 @@
+GenericEntity {
+ ID "692A2C2F5A84BB4B"
+ components {
+  MeshObject "{692A2C2F5A84BB2F}" {
+   Object "{468DC8CD41213919}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01_USSR_general.xob"
+   Materials {
+    MaterialAssignClass "{692A2C2F5A84BB0E}" {
+     SourceMaterial "ArsenalBox_01_Decal"
+     AssignedMaterial "{70273A91BC829677}Assets/Props/Military/AmmoBox/ArsenalBox_01/Data/ArsenalBox_01_Decal_Dron_CIE.emat"
+    }
+   }
+  }
+  RigidBody "{692A2C2F5A84BB0B}" {
+   ModelGeometry 1
+   Static 1
+  }
+  ActionsManagerComponent "{692A2C2F5A84AAF3}" {
+   ActionContexts {
+    UserActionContext "{692A2C2F5A84AAF1}" {
+     ContextName "default"
+     Position PointInfo "{692A2C2F5A84AAF0}" {
+      Offset 0 0.464 0
+     }
+     Radius 1.5
+    }
+   }
+   additionalActions {
+    CIE_OpenDroneArsenalAction "{692A2C2F2310766C}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{692A2C2F3FE090BB}" {
+      Name "Open Drone Arsenal"
+     }
+     Duration 0.5
+    }
+   }
+  }
+  RplComponent "{692A2C2F5A854D60}" {
+  }
+ }
+ coords 127.508 1 125.036
+}

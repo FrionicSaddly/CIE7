@@ -1,0 +1,58 @@
+{
+  "key": "KBS_vest",
+  "kind": "vest",
+  "target_faces": 12000,
+  "mesh": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\mesh\\KBS_vest_gameready.obj",
+  "fbx": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\mesh\\KBS_vest_gameready.fbx",
+  "mesh_stats": {},
+  "textures": {
+    "Multicam": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Multicam\\KBS_vest_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Multicam\\KBS_vest_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Multicam\\KBS_vest_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Multicam\\KBS_vest_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Multicam\\KBS_vest_metallic.png"
+    },
+    "Olive": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Olive\\KBS_vest_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Olive\\KBS_vest_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Olive\\KBS_vest_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Olive\\KBS_vest_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Olive\\KBS_vest_metallic.png"
+    },
+    "RangerGreen": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\RangerGreen\\KBS_vest_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\RangerGreen\\KBS_vest_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\RangerGreen\\KBS_vest_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\RangerGreen\\KBS_vest_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\RangerGreen\\KBS_vest_metallic.png"
+    },
+    "Flecktarn": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Flecktarn\\KBS_vest_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Flecktarn\\KBS_vest_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Flecktarn\\KBS_vest_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Flecktarn\\KBS_vest_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\Flecktarn\\KBS_vest_metallic.png"
+    },
+    "CoyoteBrown": {
+      "base": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\CoyoteBrown\\KBS_vest_base.png",
+      "source": "CIE7_procedural_bake",
+      "normal": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\CoyoteBrown\\KBS_vest_normal.png",
+      "ao": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\CoyoteBrown\\KBS_vest_ao.png",
+      "roughness": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\CoyoteBrown\\KBS_vest_roughness.png",
+      "metallic": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\assets\\KBS_vest\\textures\\CoyoteBrown\\KBS_vest_metallic.png"
+    }
+  },
+  "camos": [
+    "Multicam",
+    "Olive",
+    "RangerGreen",
+    "Flecktarn",
+    "CoyoteBrown"
+  ],
+  "texture_mode": "CIE7_procedural"
+}

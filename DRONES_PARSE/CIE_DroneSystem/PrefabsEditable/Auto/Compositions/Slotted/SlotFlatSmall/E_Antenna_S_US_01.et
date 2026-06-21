@@ -1,0 +1,13 @@
+GenericEntity : "{8B4B8BF44162B24E}Prefabs/Compositions/Slotted/SlotFlatSmall/Antenna_S_US_01.et" {
+ ID "5282DCB5DFC8538F"
+ {
+  GenericEntity {
+   ID "66F620F5BF1D1D28"
+   components {
+    MeshObject "{511E9C6ADE70F7BD}" {
+     Enabled 0
+    }
+   }
+  }
+ }
+}

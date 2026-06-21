@@ -1,0 +1,14 @@
+GameProject {
+ ID "CIE7Gear"
+ GUID "68C1E70000000001"
+ TITLE "CIE7 Gear"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

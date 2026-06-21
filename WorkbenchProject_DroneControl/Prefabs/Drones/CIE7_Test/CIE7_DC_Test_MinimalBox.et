@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "7DC0F80000000900"
+ components {
+  MeshObject "{7DC0F80000000901}" {
+   Object "{468DC8CD41213919}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01_USSR_general.xob"
+  }
+  RigidBody "{7DC0F80000000902}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ coords 0 0 0
+}

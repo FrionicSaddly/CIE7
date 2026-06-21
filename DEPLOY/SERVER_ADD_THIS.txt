@@ -1,0 +1,7 @@
+Add to server config -addons:
+CIE7Gear_68C1E70000000001
+
+Runtime load order (server must have these):
+  RHS-ContentPack01 (core)
+  RHS-ContentPack02 (data)
+  RHS-StatusQuo (595F2BF2F44836FB)

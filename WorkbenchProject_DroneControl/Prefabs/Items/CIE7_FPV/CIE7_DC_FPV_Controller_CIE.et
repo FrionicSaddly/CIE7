@@ -1,0 +1,11 @@
+GenericEntity : "{E2434ED1318D8476}Prefabs/Characters/Items/DroneController.et" {
+ ID "7DC0F90000000100"
+ components {
+  CIE7_DC_FPVControllerComponent "{7DC0F90000000108}" {
+   m_fNominalRange 850
+   m_bPowered 1
+   m_bUseHelicopterInputMap 1
+  }
+ }
+ coords 0 0 0
+}

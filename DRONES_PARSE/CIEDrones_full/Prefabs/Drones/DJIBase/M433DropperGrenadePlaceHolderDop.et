@@ -1,0 +1,27 @@
+GenericEntity : "{39A4D8534260B092}Prefabs/Drones/DJIBase/RGD5DropperGrenadePlaceHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{3D2DFC533F142E11}Assets/Weapons/Ammo/Bullets/9x18/Bullet_9x18.xob"
+   LODFactors {
+    1 1 1 1 1 1
+   }
+   PixelSizeScale 10
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Enabled 0
+  }
+  SlotManagerComponent "{68667D69886946F0}" {
+   Slots {
+    EntitySlotInfo a {
+     Offset 0 0 -0.0446
+     Prefab "{476FB8B96A5CBF54}Prefabs/Drones/DJIBase/M433DropperGrenadePlaceHolder.et"
+    }
+   }
+  }
+  RplComponent "{658B340BDAF50D06}" {
+   "Rpl State Override" Runtime
+  }
+ }
+ coords -0.251 0.23 0.258
+}

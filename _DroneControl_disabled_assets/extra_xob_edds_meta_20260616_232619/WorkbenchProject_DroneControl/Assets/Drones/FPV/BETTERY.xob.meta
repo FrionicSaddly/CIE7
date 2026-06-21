@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+3922AC727CEC9E48
+}/
+Assets/Drones/FPV/BETTERY.xob
+"
+ Configurations {
+  
+TXOCommonClass
+ PC {
+  }
+  
+TXOCommonClass
+ XBOX_ONE : PC {
+  }
+  
+TXOCommonClass
+ XBOX_SERIES : PC {
+  }
+  
+TXOCommonClass
+ PS4 : PC {
+  }
+  
+TXOCommonClass
+ PS5 : PC {
+  }
+  
+TXOCommonClass
+ HEADLESS : PC {
+  }
+ }
+}

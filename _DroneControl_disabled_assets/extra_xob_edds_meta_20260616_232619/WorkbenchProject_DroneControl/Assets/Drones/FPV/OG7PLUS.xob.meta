@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+94142440F2F8278C
+}/
+Assets/Drones/FPV/OG7PLUS.xob
+"
+ Configurations {
+  
+TXOCommonClass
+ PC {
+  }
+  
+TXOCommonClass
+ XBOX_ONE : PC {
+  }
+  
+TXOCommonClass
+ XBOX_SERIES : PC {
+  }
+  
+TXOCommonClass
+ PS4 : PC {
+  }
+  
+TXOCommonClass
+ PS5 : PC {
+  }
+  
+TXOCommonClass
+ HEADLESS : PC {
+  }
+ }
+}

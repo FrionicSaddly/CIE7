@@ -1,0 +1,178 @@
+﻿0x180E018	AIHelicopterMovementComponent
+0x180E8D0	AIHelicopterMovementComponentClass
+0x180E910	Time in seconds to destination before AI starts to slow down the helicopter.
+0x180EC10	Max pitch of the Helicopter, in degrees.
+0x180EC58	Max roll of the Helicopter, in degrees.
+0x184F650	HelipadComponentPrefabData
+0x184F6E8	HelipadComponent
+0x184F700	HelipadComponentClass
+0x184FE90	Radius of the helipad.
+0x184FEB0	HelipadRadius
+0x184FEC0	Landing angle on the helipad in degrees (model/bone space, CW). Negative value means you can land at any angle
+0x184FF38	HelipadAngle
+0x184FF48	HelipadPoint
+0x1856210	SetVehicleCollective
+0x1856228	GetVehicleCollective
+0x18A7F20	HelicopterEngineClass
+0x18A7F50	HelicopterEngine
+0x18A8160	HelicopterHullClass
+0x18A8190	HelicopterHull
+0x18A8438	RotorPosition
+0x18A8460	HelicopterRotor
+0x18A8608	RotorPositionClass
+0x18A8638	HelicopterRotorMain
+0x18A87E0	HelicopterRotorTail
+0x18A87F8	HelicopterRotorClass
+0x18A8988	HelicopterRotorMainClass
+0x18A8B20	HelicopterRotorTailClass
+0x18A8B78	RotorDiameter
+0x18A8B88	Clockwise rotor movement
+0x18A8C98	CollectiveSpeedCoef
+0x18ABB00	HelicopterClass
+0x18ABB28	Helicopter
+0x18ABC38	Rotor - configuration is missing!
+0x18ABC60	Rotor - multiple main rotors are currently not supported!
+0x18ABCA0	Rotor - multiple tail rotors are currently not supported!
+0x18ABCE0	Rotor - main rotor configuration is missing!
+0x18ABD10	Rotor - tail rotor configuration is missing!
+0x18ABD40	Helicopter - no physics component! (%s)
+0x18ABD68	Helicopter - failed to load! (%s)
+0x18ABD94	Rotors
+0x18ABDE0	Rotor - failed to load configuration!
+0x18ABE08	Rotor - parameter verification has failed!
+0x18E4F88	HelicopterControllerComponentSerializer
+0x18E51E0	HelicopterControllerComponentSerializerClass
+0x18E5278	autohover
+0x18FE0A8	VehiclePartRotor
+0x18FEFB8	VehiclePartRotorClass
+0x18FF168	Local space axis the rotor axis is best aligned with.
+0x190FC10	_VehicleHelicopterSimulation_Layout
+0x190FD30	RotorCount
+0x190FD40	RotorSetForceScaleState
+0x190FD58	RotorSetTorqueScaleState
+0x190FD78	RotorGetTransform
+0x190FD90	RotorGetAxis
+0x190FDA0	RotorGetRadius
+0x190FDB0	RotorGetSpinDirection
+0x190FDC8	RotorGetRPMTarget
+0x190FDE0	RotorGetRPM
+0x190FDF0	RotorGetState
+0x190FF60	RotorState
+0x190FF80	VehicleHelicopterSimulationPrefabData
+0x1910038	HelicopterRotorConfig
+0x1910050	VehicleHelicopterSimulation
+0x19101E8	HelicopterRotorConfigClass
+0x1910208	VehicleHelicopterSimulationClass
+0x1910BB0	MainRotorAngle
+0x1910BC0	MainRotorRPM
+0x1910BD0	MainRotorRPMScaled
+0x1910BE8	MainRotorState
+0x1910BF8	MainRotorCollective
+0x1910C10	MainRotorCyclicForward
+0x1910C28	MainRotorCyclicAside
+0x1910C40	MainRotorLoad
+0x1910C50	TailRotorAngle
+0x1910C60	TailRotorRPM
+0x1910C70	TailRotorRPMScaled
+0x1910C88	TailRotorState
+0x1910C98	TailRotorCollective
+0x1910D38	Links to rotor in simulation config
+0x1910DB0	Model representing non-spinning rotor blades
+0x1910DF0	Model representing spinning rotor blades
+0x1910E30	Model representing destroyed rotor blades
+0x1910E70	Configuration of helicopter rotors
+0x1910E98	RotorConfigs
+0x1917618	HelicopterAutopilotHelperComponent
+0x1917D10	HelicopterAutopilotHelperComponentClass
+0x1917D38	HelicopterControllerComponentPrefabData
+0x1917DE0	HelicopterControllerComponent
+0x1917E00	HelicopterControllerComponentClass
+0x1917EC8	GetCollectiveMode
+0x1917EE0	SetCollectiveMode
+0x1917EF8	GetCollectiveInputType
+0x1917F50	GetAutohoverEnabled
+0x1917F68	SetAutohoverEnabled
+0x1917FD0	CollectiveMode
+0x1918A20	HelicopterControllerComponent: Simulation component is missing. (%s)
+0x1918A90	Time required to disable ground assist. Collective limit is removed.
+0x1918B00	Time required to enable ground assist. Collective limit is applied.
+0x1918B60	Maximum collective value available while ground assist is active
+0x1918BA8	GroundAssistCollectiveLimit
+0x1940538	NwkHeliMovementComponent
+0x1940580	_NwkHeliMovementComponent_Layout
+0x19405A8	NwkHeliMovementComponent::Rpc_USendMove_S
+0x1940D48	NwkHeliMovementComponentClass
+0x1940D80	NwkHeliMovementComponent: Simulation component is missing. (%s)
+0x1940DC0	NwkHeliMovementComponent: Controller component is missing. (%s)
+0x194B2F8	HelicopterContext
+0x194B310	HelicopterEngineStart
+0x194B328	HelicopterEngineStop
+0x194B340	HelicopterCyclicForward
+0x194B358	HelicopterCyclicBack
+0x194B370	HelicopterCyclicLeft
+0x194B388	HelicopterCyclicRight
+0x194B3A0	HelicopterAntiTorqueLeft
+0x194B3C0	HelicopterAntiTorqueRight
+0x194B3E0	HelicopterCollectiveIncrease
+0x194B400	HelicopterCollectiveDecrease
+0x194B420	HelicopterWheelBrake
+0x194B438	HelicopterWheelBrakePersistent
+0x194B458	HelicopterAutohoverToggle
+0x194F718	Collective
+0x1AD71A8	vhc_helicopter_active
+0x2004B68	.?AVAIHelicopterMovementComponent@ailib@@
+0x2004BA8	.?AVAIHelicopterMovementComponentClass@ailib@@
+0x20098C8	.?AUHelipadComponentPrefabData@gamecode@@
+0x2009908	.?AVHelipadComponent@gamecode@@
+0x2009938	.?AVHelipadComponentClass@gamecode@@
+0x200FA60	.?AVHelicopterEngineClass@vhc@gamecode@@
+0x200FAA0	.?AVHelicopterHullClass@vhc@gamecode@@
+0x200FAD8	.?AVRotorPositionClass@vhc@gamecode@@
+0x200FB10	.?AVHelicopterRotorClass@vhc@gamecode@@
+0x200FB48	.?AVHelicopterRotorMainClass@vhc@gamecode@@
+0x200FB88	.?AVHelicopterRotorTailClass@vhc@gamecode@@
+0x200FF58	.?AVHelicopterClass@vhc@gamecode@@
+0x20154B0	.?AVHelicopterControllerComponentSerializer@gamecode@@
+0x2015500	.?AVHelicopterControllerComponentSerializerClass@gamecode@@
+0x2017AB8	.?AVVehiclePartRotor@gamecode@@
+0x2017AE8	.?AVVehiclePartRotorClass@gamecode@@
+0x2018CA8	.?AVHelicopterRotorConfigClass@gamecode@@
+0x2018CF0	.?AVVehicleHelicopterSimulationPrefabData@gamecode@@
+0x2018D38	.?AVVehicleHelicopterSimulation@gamecode@@
+0x2018D80	.?AVVehicleHelicopterSimulationClass@gamecode@@
+0x2019470	.?AVHelicopterAutopilotHelperComponent@gamecode@@
+0x20194C0	.?AVHelicopterAutopilotHelperComponentClass@gamecode@@
+0x2019510	.?AVHelicopterControllerComponentPrefabData@gamecode@@
+0x2019558	.?AVHelicopterControllerComponent@gamecode@@
+0x20195A0	.?AVHelicopterControllerComponentClass@gamecode@@
+0x201C090	.?AVNwkHeliMovementComponent@gamecode@@
+0x201C0C8	.?AVNwkHeliMovementComponentClass@gamecode@@
+0x203DB80	.?AVAIHelicopterMovementComponentClassRegistrator@ailib@@
+0x2044490	.?AVHelipadComponentPrefabDataClass@gamecode@@
+0x20444D0	.?AVHelipadComponentPrefabDataClassRegistrator@gamecode@@
+0x2044520	.?AVHelipadComponentClassRegistrator@gamecode@@
+0x2051230	.?AVHelicopterEngineClassBaseClassRegistrator@vhc@gamecode@@
+0x2051280	.?AVHelicopterHullClassBaseClassRegistrator@vhc@gamecode@@
+0x20512D0	.?AVRotorPositionClassBaseClassRegistrator@vhc@gamecode@@
+0x2051320	.?AVHelicopterRotorClassBaseClassRegistrator@vhc@gamecode@@
+0x2051370	.?AVHelicopterRotorMainClassBaseClassRegistrator@vhc@gamecode@@
+0x20513C0	.?AVHelicopterRotorTailClassBaseClassRegistrator@vhc@gamecode@@
+0x20519C0	.?AVHelicopterClassBaseClassRegistrator@vhc@gamecode@@
+0x20583B0	.?AVHelicopterControllerComponentSerializerClassRegistrator@gamecode@@
+0x205ACF0	.?AVVehiclePartRotorClassRegistrator@gamecode@@
+0x205CE30	.?AVVehicleHelicopterSimulationPrefabDataClass@gamecode@@
+0x205CE80	.?AVVehicleHelicopterSimulationPrefabDataClassRegistrator@gamecode@@
+0x205CEE0	.?AV_VehicleHelicopterSimulation_Layout@gamecode@@
+0x205CF30	.?AVVehicleHelicopterSimulationClassRegistrator@gamecode@@
+0x205CF80	.?AVHelicopterRotorConfigClassBaseClassRegistrator@gamecode@@
+0x205D048	.?AVRotorStateRegistrator@gamecode@@
+0x205D0D0	.?AU?$InvokerLambda@V<lambda_1>@?1??UpdateAnims@VehicleHelicopterSimulation@gamecode@@MEAAXM@Z@XAEBUSAnimEventEval@AnimBase@enf@@@enf@@
+0x205DE50	.?AVHelicopterAutopilotHelperComponentClassRegistrator@gamecode@@
+0x205DEB0	.?AVHelicopterControllerComponentPrefabDataClass@gamecode@@
+0x205DF00	.?AVHelicopterControllerComponentPrefabDataClassRegistrator@gamecode@@
+0x205DF60	.?AVHelicopterControllerComponentClassRegistrator@gamecode@@
+0x205DFB0	.?AVCollectiveModeRegistrator@gamecode@@
+0x205DFF0	.?AVHelicopterControllerInputs@gamecode@@
+0x2063D40	.?AV_NwkHeliMovementComponent_Layout@gamecode@@
+0x2063D80	.?AVNwkHeliMovementComponentClassRegistrator@gamecode@@
+0x2063DD0	.?AU?$RpcPtr@VNwkHeliMovementComponent@gamecode@@V?$GenericArray@UHelicopterMinimalMove@gamecode@@UAllocationPolicy@enf@@UManipulationPolicy@4@$$YStoragePolicy@4@UGrowPolicy@4@@enf@@@il@enf@@

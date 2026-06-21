@@ -1,0 +1,13 @@
+GenericEntity : "{163A6815DEEE28E3}Prefabs/Items/Equipment/Backpacks/JammerBagStatic.et" {
+ coords 189.723 1 162.832
+ angles 0 0 0
+}
+GenericEntity : "{B43EDE2A4B8F6A95}DroneBox.et" {
+ coords 195.359 1 161.645
+}
+GenericEntity : "{E180CA29BEAF09BB}Prefabs/Drones/Drones/FPV_OG7.et" {
+ coords 186.185 1 154.84
+}
+GenericEntity : "{F9A6A490F0C557D7}DroneBox_Test.et" {
+ coords 187.902 1 155.999
+}

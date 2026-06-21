@@ -1,0 +1,27 @@
+GenericEntity : "{B05A816C0BF50802}Prefabs/Weapons/Explosives/Mine_PMN4/Mine_PMN4.et" {
+ ID "5968D2B6A82C6019"
+ components {
+  BaseTriggerComponent "{59E4E69D8E9B4323}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{648EC8EA2431DE1D}" {
+     EffectPrefab "{5EC46D14BA7562D5}Prefabs/Weapons/Warheads/Warhead_Mine_PFM-1S.et"
+    }
+   }
+   HAS_VALID_DIRECTION 0
+  }
+  RigidBody "{5968D9C731425A95}" {
+   Layers 0x1b00c0f0 0
+   Active Active
+   Mass 0.1
+   LinearDamping 0.7
+   AngularDamping 0.7
+   Static 0
+   CCDRadius 0.03
+  }
+  SCR_PressureTriggerComponent "{59E6BE151DCC9953}" {
+   ArmingTime 0
+   HAS_VALID_DIRECTION 0
+   m_bLive 1
+  }
+ }
+}

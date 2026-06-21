@@ -1,0 +1,8 @@
+MatPBRBasic {
+ EmissiveLV 3.254
+ Cull none
+ DisableFog 1
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ CrossFade 0
+ BCRMap "$rendertarget"
+}

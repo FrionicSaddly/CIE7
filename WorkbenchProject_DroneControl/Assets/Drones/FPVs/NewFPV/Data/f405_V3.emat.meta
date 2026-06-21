@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6DF3C9B4EE0BFB99}Assets/Drones/FPVs/NewFPV/Data/f405_V3.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

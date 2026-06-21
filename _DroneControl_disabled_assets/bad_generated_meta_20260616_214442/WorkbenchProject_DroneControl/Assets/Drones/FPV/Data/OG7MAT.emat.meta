@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+34381AF69C6AFB3B
+}/
+Assets/Drones/FPV/Data/OG7MAT.emat
+"
+ Configurations {
+  
+EMATResourceClass
+ PC {
+  }
+  
+EMATResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EMATResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EMATResourceClass
+ PS4 : PC {
+  }
+  
+EMATResourceClass
+ PS5 : PC {
+  }
+  
+EMATResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

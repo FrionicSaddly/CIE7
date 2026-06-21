@@ -1,0 +1,13 @@
+GenericEntity : "{B43EDE2A4B8F6A95}DroneBox.et" {
+ components {
+  ActionsManagerComponent "{65C307CD7738BBF3}" {
+   additionalActions {
+    CIE_TakeDrone "{65C37BC0A7EC075A}" {
+    }
+    CIE_TakeDrone "{65C307CE839C87D5}" {
+    }
+   }
+  }
+ }
+ coords 121.836 1 126.914
+}

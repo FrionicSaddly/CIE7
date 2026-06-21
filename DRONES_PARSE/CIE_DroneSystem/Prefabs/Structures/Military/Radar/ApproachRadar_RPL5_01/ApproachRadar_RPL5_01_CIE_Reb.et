@@ -1,0 +1,31 @@
+GenericEntity : "{DED4DB7D08E6E0BE}Prefabs/Structures/Military/Radar/ApproachRadar_RPL5_01/ApproachRadar_RPL5_01.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  SignalsManagerComponent "{65B8DD573EEB00CC}" {
+  }
+  SoundComponent "{65B8DD573EEB00B8}" {
+   Filenames {
+    "{64F8970E7653FABF}Sounds/Structures/Military/Radar/Structures_ApproachRadar.acp"
+   }
+   DistanceManagement 0
+   IncludeInactive 1
+  }
+  RigidBody "{5872F0EB7DFB5A9D}" {
+   Kinematic 1
+  }
+  ProcAnimComponent "{5A4ED832D66CA486}" {
+   Enabled 1
+   Parameters {
+    ProcAnimParams "{5A4ED832D0272DD6}" {
+     SimulationDistance 2000
+    }
+   }
+  }
+  SAL_DroneJammerComponent "{65B8DD57D1909290}" {
+   m_fJammingRange 1350
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+   EnableDamage 0
+  }
+ }
+}

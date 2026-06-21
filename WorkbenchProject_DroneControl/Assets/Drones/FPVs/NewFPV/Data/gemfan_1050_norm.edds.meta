@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{98FF4ABE72282D1C}Assets/Drones/FPVs/NewFPV/Data/gemfan_1050_norm.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

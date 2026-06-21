@@ -1,0 +1,135 @@
+GameEntity : "{04D40D695AC69784}Prefabs/Characters/HeadGear/FPV_Goggles+.et" {
+ coords 1650.463 39 2896.273
+}
+GenericEntity : "{12A2029553CBD2AA}Prefabs/Items/Equipment/ChuikaV4.et" {
+ coords 1651.646 39.372 2894.234
+}
+GenericEntity : "{2A55232AD2C3BDD0}Prefabs/Drones/Drones/RUBIGTM62Drop.et" {
+ coords 1654.199 39.285 2899.082
+}
+GenericEntity : "{2D697E071D549479}Prefabs/Drones/Drones/DJIPRODropper.et" {
+ coords 1651.306 39 2897.716
+}
+$grp GenericEntity : "{37899DB07DA122BB}Prefabs/Drones/Drones/BIGTM62Drop.et" {
+ {
+  coords 1653.704 39.35 2896.381
+ }
+ {
+  components {
+   SAL_DroneControllerComponent "{659863D74259DF47}" {
+    m_fIdleMassOverride 0.6
+   }
+  }
+  coords 1656.379 39 2911.402
+ }
+}
+$grp Projectile : "{38BAE094333E31BF}Prefabs/Weapons/Ammo/Ammo_Shell_81mm_HE_M821.et" {
+ {
+  coords 1651.441 39 2898.977
+ }
+ {
+  coords 1651.55 39 2899.257
+ }
+ {
+  coords 1651.306 39 2899.016
+ }
+ {
+  coords 1651.047 39 2899.049
+ }
+ {
+  coords 1651.615 39 2899.543
+ }
+ {
+  coords 1651.165 39 2899.662
+ }
+ {
+  coords 1650.955 39 2899.469
+ }
+ {
+  coords 1651.574 39.031 2899.225
+ }
+ {
+  coords 1651.292 39 2899.449
+ }
+ {
+  coords 1651.065 39.034 2899.092
+ }
+ {
+  coords 1650.957 39.018 2899.164
+ }
+}
+GameEntity : "{5C6C9219046422C3}Prefabs/Characters/HeadGear/Helmet_LShZ/Helmet_LShZ_black.et" {
+ coords 1651.077 39 2896.514
+}
+GenericEntity : "{6356BFD802DEB290}Prefabs/Characters/Items/DroneCommandStation.et" {
+ coords 1651.032 39.279 2895.067
+ angles 0 0 0
+}
+GameEntity : "{8951045BFE8BC8E4}Prefabs/Characters/HeadGear/FPV_Goggles.et" {
+ coords 1757.07 45.535 3191.21
+}
+$grp GenericEntity : "{914B204DA2F9CE5E}Prefabs/Drones/Drones/DJIPRORGD5Dropper.et" {
+ {
+  coords 1652.889 39.448 2894.219
+ }
+ {
+  coords 1650.579 39 2896.841
+ }
+}
+$grp Projectile : "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et" {
+ {
+  coords 1652.382 39 2898.281
+ }
+ {
+  coords 1652.332 39 2898.677
+ }
+ {
+  coords 1652.666 39 2898.608
+ }
+ {
+  coords 1652.427 39 2898.418
+ }
+ {
+  coords 1652.268 39 2898.375
+ }
+ {
+  coords 1652.482 39 2898.282
+ }
+ {
+  coords 1652.109 39 2898.451
+ }
+ {
+  coords 1652.737 39 2899.23
+ }
+ {
+  coords 1652.547 39 2899.034
+ }
+ {
+  coords 1652.167 39 2898.767
+ }
+ {
+  coords 1652.263 39 2899.038
+ }
+}
+GameEntity : "{C1E9961FF7AF1CD4}Prefabs/Characters/HeadGear/FPV.et" {
+ coords 1651.036 39 2896.858
+}
+Vehicle APC_K17_Berezok_camo1 : "{DD0CB0331A3D8CA7}Prefabs/Vehicles/Wheeled/K17/APC_K17_Berezok_camo1.et" {
+ coords 1757.8 46.276 3181.428
+}
+$grp GenericEntity : "{E180CA29BEAF09BB}Prefabs/Drones/Drones/FPV_OG7.et" {
+ {
+  coords 1649.956 39.288 2894.291
+ }
+ {
+  components {
+   SAL_DroneControllerComponent "{65967B50676709BE}" {
+    m_fIdleMassOverride 2
+   }
+  }
+  coords 1649.846 39.224 2895.048
+ }
+}
+GenericEntity : "{F1D98C0C4F79AE12}Prefabs/Items/Equipment/ChuikaV3.et" {
+ coords 1652.274 39.335 2895.415
+}

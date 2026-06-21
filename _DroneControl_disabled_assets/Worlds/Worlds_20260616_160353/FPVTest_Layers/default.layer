@@ -1,0 +1,16 @@
+GenericEntity : "{54C126B00A131FF1}Prefabs/Test/CIE7_DC_Test_FPV_Controller.et" {
+ ID "7DC0FA0000000001"
+ coords 121 1 124
+}
+GenericEntity : "{D35BB50D8859D21F}Prefabs/Test/CIE7_DC_Test_FPV_Goggles.et" {
+ ID "7DC0FA0000000002"
+ coords 123 1 124
+}
+GenericEntity : "{D9B9887C483F8406}Prefabs/Drones/CIE7_Test/CIE7_DC_TestDrone_Light.et" {
+ ID "7DC0FA0000000003"
+ coords 125 1 124
+}
+GenericEntity : "{520FC586B648721B}Prefabs/Drones/CIE7_Test/CIE7_DC_TestDrone_Heavy.et" {
+ ID "7DC0FA0000000004"
+ coords 127 1 124
+}

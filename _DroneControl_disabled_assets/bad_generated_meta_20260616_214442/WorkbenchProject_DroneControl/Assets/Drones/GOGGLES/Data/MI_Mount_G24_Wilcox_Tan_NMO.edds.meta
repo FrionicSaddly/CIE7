@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+1CAA824494C9BCC0
+}/
+Assets/Drones/GOGGLES/Data/MI_Mount_G24_Wilcox_Tan_NMO.edds
+"
+ Configurations {
+  
+EDDSResourceClass
+ PC {
+  }
+  
+EDDSResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EDDSResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EDDSResourceClass
+ PS4 : PC {
+  }
+  
+EDDSResourceClass
+ PS5 : PC {
+  }
+  
+EDDSResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,52 @@
+GenericEntity : "{9B625CAE6DEE1DAB}Prefabs/Items/Equipment/Tripods/M2/Part_M2_Gun.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#Vampire_battery"
+     Description "#Vampire_battery_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 10
+     ItemDimensions 15 15 15
+     ItemVolume 2000
+     RestingAdditiveRotationLS 0 0 0
+     RestingAdditiveOffsetLS 0 0 0
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{618CE8B9D3EA28BE}" {
+      CameraPreset Back
+      CameraOrbitAngles 25 -25 180
+      CameraDistanceToItem 1.8
+      FOV 10
+      PreviewPrefab "{E082202B0F7933C7}Prefabs/Items/Equipment/BATT.et"
+      LodModel 0
+     }
+    }
+    m_Size SLOT_1x1
+   }
+  }
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{AFE508AFD3C22392}Assets/Drones/Vampire_batt.xob"
+  }
+  SAL_BatteryComponent "{673ABEC7A9A94511}" {
+   m_eBatteryType DJI
+   m_bBatteryBig 1
+   m_iBigBatteryStorage 3500
+  }
+  SAL_DroneCleanUpComponent "{684A911973F817F5}" {
+   m_fMinutesTillCleanup 2
+  }
+  CLBR_NoGarbageCleanupComponent "{684A9119779B75DC}" {
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   Enabled 0
+   WornModel "{AFE508AFD3C22392}Assets/Drones/Vampire_batt.xob"
+   WornMaterialsOverride {
+   }
+   ItemModel "{AFE508AFD3C22392}Assets/Drones/Vampire_batt.xob"
+   DeflatedModel ""
+  }
+ }
+}

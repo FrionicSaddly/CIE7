@@ -1,0 +1,10 @@
+GenericEntity : "{FC5BB18440834614}Prefabs/Drones/DJIBase/VOG25DropperGrenadePlaceHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{7DC50071B79F769E}Assets/Weapons/Launchers/RPG22/RPG22_body.xob"
+  }
+ }
+ coords 0.463 -0.442 -0.636
+ angles 42.458 27.695 0
+}

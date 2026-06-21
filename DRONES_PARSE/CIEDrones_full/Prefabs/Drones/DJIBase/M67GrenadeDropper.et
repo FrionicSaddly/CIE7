@@ -1,0 +1,40 @@
+GenericEntity : "{D1F489A772F01320}Prefabs/Drones/DJIBase/VOG25GrenadeDropper.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{A043E13BAC03CF2C}Assets/Weapons/Grenades/M67/Grenade_M67.xob"
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 1
+   CenterOfMass 0 0 0
+   LinearDamping 0
+   AngularDamping 0
+   ModelGeometry 0
+   Geometries {
+    PhysicsSphereGeometry a {
+     Mass 1
+     Offset 0 -0.019 0
+     Radius 0.03
+    }
+   }
+   CCDRadius 0.01
+  }
+  SAL_DropperGrenadeComponent "{66F72C65D70EC8FF}" {
+   m_fFuzeTime 4.2
+   m_bImpactFuze 0
+  }
+  SAL_FailSafeDetonatorComponent "{673E8D5A2AE635FF}" {
+   Enabled 0
+   m_fFailSafeTime 4.2
+  }
+  SCR_ExplosiveTriggerComponent "{66F72C65D70EC8E6}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66F72C65D70EC8E4}" {
+     EffectPrefab "{9C7B7B7ECDC3A596}Prefabs/Weapons/Warheads/Warhead_Grenade_M67.et"
+     ParticleEffect "{5592BC9B67C60D16}Particles/Weapon/Explosion_RGD5.ptc"
+    }
+   }
+  }
+ }
+ coords -0.293 0.249 0.157
+}

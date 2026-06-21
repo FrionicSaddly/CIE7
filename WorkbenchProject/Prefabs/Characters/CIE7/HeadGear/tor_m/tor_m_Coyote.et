@@ -1,0 +1,33 @@
+GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
+ ID "46312A547E21D88A"
+ components {
+  MeshObject "{
+   Object "{38C69BF7F2C12AED}Assets/Characters/HeadGear/CIE7/tor_m/tor_m.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{F1DDD6DAEB5E6D02}Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_Coyote.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName SCR_ItemHintUIInfo "{
+     Name "TOR M (CoyoteBrown)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 1.2
+     SizeSetupStrategy Manual
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutHeadCoverArea "{5DB09132BBC2018D}" {
+   }
+   ItemMaterialsOverride {
+    "{F1DDD6DAEB5E6D02}Assets/Characters/HeadGear/CIE7/tor_m/Data/tor_m_Coyote.emat"
+   }
+  }
+ }
+}

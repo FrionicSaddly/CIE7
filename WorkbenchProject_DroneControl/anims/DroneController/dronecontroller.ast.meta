@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{95D440E6E73BDFD4}anims/DroneController/dronecontroller.ast"
+ Configurations {
+  ASTResourceClass PC {
+  }
+  ASTResourceClass XBOX_ONE : PC {
+  }
+  ASTResourceClass XBOX_SERIES : PC {
+  }
+  ASTResourceClass PS4 : PC {
+  }
+  ASTResourceClass PS5 : PC {
+  }
+  ASTResourceClass HEADLESS : PC {
+  }
+ }
+}

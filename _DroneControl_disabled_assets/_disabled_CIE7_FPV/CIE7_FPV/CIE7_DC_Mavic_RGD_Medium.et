@@ -1,0 +1,91 @@
+﻿GenericEntity {
+ ID "7DC0F70000000400"
+ components {
+  MeshObject "{7DC0F70000000401}" {
+   Object "Assets/Drones/MAVIC/DJIPRO.xob"
+  }
+  RigidBody "{7DC0F70000000402}" {
+   Mass 1.8
+   LinearDamping 0.16
+  }
+  SlotManagerComponent "{7DC0F70000000403}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.183 0.0771 0.1418
+     Angles -8.3434 -55.567 -4.1604
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.183 0.0771 0.1418
+     Angles -8.3434 55.567 5.681
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.1426 0.056 -0.1368
+     Angles -7.0445 -148.69231 3.6334
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.1426 0.056 -0.1368
+     Angles -5.7468 148.6095 -2.4905
+     Prefab "{4090B60C29D3A865}Prefabs/Drones/DJIBase/DJIPRORotor.et"
+    }
+    EntitySlotInfo CameraBody {
+     Offset 0 0.0613 0.1517
+     Prefab "Prefabs/Drones/DJIBase/DJIPROCamera.et"
+    }
+    EntitySlotInfo CameraRotator {
+     Offset 0 0.0619 0.1178
+     Prefab "Prefabs/Drones/DJIBase/DJIPROCameraRotator.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{7DC0F70000000404}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000405}" {
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000406}" {
+      Offset 0 0.12 0
+     }
+     Radius 1.2
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000407}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F70000000408}" {
+      Name "#CIE7_DC_FPV_ConnectDrone"
+      m_sIconName "dualsense-controller"
+     }
+    }
+    CIE7_DC_FPVDisconnectAction "{7DC0F70000000409}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F7000000040A}" {
+      Name "#CIE7_DC_FPV_Disconnect"
+      m_sIconName "cancel"
+     }
+    }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F7000000040B}" {
+   m_sFlightProfileName "Mavic RGD medium payload"
+   m_fFrameMassKg 0.95
+   m_fPayloadMassKg 1.15
+   m_fAgility 0.75
+   m_fMaxHorizontalSpeed 13
+   m_fMaxClimbSpeed 4.5
+   m_fDrag 6
+   m_fHorizontalAcceleration 6
+   m_fVerticalAcceleration 3.8
+   m_fYawRateDegPerSec 60
+   m_fMinResponsiveness 0.22
+  }
+  RplComponent "{7DC0F7000000040C}" {
+  }
+ }
+ coords 0 0 0
+}

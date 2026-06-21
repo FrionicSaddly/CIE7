@@ -1,0 +1,34 @@
+GenericEntity : "{93690AE7A4BAD926}Prefabs/Characters/Core/Vest_Base.et" {
+ ID "F4A27C71050ADA81"
+ components {
+  MeshObject "{
+   Object "{9BDCDFA4B35DEF88}Assets/Characters/Vests/CIE7/Bagari/Bagari.fbx"
+   Materials {
+    MaterialAssignClass "{
+     SourceMaterial "material"
+     AssignedMaterial "{FFD9AC737DE25913}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote.emat"
+    }
+   }
+  }
+  RHS_ClothNodeStorageComponent "{
+   Attributes SCR_ItemAttributeCollection "{
+    ItemDisplayName UIInfo "{
+     Name "Bagari (CoyoteBrown)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{
+     Weight 4.5
+     SizeSetupStrategy Manual
+     ItemDimensions 30 30 30
+    }
+    m_Size SLOT_3x3
+   }
+  }
+  BaseLoadoutClothComponent "{
+   AreaType LoadoutArmoredVestSlotArea "{5D537134CE2FE280}" {
+   }
+   ItemMaterialsOverride {
+    "{FFD9AC737DE25913}Assets/Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote.emat"
+   }
+  }
+ }
+}

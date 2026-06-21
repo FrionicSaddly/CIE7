@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2C150E070E2563E8}Assets/Drones/FPVs/NewFPV/Data/gemfan_1050.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

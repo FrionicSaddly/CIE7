@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{397946AF0B4057A6}Assets/Drones/FPVGoggles/Data/Mesh_Ref.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

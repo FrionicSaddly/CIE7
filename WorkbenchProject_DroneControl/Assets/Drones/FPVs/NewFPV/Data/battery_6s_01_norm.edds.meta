@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{631C35680414A9CA}Assets/Drones/FPVs/NewFPV/Data/battery_6s_01_norm.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

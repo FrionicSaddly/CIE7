@@ -1,0 +1,49 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 5
+   CenterOfMass 0 0 0
+   LinearDamping 0
+   AngularDamping 0
+   ModelGeometry 0
+   Geometries {
+    PhysicsSphereGeometry A {
+     Layers 0x1b00c0e2 0
+     Mass 0.4
+     Offset 0 -0.019 0
+     Radius 0.05
+    }
+   }
+   CCDRadius 0.02
+  }
+  SAL_DropperGrenadeComponent "{66F7119255E24CC6}" {
+   m_bImpactFuze 1
+   m_bIsMine 0
+   m_rMine ""
+  }
+  SAL_FailSafeDetonatorComponent "{684301355EA4CB3F}" {
+   m_fFailSafeTime 21
+  }
+  SCR_ExplosiveChargeComponent "{66F7119255E24CCE}" {
+   Enabled 1
+  }
+  SCR_ExplosiveTriggerComponent "{66F7119255E24CCD}" {
+   Enabled 1
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66F7119255E24CF3}" {
+     EffectPrefab "{BD25277C883BF4DC}Prefabs/Weapons/Warheads/Warhead_Mine_TM62M.et"
+    }
+    ExplosionEffect "{684C8DC54F246B86}" {
+     EffectPrefab "{BD25277C883BF4DC}Prefabs/Weapons/Warheads/Warhead_Mine_TM62M.et"
+     SoundEvent "SOUND_EXPLOSION"
+    }
+    ExplosionEffect "{684E8AA7DA1B11A1}" {
+     EffectPrefab "{EAAB1AE6DA6A401B}Prefabs/Weapons/Warheads/Drop_Mine_TM62M.et"
+    }
+   }
+   HAS_VALID_DIRECTION 1
+  }
+ }
+ coords -2.466 2.944 1.856
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{90B314FF5E4C5193}Assets/Items/CHUIKA/Data/chuika.001_BCR.edds"
+ NMOMap "{A86BAF6D873B030D}Assets/Items/CHUIKA/Data/chuika.001_NMO.edds"
+}

@@ -1,0 +1,77 @@
+FrameWidgetClass {
+ Name "Root"
+ "Z Order" 250
+ Color 1 1 1 0
+ {
+  PanelWidgetClass "{8BFC7A0A1C2D4E60}" {
+   Name "Background"
+   Slot FrameWidgetSlot "{8BFC7A0A1C2D4E61}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   Color 0 0 0 1
+   style full
+  }
+  ImageWidgetClass "{8BFC7A0A1C2D4E62}" {
+   Name "Static"
+   Slot FrameWidgetSlot "{8BFC7A0A1C2D4E63}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   Color 1 1 1 0.82
+   Size 1920 1080
+  }
+  PanelWidgetClass "{8BFC7A0A1C2D4E64}" {
+   Name "SignalPlate"
+   Slot FrameWidgetSlot "{8BFC7A0A1C2D4E65}" {
+    PositionX 2.907
+    OffsetLeft 2.907
+    PositionY 0
+    OffsetTop 0
+    SizeX 1920
+    OffsetRight -1922.91
+    SizeY 1080
+    OffsetBottom -1080
+   }
+   Color 0 0 0 0.5
+   style full
+  }
+  TextWidgetClass "{8BFC7A0A1C2D4E66}" {
+   Name "NoSignal"
+   Slot FrameWidgetSlot "{8BFC7A0A1C2D4E67}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   Color 0.96 0.96 0.96 1
+   Text "NO SIGNAL"
+   "Font Size" 68
+   "Min Font Size" 32
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{8BFC7A0A1C2D4E68}" {
+    Font "{308D7EBE959E3DF0}UI/Fonts/FPVFont.fnt"
+   }
+  }
+ }
+}

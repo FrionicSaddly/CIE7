@@ -1,0 +1,23 @@
+GenericEntity : "{F26421FDD2406AC2}Prefabs/Drones/FPVBase/RPGWarhead.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{0DA24F4A092FB22A}Assets/Drones/FPV/PG7.xob"
+   Materials {
+    MaterialAssignClass "{67374A22A9F85717}" {
+     SourceMaterial "DefaultGeneratedMaterial"
+     AssignedMaterial "{05D1AFB162F1F870}Assets/Drones/FPV/Data/PG7VLMAT.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{673ABEB1A3168383}" {
+   Slots {
+    EntitySlotInfo a {
+     Offset 0 -0.0115 0.007
+     Angles 0 -90 0
+     Prefab "{5B74E8DB459548DC}Prefabs/Drones/FPVBase/DETONATOR.et"
+    }
+   }
+  }
+ }
+}

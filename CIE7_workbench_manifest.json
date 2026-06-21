@@ -1,0 +1,262 @@
+{
+  "mod_id": "CIE7Gear",
+  "mod_guid": "68C1E70000000001",
+  "project": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject",
+  "workbench_projects": [
+    "C:/Program Files (x86)/Steam/steamapps/common/Arma Reforger/addons/core/core.gproj",
+    "C:/Program Files (x86)/Steam/steamapps/common/Arma Reforger/addons/data/ArmaReforger.gproj",
+    "C:/Users/frionic/Documents/My Games/ArmaReforger/addons/RHS-ContentPack01_1337C0DE5DABBEEF/addon.gproj",
+    "C:/Users/frionic/Documents/My Games/ArmaReforger/addons/RHS-ContentPack02_BADC0DEDABBEDA5E/addon.gproj",
+    "C:/Users/frionic/Documents/My Games/ArmaReforger/addons/RHS-StatusQuo_595F2BF2F44836FB/addon.gproj",
+    "C:/Users/frionic/Desktop/Arma_Gear_Export/GRAY_MOD/CIE7/WorkbenchProject/addon.gproj"
+  ],
+  "items": [
+    {
+      "item": "tor_l",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_l\\tor_l_MC.et",
+      "emat": "Characters/HeadGear/CIE7/tor_l/Data/tor_l_MC.emat"
+    },
+    {
+      "item": "tor_l",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_l\\tor_l_Olive.et",
+      "emat": "Characters/HeadGear/CIE7/tor_l/Data/tor_l_Olive.emat"
+    },
+    {
+      "item": "tor_l",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_l\\tor_l_RG.et",
+      "emat": "Characters/HeadGear/CIE7/tor_l/Data/tor_l_RG.emat"
+    },
+    {
+      "item": "tor_l",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_l\\tor_l_Flecktarn.et",
+      "emat": "Characters/HeadGear/CIE7/tor_l/Data/tor_l_Flecktarn.emat"
+    },
+    {
+      "item": "tor_l",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_l\\tor_l_Coyote.et",
+      "emat": "Characters/HeadGear/CIE7/tor_l/Data/tor_l_Coyote.emat"
+    },
+    {
+      "item": "tor_m",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_m\\tor_m_MC.et",
+      "emat": "Characters/HeadGear/CIE7/tor_m/Data/tor_m_MC.emat"
+    },
+    {
+      "item": "tor_m",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_m\\tor_m_Olive.et",
+      "emat": "Characters/HeadGear/CIE7/tor_m/Data/tor_m_Olive.emat"
+    },
+    {
+      "item": "tor_m",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_m\\tor_m_RG.et",
+      "emat": "Characters/HeadGear/CIE7/tor_m/Data/tor_m_RG.emat"
+    },
+    {
+      "item": "tor_m",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_m\\tor_m_Flecktarn.et",
+      "emat": "Characters/HeadGear/CIE7/tor_m/Data/tor_m_Flecktarn.emat"
+    },
+    {
+      "item": "tor_m",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_m\\tor_m_Coyote.et",
+      "emat": "Characters/HeadGear/CIE7/tor_m/Data/tor_m_Coyote.emat"
+    },
+    {
+      "item": "tor_s",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_s\\tor_s_MC.et",
+      "emat": "Characters/HeadGear/CIE7/tor_s/Data/tor_s_MC.emat"
+    },
+    {
+      "item": "tor_s",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_s\\tor_s_Olive.et",
+      "emat": "Characters/HeadGear/CIE7/tor_s/Data/tor_s_Olive.emat"
+    },
+    {
+      "item": "tor_s",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_s\\tor_s_RG.et",
+      "emat": "Characters/HeadGear/CIE7/tor_s/Data/tor_s_RG.emat"
+    },
+    {
+      "item": "tor_s",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_s\\tor_s_Flecktarn.et",
+      "emat": "Characters/HeadGear/CIE7/tor_s/Data/tor_s_Flecktarn.emat"
+    },
+    {
+      "item": "tor_s",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor_s\\tor_s_Coyote.et",
+      "emat": "Characters/HeadGear/CIE7/tor_s/Data/tor_s_Coyote.emat"
+    },
+    {
+      "item": "tor2l",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor2l\\tor2l_MC.et",
+      "emat": "Characters/HeadGear/CIE7/tor2l/Data/tor2l_MC.emat"
+    },
+    {
+      "item": "tor2l",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor2l\\tor2l_Olive.et",
+      "emat": "Characters/HeadGear/CIE7/tor2l/Data/tor2l_Olive.emat"
+    },
+    {
+      "item": "tor2l",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor2l\\tor2l_RG.et",
+      "emat": "Characters/HeadGear/CIE7/tor2l/Data/tor2l_RG.emat"
+    },
+    {
+      "item": "tor2l",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor2l\\tor2l_Flecktarn.et",
+      "emat": "Characters/HeadGear/CIE7/tor2l/Data/tor2l_Flecktarn.emat"
+    },
+    {
+      "item": "tor2l",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\tor2l\\tor2l_Coyote.et",
+      "emat": "Characters/HeadGear/CIE7/tor2l/Data/tor2l_Coyote.emat"
+    },
+    {
+      "item": "6b7-1m",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\6b7-1m\\6b7-1m_MC.et",
+      "emat": "Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_MC.emat"
+    },
+    {
+      "item": "6b7-1m",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\6b7-1m\\6b7-1m_Olive.et",
+      "emat": "Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Olive.emat"
+    },
+    {
+      "item": "6b7-1m",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\6b7-1m\\6b7-1m_RG.et",
+      "emat": "Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_RG.emat"
+    },
+    {
+      "item": "6b7-1m",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\6b7-1m\\6b7-1m_Flecktarn.et",
+      "emat": "Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Flecktarn.emat"
+    },
+    {
+      "item": "6b7-1m",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\HeadGear\\6b7-1m\\6b7-1m_Coyote.et",
+      "emat": "Characters/HeadGear/CIE7/6b7-1m/Data/6b7-1m_Coyote.emat"
+    },
+    {
+      "item": "Bagari",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Bagari\\Bagari_MC.et",
+      "emat": "Characters/Vests/CIE7/Bagari/Data/Bagari_MC.emat"
+    },
+    {
+      "item": "Bagari",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Bagari\\Bagari_Olive.et",
+      "emat": "Characters/Vests/CIE7/Bagari/Data/Bagari_Olive.emat"
+    },
+    {
+      "item": "Bagari",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Bagari\\Bagari_RG.et",
+      "emat": "Characters/Vests/CIE7/Bagari/Data/Bagari_RG.emat"
+    },
+    {
+      "item": "Bagari",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Bagari\\Bagari_Flecktarn.et",
+      "emat": "Characters/Vests/CIE7/Bagari/Data/Bagari_Flecktarn.emat"
+    },
+    {
+      "item": "Bagari",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Bagari\\Bagari_Coyote.et",
+      "emat": "Characters/Vests/CIE7/Bagari/Data/Bagari_Coyote.emat"
+    },
+    {
+      "item": "KBS_vest",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\KBS_vest\\KBS_vest_MC.et",
+      "emat": "Characters/Vests/CIE7/KBS_vest/Data/KBS_vest_MC.emat"
+    },
+    {
+      "item": "KBS_vest",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\KBS_vest\\KBS_vest_Olive.et",
+      "emat": "Characters/Vests/CIE7/KBS_vest/Data/KBS_vest_Olive.emat"
+    },
+    {
+      "item": "KBS_vest",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\KBS_vest\\KBS_vest_RG.et",
+      "emat": "Characters/Vests/CIE7/KBS_vest/Data/KBS_vest_RG.emat"
+    },
+    {
+      "item": "KBS_vest",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\KBS_vest\\KBS_vest_Flecktarn.et",
+      "emat": "Characters/Vests/CIE7/KBS_vest/Data/KBS_vest_Flecktarn.emat"
+    },
+    {
+      "item": "KBS_vest",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\KBS_vest\\KBS_vest_Coyote.et",
+      "emat": "Characters/Vests/CIE7/KBS_vest/Data/KBS_vest_Coyote.emat"
+    },
+    {
+      "item": "Korsar_item",
+      "camo": "Multicam",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Korsar_item\\Korsar_item_MC.et",
+      "emat": "Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_MC.emat"
+    },
+    {
+      "item": "Korsar_item",
+      "camo": "Olive",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Korsar_item\\Korsar_item_Olive.et",
+      "emat": "Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_Olive.emat"
+    },
+    {
+      "item": "Korsar_item",
+      "camo": "RangerGreen",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Korsar_item\\Korsar_item_RG.et",
+      "emat": "Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_RG.emat"
+    },
+    {
+      "item": "Korsar_item",
+      "camo": "Flecktarn",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Korsar_item\\Korsar_item_Flecktarn.et",
+      "emat": "Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_Flecktarn.emat"
+    },
+    {
+      "item": "Korsar_item",
+      "camo": "CoyoteBrown",
+      "prefab": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\WorkbenchProject\\Prefabs\\Characters\\CIE7\\Vests\\Korsar_item\\Korsar_item_Coyote.et",
+      "emat": "Characters/Vests/CIE7/Korsar_item/Data/Korsar_item_Coyote.emat"
+    }
+  ],
+  "camos": [
+    "Multicam",
+    "Olive",
+    "RangerGreen",
+    "Flecktarn",
+    "CoyoteBrown"
+  ]
+}

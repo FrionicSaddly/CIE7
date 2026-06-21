@@ -1,0 +1,53 @@
+GenericEntity : "{9B625CAE6DEE1DAB}Prefabs/Items/Equipment/Tripods/M2/Part_M2_Gun.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#DJI_Battery"
+     Description "#DJI_Battery_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.4
+     ItemDimensions 15 15 15
+     ItemVolume 800
+     RestingAdditiveRotationLS 0 0 0
+     RestingAdditiveOffsetLS 0 0 0
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{618CE8B9D3EA28BE}" {
+      CameraPreset Back
+      CameraOrbitAngles 25 -25 180
+      CameraDistanceToItem 1.2
+      FOV 10
+      PreviewModel ""
+      PreviewPrefab "{21D0258AC9F69D4D}Prefabs/Items/Equipment/BATTDJIPRO.et"
+      LodModel 1
+     }
+    }
+    m_Size SLOT_1x1
+   }
+  }
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{420C8D7CB1EDF78E}Assets/Drones/Batteries/DJIBattery.xob"
+  }
+  SAL_BatteryComponent "{673C96EF174620EE}" {
+   m_fBatteryStorage 1200
+   m_eBatteryType DJI
+   m_iBigBatteryStorage 3000
+  }
+  SAL_DroneCleanUpComponent "{684A911965A8BE7D}" {
+   m_fMinutesTillCleanup 2
+  }
+  CLBR_NoGarbageCleanupComponent "{684A911979432FA4}" {
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   Enabled 0
+   WornModel "{420C8D7CB1EDF78E}Assets/Drones/Batteries/DJIBattery.xob"
+   WornMaterialsOverride {
+   }
+   ItemModel "{420C8D7CB1EDF78E}Assets/Drones/Batteries/DJIBattery.xob"
+   DeflatedModel ""
+  }
+ }
+}

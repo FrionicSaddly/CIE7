@@ -1,0 +1,28 @@
+GenericEntity : "{F09518802063A355}Prefabs/Items/Equipment/DroneAntenna/DroneAntenna.et" {
+ ID "658B340BE800639F"
+ components {
+  InventoryItemComponent "{65E2E24052491BFC}" {
+   Attributes SCR_ItemAttributeCollection "{65E2E2406F6BD3E2}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Description "#Drone_Command_Station_base"
+    }
+   }
+  }
+  ActionsManagerComponent "{65D6B86C5DE252A0}" {
+   additionalActions {
+    SAL_ConnectToCommandStation "{65D6B86C5392FFC8}" {
+     UIInfo SCR_ActionContextUIInfo "{6738BB790BE157ED}" {
+      Name "#Connect_To_Command_Station"
+      m_sIconName "connection"
+     }
+    }
+    SAL_DistanceActionCommandStation "{65E2E25EE7C39978}" {
+     UIInfo SCR_ActionContextUIInfo "{6738BB7BCFD39E1A}" {
+      Name "#Distance_to_Disconnect"
+      m_sIconName "radio-signal"
+     }
+    }
+   }
+  }
+ }
+}

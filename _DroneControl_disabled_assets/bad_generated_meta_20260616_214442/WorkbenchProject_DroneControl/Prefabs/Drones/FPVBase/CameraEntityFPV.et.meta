@@ -1,0 +1,33 @@
+MetaFileClass {
+ Name "{
+2BF0E96216EF3A26
+}/
+Prefabs/Drones/FPVBase/CameraEntityFPV.et
+"
+ Configurations {
+  
+EntityTemplateResourceClass
+ PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_ONE : PC {
+  }
+  
+EntityTemplateResourceClass
+ XBOX_SERIES : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS4 : PC {
+  }
+  
+EntityTemplateResourceClass
+ PS5 : PC {
+  }
+  
+EntityTemplateResourceClass
+ HEADLESS : PC {
+  }
+ }
+}

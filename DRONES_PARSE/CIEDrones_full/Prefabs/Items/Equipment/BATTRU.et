@@ -1,0 +1,53 @@
+GenericEntity : "{9B625CAE6DEE1DAB}Prefabs/Items/Equipment/Tripods/M2/Part_M2_Gun.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "#RU_battery"
+     Description "#RU_battery_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 10
+     ItemDimensions 15 15 15
+     ItemVolume 2000
+     RestingAdditiveRotationLS 0 0 0
+     RestingAdditiveOffsetLS 0 0 0
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{618CE8B9D3EA28BE}" {
+      CameraPreset Back
+      CameraOrbitAngles 25 -25 180
+      CameraDistanceToItem 1.8
+      FOV 10
+      PreviewPrefab "{8AB30E980BE3AB87}Prefabs/Items/Equipment/BATTRU.et"
+      LodModel 0
+     }
+    }
+    m_Size SLOT_1x1
+    m_SlotType SLOT_BACKPACK
+   }
+  }
+  MeshObject "{618CCE7DA704C856}" {
+   Object "{06813C61203B37F3}Assets/Drones/RU/RUBATT.xob"
+  }
+  SAL_BatteryComponent "{673C96EFC04E4B0E}" {
+   m_eBatteryType DJI
+   m_bBatteryBig 1
+   m_iBigBatteryStorage 3500
+  }
+  SAL_DroneCleanUpComponent "{684A91191B9B0B18}" {
+   m_fMinutesTillCleanup 2
+  }
+  CLBR_NoGarbageCleanupComponent "{684A91191303A31C}" {
+  }
+  BaseLoadoutClothComponent "{618CCE7DB8D53A4E}" {
+   Enabled 0
+   WornModel "{06813C61203B37F3}Assets/Drones/RU/RUBATT.xob"
+   WornMaterialsOverride {
+   }
+   ItemModel "{06813C61203B37F3}Assets/Drones/RU/RUBATT.xob"
+   DeflatedModel ""
+  }
+ }
+}

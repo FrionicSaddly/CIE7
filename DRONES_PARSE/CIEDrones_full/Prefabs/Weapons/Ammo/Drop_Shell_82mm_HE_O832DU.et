@@ -1,0 +1,83 @@
+Projectile : "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et" {
+ ID "5098E3DEA78F878B"
+ components {
+  CollisionTriggerComponent "{60AC9441243E3504}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{66448E9CBD7626AB}" {
+     TriggerOnce 1
+    }
+   }
+  }
+  MeshObject "{5098E3DEA78F87BE}" {
+   PixelSizeScale 10
+   InheritVisibility 1
+   BoundingBox AABBBoundingVolume "{686950ADE966AB5D}" {
+    Mins -0.041 -0.041 -0.223
+    Maxs 0.041 0.041 0.091
+   }
+  }
+  SCR_MineDamageManager "{686CF030A39DF2D4}" {
+   "Additional hit zones" {
+    SCR_MineHitZone Main {
+     ColliderNames {
+      "UCL_82mm"
+     }
+     HZDefault 1
+     MaxHealth 20
+     DamageThreshold 7
+     "Melee multiplier" 2
+     "Kinetic multiplier" 2
+     "Fragmentation multiplier" 0.006
+     "Explosive multiplier" 0.15
+    }
+   }
+  }
+  SCR_VisibleInventoryItemComponent "{52627A115A9FDADB}" {
+   Enabled 0
+  }
+  ShellMoveComponent "{5098E3DEA78F87A3}" {
+   InitSpeed 0.1
+   InitSpeedVariation 0
+   ParentSpeedMultiplier 0.1
+   DispersionMultiplier 0
+   TimeToLive 100
+   BallisticTableConfig "{DE05D35E129A681F}Configs/Weapons/AIBallisticTables/AIBT_Rocket_Base.conf"
+  }
+  SlotManagerComponent "{629C6AA0D8D852AB}" {
+   Slots {
+    EntitySlotInfo chargeRing0 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing1 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing2 {
+     Enabled 0
+    }
+    EntitySlotInfo chargeRing3 {
+     Enabled 0
+    }
+   }
+  }
+  ActionsManagerComponent "{51A2B9D50D603C79}" {
+   additionalActions {
+    SCR_PickUpItemAction "{61708E414CE3E537}" {
+     ParentContextList {
+     }
+    }
+    SCR_EquipItemAction "{61788121A49C6CB0}" {
+     ParentContextList {
+     }
+    }
+    SCR_AdjustShellChargeRingsAction "{629C6AB1194F002B}" {
+     ParentContextList {
+     }
+    }
+   }
+  }
+  RplComponent "{51A2B9D6823E09EC}" {
+   "Parent Node From Parent Entity" 1
+  }
+ }
+ coords 0 0 0
+}

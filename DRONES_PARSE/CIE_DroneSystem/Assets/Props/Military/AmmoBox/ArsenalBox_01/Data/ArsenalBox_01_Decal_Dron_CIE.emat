@@ -1,0 +1,10 @@
+MatPBRDecal {
+ Color 0.008 0.007 0.005 1
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ OpacityMap "{22CD560FF7B2B807}Assets/Props/Military/AmmoBox/ArsenalBox_01/Data/Drone_A.edds"
+ DecalCategory Static
+ GBufferNormal 1
+ GBufferRoughness 1
+ GBufferAO 1
+}

@@ -1,0 +1,51 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef burst_1 {
+   ConeAngle 360 0 5
+   MaxNum 58
+   BirthRate 53.7
+   BirthRateRND 12.9
+   BirthRateVel 20.4
+   LodMin 0
+   LodMax 2
+   Material "{C6F4DCD7DC66D027}Particles/_Materials/Gas/Smoke_Weapons_01.emat"
+   StretchMultiplier 1
+   SizeMultiplier 0.1
+   SizeRND 0.5
+   RotMultiplier 5
+   RotRND 5
+   RandomRotDir 1
+   VelAngle 1
+   FlipU On
+   FlipV On
+   Velocity 0.4
+   VelocityRND 0.2
+   VelAffect 4.41
+   AirResistance 0.95
+   AirResistanceRND 1.4
+   GravityMultiply -0.064
+   GravityMultiplyRND -0.065
+   NormalRestitution 0.281
+   TagentialRestitution 0.449
+   AnimOnce 1
+   AnimFPS 1
+   LifetimeRND 1.4
+   Color {
+    0 1 1 1 1 1 1 1
+   }
+   Alpha {
+    0 0.401 0.013 0.521 0.137 1 0.77 0.611 1 0
+   }
+   RotationSpeed {
+    0 1 1 0
+   }
+   Size {
+    0 0 0.641 0.826 1 1
+   }
+   EmittingTime 0.8
+   Repeat 0
+   MaxLV -9.647
+  }
+ }
+}

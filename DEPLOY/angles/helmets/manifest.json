@@ -1,0 +1,1052 @@
+[
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Multicam\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Olive\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_l",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_l\\CoyoteBrown\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Multicam\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Olive\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_m",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_m\\CoyoteBrown\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Multicam\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Olive\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor_s",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor_s\\CoyoteBrown\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Multicam\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Olive\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "tor2l",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\tor2l\\CoyoteBrown\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Multicam",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Multicam\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Olive",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Olive\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "RangerGreen",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\RangerGreen\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "Flecktarn",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\Flecktarn\\top.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "front",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\front.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "front_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\front_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "side_right",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\side_right.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "back",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\back.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "side_left",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\side_left.png"
+  },
+  {
+    "kind": "helmet",
+    "item": "6b7-1m",
+    "camo": "CoyoteBrown",
+    "angle": "top",
+    "path": "C:\\Users\\frionic\\Desktop\\Arma_Gear_Export\\GRAY_MOD\\CIE7\\DEPLOY\\angles\\helmets\\6b7-1m\\CoyoteBrown\\top.png"
+  }
+]

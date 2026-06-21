@@ -1,0 +1,5 @@
+MatPBRBasic {
+ MetalnessScale 0
+ BCRMap "{9096476853083F44}Assets/Drones/FPVs/NewFPV/Data/vtx_akk_tx3000ac_alb.edds"
+ NMOMap "{FE07B6B27E4F5CD6}Assets/Drones/FPVs/NewFPV/Data/vtx_akk_tx3000ac_norm.edds"
+}

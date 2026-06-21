@@ -1,0 +1,23 @@
+GenericEntity : "{D072D3706963BB04}Prefabs/Drones/FPVBase/FPVBasicRotor.et" {
+ ID "658B340BE800639F"
+ components {
+  RigidBody "{658B340BDB337EC0}" {
+   Mass 3.5
+   LinearDamping 0
+   AngularDamping 0
+   ModelGeometry 0
+   Geometries {
+    PhysicsSphereGeometry a {
+     Layers 0x1b00c0e2 0
+     Mass 3
+     Radius 0.15
+    }
+   }
+   CCDRadius 0.05
+  }
+  SAL_FailSafeDetonatorComponent "{68455B6DB03472CF}" {
+   m_fFailSafeTime 21
+  }
+ }
+ coords 0.165 0.412 0.428
+}

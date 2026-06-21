@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.851 0.851 0.851 1
+ DiffuseIBL 0.467 0.467 0.467 1
+ BCRMap "{BAC9E9CBC01B0DF7}Assets/Drones/Data/Drone_backpack_BCR.edds"
+ NMOMap "{0D3418FF0726D9A4}Assets/Items/Equipment/Backpacks/Backpack_TeamWeaponBag/Data/Backpack_TeamWeaponBag_USSR_NMO.edds"
+}

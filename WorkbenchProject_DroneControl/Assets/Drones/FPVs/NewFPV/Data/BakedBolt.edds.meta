@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5DD5677785D0B4D5}Assets/Drones/FPVs/NewFPV/Data/BakedBolt.edds"
+ Configurations {
+  SourceTextureClass PC {
+  }
+  SourceTextureClass XBOX_ONE : PC {
+  }
+  SourceTextureClass XBOX_SERIES : PC {
+  }
+  SourceTextureClass PS4 : PC {
+  }
+  SourceTextureClass PS5 : PC {
+  }
+  SourceTextureClass HEADLESS : PC {
+  }
+ }
+}

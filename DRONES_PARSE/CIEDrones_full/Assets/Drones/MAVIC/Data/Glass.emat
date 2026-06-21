@@ -1,0 +1,7 @@
+MatPBRBasicGlass {
+ Color 0.536 0.571 0.494 1
+ AlphaTest 0.634
+ AlphaMul 1.057
+ OpacityMap "{803B190B093F260B}Assets/Drones/MAVIC/Data/DJI_Mavic_Glass_BCR.edds"
+ NMOMap "{B8E3A299D0487495}Assets/Drones/MAVIC/Data/DJI_Mavic_Glass_NMO.edds"
+}

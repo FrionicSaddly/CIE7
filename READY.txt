@@ -1,0 +1,5 @@
+CIE7 Gear — build OK
+
+Mod folder: C:\Users\frionic\Documents\My Games\ArmaReforger\addons\CIE7Gear_68C1E70000000001
+Server tag: CIE7Gear_68C1E70000000001
+Workbench project: C:\Users\frionic\Desktop\Arma_Gear_Export\GRAY_MOD\CIE7\WorkbenchProject

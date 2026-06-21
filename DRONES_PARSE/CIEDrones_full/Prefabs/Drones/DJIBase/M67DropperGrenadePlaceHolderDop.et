@@ -1,0 +1,24 @@
+GenericEntity : "{39A4D8534260B092}Prefabs/Drones/DJIBase/RGD5DropperGrenadePlaceHolder.et" {
+ ID "658B340BE800639F"
+ components {
+  MeshObject "{658B340BD9325940}" {
+   Object "{A043E13BAC03CF2C}Assets/Weapons/Grenades/M67/Grenade_M67.xob"
+   LODFactors {
+    1 1 1 1 1000
+   }
+   PixelSizeScale 10
+  }
+  RigidBody "{658B340BDB337EC0}" {
+   Enabled 0
+  }
+  SlotManagerComponent "{686672D746BA8CF9}" {
+   Slots {
+    EntitySlotInfo a {
+    }
+   }
+  }
+  RplComponent "{658B340BDAF50D06}" {
+   "Rpl State Override" Runtime
+  }
+ }
+}

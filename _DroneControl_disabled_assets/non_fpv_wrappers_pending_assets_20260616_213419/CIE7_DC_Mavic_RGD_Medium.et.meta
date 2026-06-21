@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2D15B9E29C3F2B3E}/Prefabs/Drones/CIE7_FPV/CIE7_DC_Mavic_RGD_Medium.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 1 0.008 0.008 1
+ BCRMap "{96CB1B36741676B3}Assets/Drones/RU/Data/Material.001_BCR.edds"
+ NMOMap "{AE13A0A4AD61242D}Assets/Drones/RU/Data/Material.001_NMO.edds"
+}

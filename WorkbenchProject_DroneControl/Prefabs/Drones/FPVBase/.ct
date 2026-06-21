@@ -1,0 +1,22 @@
+SCR_DeployableInventoryItemInventoryComponent {
+ Attributes SCR_ItemAttributeCollection "{673CA5E471644F8E}" {
+  ItemDisplayName UIInfo "{673CA5E471644FFD}" {
+   Name "#PG7_FPV"
+  }
+  ItemPhysAttributes ItemPhysicalAttributes "{673CA5E471644FFE}" {
+   Weight 2
+   SizeSetupStrategy Manual
+   ItemVolume 600
+  }
+  CustomAttributes {
+   PreviewRenderAttributes "{673CA5E471644FE3}" {
+    CameraPreset Top
+    CameraOrbitAngles 0 0 90
+    CameraDistanceToItem 1
+    CameraOffset 0.2 0 0
+    FOV 12
+   }
+  }
+  m_SlotType SLOT_BACKPACK
+ }
+}

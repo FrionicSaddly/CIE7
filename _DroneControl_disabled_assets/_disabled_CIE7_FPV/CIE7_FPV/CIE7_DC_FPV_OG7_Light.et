@@ -1,0 +1,95 @@
+﻿GenericEntity {
+ ID "7DC0F70000000100"
+ components {
+  MeshObject "{7DC0F70000000101}" {
+   Object "Assets/Drones/FPV/FPV_BODI.xob"
+  }
+  RigidBody "{7DC0F70000000102}" {
+   Mass 1.8
+   LinearDamping 0.08
+  }
+  SlotManagerComponent "{7DC0F70000000103}" {
+   Slots {
+    EntitySlotInfo Rotor1 {
+     Offset -0.1831 0.1214 0.1845
+     Angles 0 19 0
+     Prefab "Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor2 {
+     Offset 0.1831 0.1214 0.1845
+     Angles 0 25 0
+     Prefab "Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor3 {
+     Offset -0.1831 0.1214 -0.1845
+     Angles 0 12 0
+     Prefab "Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo Rotor4 {
+     Offset 0.1831 0.1214 -0.1845
+     Angles 0 83.5167 0
+     Prefab "Prefabs/Drones/FPVBase/FPVRotor.et"
+    }
+    EntitySlotInfo WarheadHolder {
+     Offset 0 0.0268 0
+     Prefab "Prefabs/Drones/FPVBase/POD2.et"
+    }
+    EntitySlotInfo Warhead {
+     Offset 0.0015 0.001 -0.0396
+     Prefab "Prefabs/Drones/FPVBase/OG7X3.et"
+    }
+    EntitySlotInfo Battery {
+     Offset 0 0.1166 0
+     Prefab "{1762474F85FCCCE3}Prefabs/Drones/FPVBase/BAT.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{7DC0F70000000104}" {
+   ActionContexts {
+    UserActionContext "{7DC0F70000000105}" {
+     ContextName "default"
+     Position PointInfo "{7DC0F70000000106}" {
+      Offset 0 0.12 0
+     }
+     Radius 1.2
+    }
+   }
+   additionalActions {
+    CIE7_DC_FPVConnectAction "{7DC0F70000000107}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F70000000108}" {
+      Name "#CIE7_DC_FPV_ConnectDrone"
+      m_sIconName "dualsense-controller"
+     }
+    }
+    CIE7_DC_FPVDisconnectAction "{7DC0F70000000109}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{7DC0F7000000010A}" {
+      Name "#CIE7_DC_FPV_Disconnect"
+      m_sIconName "cancel"
+     }
+    }
+   }
+  }
+  CIE7_DC_FPVDroneComponent "{7DC0F7000000010B}" {
+   m_sFlightProfileName "FPV OG-7 light strike"
+   m_fFrameMassKg 1.15
+   m_fPayloadMassKg 0.95
+   m_fAgility 1.25
+   m_fMaxHorizontalSpeed 30
+   m_fMaxClimbSpeed 14
+   m_fDrag 6
+   m_fHorizontalAcceleration 22
+   m_fVerticalAcceleration 14
+   m_fYawRateDegPerSec 170
+   m_fMinResponsiveness 0.25
+  }
+  RplComponent "{7DC0F7000000010C}" {
+  }
+ }
+ coords 0 0 0
+}

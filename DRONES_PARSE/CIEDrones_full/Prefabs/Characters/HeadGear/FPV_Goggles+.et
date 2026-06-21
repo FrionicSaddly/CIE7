@@ -1,0 +1,75 @@
+GameEntity : "{8951045BFE8BC8E4}Prefabs/Characters/HeadGear/FPV_Goggles.et" {
+ ID "5112706CD4157AC7"
+ components {
+  SignalsManagerComponent "{684C8DDF28265846}" {
+  }
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{659F1EAD965D8094}" {
+    ItemDisplayName UIInfo "{659F1EAD965D8084}" {
+     Name "#Drone_Goggles_2"
+     Description "#Drone_Goggles_2_base"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{659F1EAD965D808A}" {
+     Weight 0.6
+     SizeSetupStrategy Manual
+     ItemDimensions 5 5 5
+     ItemVolume 250
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{659F1EAD965D80F0}" {
+      CameraOrbitAngles -15 25 0
+      CameraDistanceToItem 1
+     }
+    }
+   }
+  }
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{1915CFF640B149F6}Assets/Drones/GOGGLES/DJI_GL.xob"
+  }
+  RHS_NVGIlluminatorComponent "{684C8DDF3D86464D}" {
+   m_sActionContextName "RHS_NightVisionContext"
+   m_sToggleActionListenerName "RHS_CharacterToggleNVGIlluminator"
+   m_iAvailableLightTypes {
+    Rear
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{659F1EAD965D80F8}" {
+   Enabled 0
+  }
+  SCR_MultiPartDeployableItemComponent "{684A911F454C2427}" {
+   m_aVariants {
+    SCR_DeployableVariantContainer "{684A911F5A161C6C}" {
+     m_sReplacementPrefab "{C1E9961FF7AF1CD4}Prefabs/Characters/HeadGear/FPV.et"
+     m_aRequiredElements {
+      SCR_RequiredDeployablePart "{684A911F503071CD}" {
+       m_sPrefab "{79EEB819B9BF27A4}Prefabs/Items/Equipment/FPVPODGLASS.et"
+       m_sPartName "#Mount"
+      }
+     }
+    }
+   }
+   m_bSearchInUserInventory 1
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornModel "{1915CFF640B149F6}Assets/Drones/GOGGLES/DJI_GL.xob"
+   ItemModel "{F461103917503360}Assets/Drones/GOGGLES/DJI_GLitem.xob"
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   additionalActions {
+    SCR_DeployMultiPartInventoryItemAction "{684D5639AEAA94ED}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionContextUIInfo "{6844A3456ECEDED3}" {
+      Name "#Assemble_goggles"
+      m_sIconName "tools"
+     }
+     Duration 0.5
+     m_bCheckTilt 1
+     m_bCheckForAvailableSpace 1
+     m_bShowVisualisation 1
+    }
+   }
+  }
+ }
+}

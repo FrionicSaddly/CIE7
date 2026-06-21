@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4F96910D1B918F4C}/Prefabs/Items/CIE7_FPV/CIE7_DC_FPV_Goggles_CIE.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

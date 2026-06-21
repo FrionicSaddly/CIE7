@@ -1,0 +1,14 @@
+GameProject {
+ ID "CIE7DroneControl"
+ GUID "68C1E70000000002"
+ TITLE "CIE7 Drone Control"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
